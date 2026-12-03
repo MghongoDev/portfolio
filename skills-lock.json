@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "copybook": {
+      "commit": "d986a247da5286893d049196496a800ab9cf5a59",
+      "computedHash": "672b0015a4698d33150dff14aa0fab80065bc10aa91aa4477284595c08dc5905",
+      "skillPath": "plugins/copybook/skills/copybook/SKILL.md",
+      "source": "Heyvhuang/copybook-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

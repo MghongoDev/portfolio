@@ -1,0 +1,5056 @@
+{
+ "desktop": {
+  "viewport": {
+   "w": 1440,
+   "h": 900,
+   "scrollW": 1430,
+   "scrollH": 5652
+  },
+  "textIssues": [
+   {
+    "text": "scroll",
+    "ratio": "3.77",
+    "fs": 10,
+    "weight": "400",
+    "tag": "DIV",
+    "cls": "scroll-cue absolute bottom-6 left-1/2 -translate-x",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Python",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "SQL",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "PostgreSQL",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "ClickHouse",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "dbt",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Airflow",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Kafka",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Debezium",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "DuckDB",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Docker",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Terraform",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "FastAPI",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "scikit-learn",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Power BI",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Grafana",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Great Expectations",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Prometheus",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Git",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Python",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "SQL",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "PostgreSQL",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "ClickHouse",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "dbt",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Airflow",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Kafka",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Debezium",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "DuckDB",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Docker",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Terraform",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "FastAPI",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "scikit-learn",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Power BI",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Grafana",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Great Expectations",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Prometheus",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Git",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Featured work",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "P",
+    "cls": "font-mono text-xs uppercase tracking-[0.2em] text-",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "What I do",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "P",
+    "cls": "font-mono text-xs uppercase tracking-[0.2em] text-",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Next step",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "P",
+    "cls": "font-mono text-xs uppercase tracking-[0.2em] text-",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   }
+  ],
+  "targets": [
+   {
+    "x": -1,
+    "y": -1,
+    "w": 1,
+    "h": 1,
+    "bottom": 0,
+    "text": "Skip to content",
+    "tag": "A",
+    "href": "#main",
+    "display": "block",
+    "fs": 16,
+    "inline": false
+   },
+   {
+    "x": 163,
+    "y": 20,
+    "w": 28,
+    "h": 24,
+    "bottom": 44,
+    "text": "DM_",
+    "tag": "A",
+    "href": "/",
+    "display": "block",
+    "fs": 16,
+    "inline": false
+   },
+   {
+    "x": 842,
+    "y": 22,
+    "w": 54,
+    "h": 20,
+    "bottom": 42,
+    "text": "Projects",
+    "tag": "A",
+    "href": "/projects",
+    "display": "block",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 924,
+    "y": 22,
+    "w": 39,
+    "h": 20,
+    "bottom": 42,
+    "text": "About",
+    "tag": "A",
+    "href": "/about",
+    "display": "block",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 991,
+    "y": 22,
+    "w": 74,
+    "h": 20,
+    "bottom": 42,
+    "text": "Experience",
+    "tag": "A",
+    "href": "/experience",
+    "display": "block",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 1093,
+    "y": 22,
+    "w": 53,
+    "h": 20,
+    "bottom": 42,
+    "text": "R\u00e9sum\u00e9",
+    "tag": "A",
+    "href": "/resume",
+    "display": "block",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 1174,
+    "y": 17,
+    "w": 93,
+    "h": 30,
+    "bottom": 47,
+    "text": "Let's talk",
+    "tag": "A",
+    "href": "/contact",
+    "display": "flex",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 163,
+    "y": 717,
+    "w": 194,
+    "h": 40,
+    "bottom": 757,
+    "text": "View case studies\n\u2192",
+    "tag": "A",
+    "href": "/projects",
+    "display": "flex",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 373,
+    "y": 716,
+    "w": 107,
+    "h": 42,
+    "bottom": 758,
+    "text": "R\u00e9sum\u00e9",
+    "tag": "A",
+    "href": "/resume",
+    "display": "flex",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 562,
+    "y": 5181,
+    "w": 131,
+    "h": 40,
+    "bottom": 5221,
+    "text": "Email me\n\u2197",
+    "tag": "A",
+    "href": "mailto:mwandairodavid@gmail.com",
+    "display": "flex",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 709,
+    "y": 5180,
+    "w": 159,
+    "h": 42,
+    "bottom": 5222,
+    "text": "All contact links",
+    "tag": "A",
+    "href": "/contact",
+    "display": "flex",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 762,
+    "y": 5383,
+    "w": 54,
+    "h": 20,
+    "bottom": 5403,
+    "text": "Projects",
+    "tag": "A",
+    "href": "/projects",
+    "display": "block",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 762,
+    "y": 5413,
+    "w": 39,
+    "h": 20,
+    "bottom": 5433,
+    "text": "About",
+    "tag": "A",
+    "href": "/about",
+    "display": "block",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 762,
+    "y": 5443,
+    "w": 74,
+    "h": 20,
+    "bottom": 5463,
+    "text": "Experience",
+    "tag": "A",
+    "href": "/experience",
+    "display": "block",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 762,
+    "y": 5473,
+    "w": 53,
+    "h": 20,
+    "bottom": 5493,
+    "text": "R\u00e9sum\u00e9",
+    "tag": "A",
+    "href": "/resume",
+    "display": "block",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 762,
+    "y": 5503,
+    "w": 52,
+    "h": 20,
+    "bottom": 5523,
+    "text": "Contact",
+    "tag": "A",
+    "href": "/contact",
+    "display": "block",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 1115,
+    "y": 5383,
+    "w": 40,
+    "h": 40,
+    "bottom": 5423,
+    "text": "GitHub",
+    "tag": "A",
+    "href": "https://github.com/MghongoDev",
+    "display": "flex",
+    "fs": 16,
+    "inline": false
+   },
+   {
+    "x": 1171,
+    "y": 5383,
+    "w": 40,
+    "h": 40,
+    "bottom": 5423,
+    "text": "LinkedIn",
+    "tag": "A",
+    "href": "https://www.linkedin.com/in/david-mwandairo/",
+    "display": "flex",
+    "fs": 16,
+    "inline": false
+   },
+   {
+    "x": 1227,
+    "y": 5383,
+    "w": 40,
+    "h": 40,
+    "bottom": 5423,
+    "text": "Email",
+    "tag": "A",
+    "href": "mailto:mwandairodavid@gmail.com",
+    "display": "flex",
+    "fs": 16,
+    "inline": false
+   }
+  ],
+  "tinyTargets": [
+   {
+    "x": -1,
+    "y": -1,
+    "w": 1,
+    "h": 1,
+    "bottom": 0,
+    "text": "Skip to content",
+    "tag": "A",
+    "href": "#main",
+    "display": "block",
+    "fs": 16,
+    "inline": false
+   },
+   {
+    "x": 842,
+    "y": 22,
+    "w": 54,
+    "h": 20,
+    "bottom": 42,
+    "text": "Projects",
+    "tag": "A",
+    "href": "/projects",
+    "display": "block",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 924,
+    "y": 22,
+    "w": 39,
+    "h": 20,
+    "bottom": 42,
+    "text": "About",
+    "tag": "A",
+    "href": "/about",
+    "display": "block",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 991,
+    "y": 22,
+    "w": 74,
+    "h": 20,
+    "bottom": 42,
+    "text": "Experience",
+    "tag": "A",
+    "href": "/experience",
+    "display": "block",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 1093,
+    "y": 22,
+    "w": 53,
+    "h": 20,
+    "bottom": 42,
+    "text": "R\u00e9sum\u00e9",
+    "tag": "A",
+    "href": "/resume",
+    "display": "block",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 762,
+    "y": 5383,
+    "w": 54,
+    "h": 20,
+    "bottom": 5403,
+    "text": "Projects",
+    "tag": "A",
+    "href": "/projects",
+    "display": "block",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 762,
+    "y": 5413,
+    "w": 39,
+    "h": 20,
+    "bottom": 5433,
+    "text": "About",
+    "tag": "A",
+    "href": "/about",
+    "display": "block",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 762,
+    "y": 5443,
+    "w": 74,
+    "h": 20,
+    "bottom": 5463,
+    "text": "Experience",
+    "tag": "A",
+    "href": "/experience",
+    "display": "block",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 762,
+    "y": 5473,
+    "w": 53,
+    "h": 20,
+    "bottom": 5493,
+    "text": "R\u00e9sum\u00e9",
+    "tag": "A",
+    "href": "/resume",
+    "display": "block",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 762,
+    "y": 5503,
+    "w": 52,
+    "h": 20,
+    "bottom": 5523,
+    "text": "Contact",
+    "tag": "A",
+    "href": "/contact",
+    "display": "block",
+    "fs": 14,
+    "inline": false
+   }
+  ],
+  "imagesMissingAlt": [],
+  "imagesNotLoaded": 0,
+  "images": 3,
+  "headings": [
+   {
+    "level": 1,
+    "text": "DavidMwandairo."
+   },
+   {
+    "level": 2,
+    "text": "Systems that shipped."
+   },
+   {
+    "level": 3,
+    "text": "MarketFeed Lakehouse"
+   },
+   {
+    "level": 3,
+    "text": "Fineract Analytics Platform"
+   },
+   {
+    "level": 3,
+    "text": "SignalTel Churn Intelligence"
+   },
+   {
+    "level": 3,
+    "text": "Tembo Hotel Analysis"
+   },
+   {
+    "level": 2,
+    "text": "Four disciplines, one pipeline."
+   },
+   {
+    "level": 3,
+    "text": "Data Engineering"
+   },
+   {
+    "level": 3,
+    "text": "Analytics Engineering"
+   },
+   {
+    "level": 3,
+    "text": "Machine Learning & Data Science"
+   },
+   {
+    "level": 3,
+    "text": "Dashboards & Storytelling"
+   },
+   {
+    "level": 2,
+    "text": "Have data that misbehaves?"
+   }
+  ],
+  "headingSkips": [],
+  "unnamed": [],
+  "revealsHidden": 0,
+  "overflow": [
+   {
+    "tag": "DIV",
+    "cls": "absolute -top-32 right-[-10%] h-[420px] w-[420px] rounded-fu",
+    "x": 1153,
+    "right": 1573,
+    "w": 420
+   },
+   {
+    "tag": "DIV",
+    "cls": "absolute bottom-[-20%] left-[-10%] h-[480px] w-[480px] round",
+    "x": -143,
+    "right": 337,
+    "w": 480
+   }
+  ],
+  "revealFailures": [],
+  "zoom": {
+   "overflow": -10,
+   "clipped": [
+    {
+     "tag": "A",
+     "text": "Skip to content"
+    }
+   ],
+   "docW": 1430,
+   "vw": 1440
+  },
+  "afterScroll": {
+   "viewport": {
+    "w": 1440,
+    "h": 900,
+    "scrollW": 1430,
+    "scrollH": 5652
+   },
+   "textIssues": [
+    {
+     "text": "scroll",
+     "ratio": "3.77",
+     "fs": 10,
+     "weight": "400",
+     "tag": "DIV",
+     "cls": "scroll-cue absolute bottom-6 left-1/2 -translate-x",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Python",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "SQL",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "PostgreSQL",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "ClickHouse",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "dbt",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Airflow",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Kafka",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Debezium",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "DuckDB",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Docker",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Terraform",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "FastAPI",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "scikit-learn",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Power BI",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Grafana",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Great Expectations",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Prometheus",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Git",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Python",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "SQL",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "PostgreSQL",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "ClickHouse",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "dbt",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Airflow",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Kafka",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Debezium",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "DuckDB",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Docker",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Terraform",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "FastAPI",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "scikit-learn",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Power BI",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Grafana",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Great Expectations",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Prometheus",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Git",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Featured work",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "P",
+     "cls": "font-mono text-xs uppercase tracking-[0.2em] text-",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "What I do",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "P",
+     "cls": "font-mono text-xs uppercase tracking-[0.2em] text-",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Next step",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "P",
+     "cls": "font-mono text-xs uppercase tracking-[0.2em] text-",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    }
+   ],
+   "targets": [
+    {
+     "x": -1,
+     "y": -1,
+     "w": 1,
+     "h": 1,
+     "bottom": 0,
+     "text": "Skip to content",
+     "tag": "A",
+     "href": "#main",
+     "display": "block",
+     "fs": 16,
+     "inline": false
+    },
+    {
+     "x": 163,
+     "y": 20,
+     "w": 28,
+     "h": 24,
+     "bottom": 44,
+     "text": "DM_",
+     "tag": "A",
+     "href": "/",
+     "display": "block",
+     "fs": 16,
+     "inline": false
+    },
+    {
+     "x": 842,
+     "y": 22,
+     "w": 54,
+     "h": 20,
+     "bottom": 42,
+     "text": "Projects",
+     "tag": "A",
+     "href": "/projects",
+     "display": "block",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 924,
+     "y": 22,
+     "w": 39,
+     "h": 20,
+     "bottom": 42,
+     "text": "About",
+     "tag": "A",
+     "href": "/about",
+     "display": "block",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 991,
+     "y": 22,
+     "w": 74,
+     "h": 20,
+     "bottom": 42,
+     "text": "Experience",
+     "tag": "A",
+     "href": "/experience",
+     "display": "block",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 1093,
+     "y": 22,
+     "w": 53,
+     "h": 20,
+     "bottom": 42,
+     "text": "R\u00e9sum\u00e9",
+     "tag": "A",
+     "href": "/resume",
+     "display": "block",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 1174,
+     "y": 17,
+     "w": 93,
+     "h": 30,
+     "bottom": 47,
+     "text": "Let's talk",
+     "tag": "A",
+     "href": "/contact",
+     "display": "flex",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 163,
+     "y": 717,
+     "w": 194,
+     "h": 40,
+     "bottom": 757,
+     "text": "View case studies\n\u2192",
+     "tag": "A",
+     "href": "/projects",
+     "display": "flex",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 373,
+     "y": 716,
+     "w": 107,
+     "h": 42,
+     "bottom": 758,
+     "text": "R\u00e9sum\u00e9",
+     "tag": "A",
+     "href": "/resume",
+     "display": "flex",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 562,
+     "y": 5181,
+     "w": 131,
+     "h": 40,
+     "bottom": 5221,
+     "text": "Email me\n\u2197",
+     "tag": "A",
+     "href": "mailto:mwandairodavid@gmail.com",
+     "display": "flex",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 709,
+     "y": 5180,
+     "w": 159,
+     "h": 42,
+     "bottom": 5222,
+     "text": "All contact links",
+     "tag": "A",
+     "href": "/contact",
+     "display": "flex",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 762,
+     "y": 5383,
+     "w": 54,
+     "h": 20,
+     "bottom": 5403,
+     "text": "Projects",
+     "tag": "A",
+     "href": "/projects",
+     "display": "block",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 762,
+     "y": 5413,
+     "w": 39,
+     "h": 20,
+     "bottom": 5433,
+     "text": "About",
+     "tag": "A",
+     "href": "/about",
+     "display": "block",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 762,
+     "y": 5443,
+     "w": 74,
+     "h": 20,
+     "bottom": 5463,
+     "text": "Experience",
+     "tag": "A",
+     "href": "/experience",
+     "display": "block",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 762,
+     "y": 5473,
+     "w": 53,
+     "h": 20,
+     "bottom": 5493,
+     "text": "R\u00e9sum\u00e9",
+     "tag": "A",
+     "href": "/resume",
+     "display": "block",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 762,
+     "y": 5503,
+     "w": 52,
+     "h": 20,
+     "bottom": 5523,
+     "text": "Contact",
+     "tag": "A",
+     "href": "/contact",
+     "display": "block",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 1115,
+     "y": 5383,
+     "w": 40,
+     "h": 40,
+     "bottom": 5423,
+     "text": "GitHub",
+     "tag": "A",
+     "href": "https://github.com/MghongoDev",
+     "display": "flex",
+     "fs": 16,
+     "inline": false
+    },
+    {
+     "x": 1171,
+     "y": 5383,
+     "w": 40,
+     "h": 40,
+     "bottom": 5423,
+     "text": "LinkedIn",
+     "tag": "A",
+     "href": "https://www.linkedin.com/in/david-mwandairo/",
+     "display": "flex",
+     "fs": 16,
+     "inline": false
+    },
+    {
+     "x": 1227,
+     "y": 5383,
+     "w": 40,
+     "h": 40,
+     "bottom": 5423,
+     "text": "Email",
+     "tag": "A",
+     "href": "mailto:mwandairodavid@gmail.com",
+     "display": "flex",
+     "fs": 16,
+     "inline": false
+    }
+   ],
+   "tinyTargets": [
+    {
+     "x": -1,
+     "y": -1,
+     "w": 1,
+     "h": 1,
+     "bottom": 0,
+     "text": "Skip to content",
+     "tag": "A",
+     "href": "#main",
+     "display": "block",
+     "fs": 16,
+     "inline": false
+    },
+    {
+     "x": 842,
+     "y": 22,
+     "w": 54,
+     "h": 20,
+     "bottom": 42,
+     "text": "Projects",
+     "tag": "A",
+     "href": "/projects",
+     "display": "block",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 924,
+     "y": 22,
+     "w": 39,
+     "h": 20,
+     "bottom": 42,
+     "text": "About",
+     "tag": "A",
+     "href": "/about",
+     "display": "block",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 991,
+     "y": 22,
+     "w": 74,
+     "h": 20,
+     "bottom": 42,
+     "text": "Experience",
+     "tag": "A",
+     "href": "/experience",
+     "display": "block",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 1093,
+     "y": 22,
+     "w": 53,
+     "h": 20,
+     "bottom": 42,
+     "text": "R\u00e9sum\u00e9",
+     "tag": "A",
+     "href": "/resume",
+     "display": "block",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 762,
+     "y": 5383,
+     "w": 54,
+     "h": 20,
+     "bottom": 5403,
+     "text": "Projects",
+     "tag": "A",
+     "href": "/projects",
+     "display": "block",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 762,
+     "y": 5413,
+     "w": 39,
+     "h": 20,
+     "bottom": 5433,
+     "text": "About",
+     "tag": "A",
+     "href": "/about",
+     "display": "block",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 762,
+     "y": 5443,
+     "w": 74,
+     "h": 20,
+     "bottom": 5463,
+     "text": "Experience",
+     "tag": "A",
+     "href": "/experience",
+     "display": "block",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 762,
+     "y": 5473,
+     "w": 53,
+     "h": 20,
+     "bottom": 5493,
+     "text": "R\u00e9sum\u00e9",
+     "tag": "A",
+     "href": "/resume",
+     "display": "block",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 762,
+     "y": 5503,
+     "w": 52,
+     "h": 20,
+     "bottom": 5523,
+     "text": "Contact",
+     "tag": "A",
+     "href": "/contact",
+     "display": "block",
+     "fs": 14,
+     "inline": false
+    }
+   ],
+   "imagesMissingAlt": [],
+   "imagesNotLoaded": 0,
+   "images": 3,
+   "headings": [
+    {
+     "level": 1,
+     "text": "DavidMwandairo."
+    },
+    {
+     "level": 2,
+     "text": "Systems that shipped."
+    },
+    {
+     "level": 3,
+     "text": "MarketFeed Lakehouse"
+    },
+    {
+     "level": 3,
+     "text": "Fineract Analytics Platform"
+    },
+    {
+     "level": 3,
+     "text": "SignalTel Churn Intelligence"
+    },
+    {
+     "level": 3,
+     "text": "Tembo Hotel Analysis"
+    },
+    {
+     "level": 2,
+     "text": "Four disciplines, one pipeline."
+    },
+    {
+     "level": 3,
+     "text": "Data Engineering"
+    },
+    {
+     "level": 3,
+     "text": "Analytics Engineering"
+    },
+    {
+     "level": 3,
+     "text": "Machine Learning & Data Science"
+    },
+    {
+     "level": 3,
+     "text": "Dashboards & Storytelling"
+    },
+    {
+     "level": 2,
+     "text": "Have data that misbehaves?"
+    }
+   ],
+   "headingSkips": [],
+   "unnamed": [],
+   "revealsHidden": 0,
+   "overflow": [
+    {
+     "tag": "DIV",
+     "cls": "absolute -top-32 right-[-10%] h-[420px] w-[420px] rounded-fu",
+     "x": 1153,
+     "right": 1573,
+     "w": 420
+    },
+    {
+     "tag": "DIV",
+     "cls": "absolute bottom-[-20%] left-[-10%] h-[480px] w-[480px] round",
+     "x": -143,
+     "right": 337,
+     "w": 480
+    }
+   ]
+  }
+ },
+ "tablet": {
+  "viewport": {
+   "w": 768,
+   "h": 1024,
+   "scrollW": 758,
+   "scrollH": 6641
+  },
+  "textIssues": [
+   {
+    "text": "scroll",
+    "ratio": "3.77",
+    "fs": 10,
+    "weight": "400",
+    "tag": "DIV",
+    "cls": "scroll-cue absolute bottom-6 left-1/2 -translate-x",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Python",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "SQL",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "PostgreSQL",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "ClickHouse",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "dbt",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Airflow",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Kafka",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Debezium",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "DuckDB",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Docker",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Terraform",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "FastAPI",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "scikit-learn",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Power BI",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Grafana",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Great Expectations",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Prometheus",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Git",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Python",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "SQL",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "PostgreSQL",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "ClickHouse",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "dbt",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Airflow",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Kafka",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Debezium",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "DuckDB",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Docker",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Terraform",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "FastAPI",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "scikit-learn",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Power BI",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Grafana",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Great Expectations",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Prometheus",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Git",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Featured work",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "P",
+    "cls": "font-mono text-xs uppercase tracking-[0.2em] text-",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "What I do",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "P",
+    "cls": "font-mono text-xs uppercase tracking-[0.2em] text-",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Next step",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "P",
+    "cls": "font-mono text-xs uppercase tracking-[0.2em] text-",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   }
+  ],
+  "targets": [
+   {
+    "x": -1,
+    "y": -1,
+    "w": 1,
+    "h": 1,
+    "bottom": 0,
+    "text": "Skip to content",
+    "tag": "A",
+    "href": "#main",
+    "display": "block",
+    "fs": 16,
+    "inline": false
+   },
+   {
+    "x": 24,
+    "y": 20,
+    "w": 28,
+    "h": 24,
+    "bottom": 44,
+    "text": "DM_",
+    "tag": "A",
+    "href": "/",
+    "display": "block",
+    "fs": 16,
+    "inline": false
+   },
+   {
+    "x": 309,
+    "y": 22,
+    "w": 54,
+    "h": 20,
+    "bottom": 42,
+    "text": "Projects",
+    "tag": "A",
+    "href": "/projects",
+    "display": "block",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 391,
+    "y": 22,
+    "w": 39,
+    "h": 20,
+    "bottom": 42,
+    "text": "About",
+    "tag": "A",
+    "href": "/about",
+    "display": "block",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 458,
+    "y": 22,
+    "w": 74,
+    "h": 20,
+    "bottom": 42,
+    "text": "Experience",
+    "tag": "A",
+    "href": "/experience",
+    "display": "block",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 560,
+    "y": 22,
+    "w": 53,
+    "h": 20,
+    "bottom": 42,
+    "text": "R\u00e9sum\u00e9",
+    "tag": "A",
+    "href": "/resume",
+    "display": "block",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 641,
+    "y": 17,
+    "w": 93,
+    "h": 30,
+    "bottom": 47,
+    "text": "Let's talk",
+    "tag": "A",
+    "href": "/contact",
+    "display": "flex",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 24,
+    "y": 654,
+    "w": 194,
+    "h": 40,
+    "bottom": 694,
+    "text": "View case studies\n\u2192",
+    "tag": "A",
+    "href": "/projects",
+    "display": "flex",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 234,
+    "y": 653,
+    "w": 107,
+    "h": 42,
+    "bottom": 695,
+    "text": "R\u00e9sum\u00e9",
+    "tag": "A",
+    "href": "/resume",
+    "display": "flex",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 226,
+    "y": 6203,
+    "w": 131,
+    "h": 40,
+    "bottom": 6242,
+    "text": "Email me\n\u2197",
+    "tag": "A",
+    "href": "mailto:mwandairodavid@gmail.com",
+    "display": "flex",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 373,
+    "y": 6202,
+    "w": 159,
+    "h": 42,
+    "bottom": 6243,
+    "text": "All contact links",
+    "tag": "A",
+    "href": "/contact",
+    "display": "flex",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 426,
+    "y": 6372,
+    "w": 54,
+    "h": 20,
+    "bottom": 6392,
+    "text": "Projects",
+    "tag": "A",
+    "href": "/projects",
+    "display": "block",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 426,
+    "y": 6402,
+    "w": 39,
+    "h": 20,
+    "bottom": 6422,
+    "text": "About",
+    "tag": "A",
+    "href": "/about",
+    "display": "block",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 426,
+    "y": 6432,
+    "w": 74,
+    "h": 20,
+    "bottom": 6452,
+    "text": "Experience",
+    "tag": "A",
+    "href": "/experience",
+    "display": "block",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 426,
+    "y": 6462,
+    "w": 53,
+    "h": 20,
+    "bottom": 6482,
+    "text": "R\u00e9sum\u00e9",
+    "tag": "A",
+    "href": "/resume",
+    "display": "block",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 426,
+    "y": 6492,
+    "w": 52,
+    "h": 20,
+    "bottom": 6512,
+    "text": "Contact",
+    "tag": "A",
+    "href": "/contact",
+    "display": "block",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 582,
+    "y": 6372,
+    "w": 40,
+    "h": 40,
+    "bottom": 6412,
+    "text": "GitHub",
+    "tag": "A",
+    "href": "https://github.com/MghongoDev",
+    "display": "flex",
+    "fs": 16,
+    "inline": false
+   },
+   {
+    "x": 638,
+    "y": 6372,
+    "w": 40,
+    "h": 40,
+    "bottom": 6412,
+    "text": "LinkedIn",
+    "tag": "A",
+    "href": "https://www.linkedin.com/in/david-mwandairo/",
+    "display": "flex",
+    "fs": 16,
+    "inline": false
+   },
+   {
+    "x": 694,
+    "y": 6372,
+    "w": 40,
+    "h": 40,
+    "bottom": 6412,
+    "text": "Email",
+    "tag": "A",
+    "href": "mailto:mwandairodavid@gmail.com",
+    "display": "flex",
+    "fs": 16,
+    "inline": false
+   }
+  ],
+  "tinyTargets": [
+   {
+    "x": -1,
+    "y": -1,
+    "w": 1,
+    "h": 1,
+    "bottom": 0,
+    "text": "Skip to content",
+    "tag": "A",
+    "href": "#main",
+    "display": "block",
+    "fs": 16,
+    "inline": false
+   },
+   {
+    "x": 309,
+    "y": 22,
+    "w": 54,
+    "h": 20,
+    "bottom": 42,
+    "text": "Projects",
+    "tag": "A",
+    "href": "/projects",
+    "display": "block",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 391,
+    "y": 22,
+    "w": 39,
+    "h": 20,
+    "bottom": 42,
+    "text": "About",
+    "tag": "A",
+    "href": "/about",
+    "display": "block",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 458,
+    "y": 22,
+    "w": 74,
+    "h": 20,
+    "bottom": 42,
+    "text": "Experience",
+    "tag": "A",
+    "href": "/experience",
+    "display": "block",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 560,
+    "y": 22,
+    "w": 53,
+    "h": 20,
+    "bottom": 42,
+    "text": "R\u00e9sum\u00e9",
+    "tag": "A",
+    "href": "/resume",
+    "display": "block",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 426,
+    "y": 6372,
+    "w": 54,
+    "h": 20,
+    "bottom": 6392,
+    "text": "Projects",
+    "tag": "A",
+    "href": "/projects",
+    "display": "block",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 426,
+    "y": 6402,
+    "w": 39,
+    "h": 20,
+    "bottom": 6422,
+    "text": "About",
+    "tag": "A",
+    "href": "/about",
+    "display": "block",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 426,
+    "y": 6432,
+    "w": 74,
+    "h": 20,
+    "bottom": 6452,
+    "text": "Experience",
+    "tag": "A",
+    "href": "/experience",
+    "display": "block",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 426,
+    "y": 6462,
+    "w": 53,
+    "h": 20,
+    "bottom": 6482,
+    "text": "R\u00e9sum\u00e9",
+    "tag": "A",
+    "href": "/resume",
+    "display": "block",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 426,
+    "y": 6492,
+    "w": 52,
+    "h": 20,
+    "bottom": 6512,
+    "text": "Contact",
+    "tag": "A",
+    "href": "/contact",
+    "display": "block",
+    "fs": 14,
+    "inline": false
+   }
+  ],
+  "imagesMissingAlt": [],
+  "imagesNotLoaded": 0,
+  "images": 3,
+  "headings": [
+   {
+    "level": 1,
+    "text": "DavidMwandairo."
+   },
+   {
+    "level": 2,
+    "text": "Systems that shipped."
+   },
+   {
+    "level": 3,
+    "text": "MarketFeed Lakehouse"
+   },
+   {
+    "level": 3,
+    "text": "Fineract Analytics Platform"
+   },
+   {
+    "level": 3,
+    "text": "SignalTel Churn Intelligence"
+   },
+   {
+    "level": 3,
+    "text": "Tembo Hotel Analysis"
+   },
+   {
+    "level": 2,
+    "text": "Four disciplines, one pipeline."
+   },
+   {
+    "level": 3,
+    "text": "Data Engineering"
+   },
+   {
+    "level": 3,
+    "text": "Analytics Engineering"
+   },
+   {
+    "level": 3,
+    "text": "Machine Learning & Data Science"
+   },
+   {
+    "level": 3,
+    "text": "Dashboards & Storytelling"
+   },
+   {
+    "level": 2,
+    "text": "Have data that misbehaves?"
+   }
+  ],
+  "headingSkips": [],
+  "unnamed": [],
+  "revealsHidden": 0,
+  "overflow": [
+   {
+    "tag": "DIV",
+    "cls": "absolute -top-32 right-[-10%] h-[420px] w-[420px] rounded-fu",
+    "x": 414,
+    "right": 834,
+    "w": 420
+   },
+   {
+    "tag": "DIV",
+    "cls": "absolute bottom-[-20%] left-[-10%] h-[480px] w-[480px] round",
+    "x": -76,
+    "right": 404,
+    "w": 480
+   }
+  ],
+  "revealFailures": [],
+  "zoom": {
+   "overflow": 130,
+   "clipped": [
+    {
+     "tag": "A",
+     "text": "Skip to content"
+    }
+   ],
+   "docW": 758,
+   "vw": 768
+  },
+  "afterScroll": {
+   "viewport": {
+    "w": 768,
+    "h": 1024,
+    "scrollW": 758,
+    "scrollH": 6641
+   },
+   "textIssues": [
+    {
+     "text": "scroll",
+     "ratio": "3.77",
+     "fs": 10,
+     "weight": "400",
+     "tag": "DIV",
+     "cls": "scroll-cue absolute bottom-6 left-1/2 -translate-x",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Python",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "SQL",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "PostgreSQL",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "ClickHouse",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "dbt",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Airflow",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Kafka",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Debezium",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "DuckDB",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Docker",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Terraform",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "FastAPI",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "scikit-learn",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Power BI",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Grafana",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Great Expectations",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Prometheus",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Git",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Python",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "SQL",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "PostgreSQL",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "ClickHouse",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "dbt",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Airflow",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Kafka",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Debezium",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "DuckDB",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Docker",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Terraform",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "FastAPI",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "scikit-learn",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Power BI",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Grafana",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Great Expectations",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Prometheus",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Git",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Featured work",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "P",
+     "cls": "font-mono text-xs uppercase tracking-[0.2em] text-",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "What I do",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "P",
+     "cls": "font-mono text-xs uppercase tracking-[0.2em] text-",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Next step",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "P",
+     "cls": "font-mono text-xs uppercase tracking-[0.2em] text-",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    }
+   ],
+   "targets": [
+    {
+     "x": -1,
+     "y": -1,
+     "w": 1,
+     "h": 1,
+     "bottom": 0,
+     "text": "Skip to content",
+     "tag": "A",
+     "href": "#main",
+     "display": "block",
+     "fs": 16,
+     "inline": false
+    },
+    {
+     "x": 24,
+     "y": 20,
+     "w": 28,
+     "h": 24,
+     "bottom": 44,
+     "text": "DM_",
+     "tag": "A",
+     "href": "/",
+     "display": "block",
+     "fs": 16,
+     "inline": false
+    },
+    {
+     "x": 309,
+     "y": 22,
+     "w": 54,
+     "h": 20,
+     "bottom": 42,
+     "text": "Projects",
+     "tag": "A",
+     "href": "/projects",
+     "display": "block",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 391,
+     "y": 22,
+     "w": 39,
+     "h": 20,
+     "bottom": 42,
+     "text": "About",
+     "tag": "A",
+     "href": "/about",
+     "display": "block",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 458,
+     "y": 22,
+     "w": 74,
+     "h": 20,
+     "bottom": 42,
+     "text": "Experience",
+     "tag": "A",
+     "href": "/experience",
+     "display": "block",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 560,
+     "y": 22,
+     "w": 53,
+     "h": 20,
+     "bottom": 42,
+     "text": "R\u00e9sum\u00e9",
+     "tag": "A",
+     "href": "/resume",
+     "display": "block",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 641,
+     "y": 17,
+     "w": 93,
+     "h": 30,
+     "bottom": 47,
+     "text": "Let's talk",
+     "tag": "A",
+     "href": "/contact",
+     "display": "flex",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 24,
+     "y": 654,
+     "w": 194,
+     "h": 40,
+     "bottom": 694,
+     "text": "View case studies\n\u2192",
+     "tag": "A",
+     "href": "/projects",
+     "display": "flex",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 234,
+     "y": 653,
+     "w": 107,
+     "h": 42,
+     "bottom": 695,
+     "text": "R\u00e9sum\u00e9",
+     "tag": "A",
+     "href": "/resume",
+     "display": "flex",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 226,
+     "y": 6203,
+     "w": 131,
+     "h": 40,
+     "bottom": 6242,
+     "text": "Email me\n\u2197",
+     "tag": "A",
+     "href": "mailto:mwandairodavid@gmail.com",
+     "display": "flex",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 373,
+     "y": 6202,
+     "w": 159,
+     "h": 42,
+     "bottom": 6243,
+     "text": "All contact links",
+     "tag": "A",
+     "href": "/contact",
+     "display": "flex",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 426,
+     "y": 6372,
+     "w": 54,
+     "h": 20,
+     "bottom": 6392,
+     "text": "Projects",
+     "tag": "A",
+     "href": "/projects",
+     "display": "block",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 426,
+     "y": 6402,
+     "w": 39,
+     "h": 20,
+     "bottom": 6422,
+     "text": "About",
+     "tag": "A",
+     "href": "/about",
+     "display": "block",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 426,
+     "y": 6432,
+     "w": 74,
+     "h": 20,
+     "bottom": 6452,
+     "text": "Experience",
+     "tag": "A",
+     "href": "/experience",
+     "display": "block",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 426,
+     "y": 6462,
+     "w": 53,
+     "h": 20,
+     "bottom": 6482,
+     "text": "R\u00e9sum\u00e9",
+     "tag": "A",
+     "href": "/resume",
+     "display": "block",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 426,
+     "y": 6492,
+     "w": 52,
+     "h": 20,
+     "bottom": 6512,
+     "text": "Contact",
+     "tag": "A",
+     "href": "/contact",
+     "display": "block",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 582,
+     "y": 6372,
+     "w": 40,
+     "h": 40,
+     "bottom": 6412,
+     "text": "GitHub",
+     "tag": "A",
+     "href": "https://github.com/MghongoDev",
+     "display": "flex",
+     "fs": 16,
+     "inline": false
+    },
+    {
+     "x": 638,
+     "y": 6372,
+     "w": 40,
+     "h": 40,
+     "bottom": 6412,
+     "text": "LinkedIn",
+     "tag": "A",
+     "href": "https://www.linkedin.com/in/david-mwandairo/",
+     "display": "flex",
+     "fs": 16,
+     "inline": false
+    },
+    {
+     "x": 694,
+     "y": 6372,
+     "w": 40,
+     "h": 40,
+     "bottom": 6412,
+     "text": "Email",
+     "tag": "A",
+     "href": "mailto:mwandairodavid@gmail.com",
+     "display": "flex",
+     "fs": 16,
+     "inline": false
+    }
+   ],
+   "tinyTargets": [
+    {
+     "x": -1,
+     "y": -1,
+     "w": 1,
+     "h": 1,
+     "bottom": 0,
+     "text": "Skip to content",
+     "tag": "A",
+     "href": "#main",
+     "display": "block",
+     "fs": 16,
+     "inline": false
+    },
+    {
+     "x": 309,
+     "y": 22,
+     "w": 54,
+     "h": 20,
+     "bottom": 42,
+     "text": "Projects",
+     "tag": "A",
+     "href": "/projects",
+     "display": "block",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 391,
+     "y": 22,
+     "w": 39,
+     "h": 20,
+     "bottom": 42,
+     "text": "About",
+     "tag": "A",
+     "href": "/about",
+     "display": "block",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 458,
+     "y": 22,
+     "w": 74,
+     "h": 20,
+     "bottom": 42,
+     "text": "Experience",
+     "tag": "A",
+     "href": "/experience",
+     "display": "block",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 560,
+     "y": 22,
+     "w": 53,
+     "h": 20,
+     "bottom": 42,
+     "text": "R\u00e9sum\u00e9",
+     "tag": "A",
+     "href": "/resume",
+     "display": "block",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 426,
+     "y": 6372,
+     "w": 54,
+     "h": 20,
+     "bottom": 6392,
+     "text": "Projects",
+     "tag": "A",
+     "href": "/projects",
+     "display": "block",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 426,
+     "y": 6402,
+     "w": 39,
+     "h": 20,
+     "bottom": 6422,
+     "text": "About",
+     "tag": "A",
+     "href": "/about",
+     "display": "block",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 426,
+     "y": 6432,
+     "w": 74,
+     "h": 20,
+     "bottom": 6452,
+     "text": "Experience",
+     "tag": "A",
+     "href": "/experience",
+     "display": "block",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 426,
+     "y": 6462,
+     "w": 53,
+     "h": 20,
+     "bottom": 6482,
+     "text": "R\u00e9sum\u00e9",
+     "tag": "A",
+     "href": "/resume",
+     "display": "block",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 426,
+     "y": 6492,
+     "w": 52,
+     "h": 20,
+     "bottom": 6512,
+     "text": "Contact",
+     "tag": "A",
+     "href": "/contact",
+     "display": "block",
+     "fs": 14,
+     "inline": false
+    }
+   ],
+   "imagesMissingAlt": [],
+   "imagesNotLoaded": 0,
+   "images": 3,
+   "headings": [
+    {
+     "level": 1,
+     "text": "DavidMwandairo."
+    },
+    {
+     "level": 2,
+     "text": "Systems that shipped."
+    },
+    {
+     "level": 3,
+     "text": "MarketFeed Lakehouse"
+    },
+    {
+     "level": 3,
+     "text": "Fineract Analytics Platform"
+    },
+    {
+     "level": 3,
+     "text": "SignalTel Churn Intelligence"
+    },
+    {
+     "level": 3,
+     "text": "Tembo Hotel Analysis"
+    },
+    {
+     "level": 2,
+     "text": "Four disciplines, one pipeline."
+    },
+    {
+     "level": 3,
+     "text": "Data Engineering"
+    },
+    {
+     "level": 3,
+     "text": "Analytics Engineering"
+    },
+    {
+     "level": 3,
+     "text": "Machine Learning & Data Science"
+    },
+    {
+     "level": 3,
+     "text": "Dashboards & Storytelling"
+    },
+    {
+     "level": 2,
+     "text": "Have data that misbehaves?"
+    }
+   ],
+   "headingSkips": [],
+   "unnamed": [],
+   "revealsHidden": 0,
+   "overflow": [
+    {
+     "tag": "DIV",
+     "cls": "absolute -top-32 right-[-10%] h-[420px] w-[420px] rounded-fu",
+     "x": 414,
+     "right": 834,
+     "w": 420
+    },
+    {
+     "tag": "DIV",
+     "cls": "absolute bottom-[-20%] left-[-10%] h-[480px] w-[480px] round",
+     "x": -76,
+     "right": 404,
+     "w": 480
+    }
+   ]
+  }
+ },
+ "phone": {
+  "viewport": {
+   "w": 390,
+   "h": 844,
+   "scrollW": 390,
+   "scrollH": 6857
+  },
+  "textIssues": [
+   {
+    "text": "scroll",
+    "ratio": "3.77",
+    "fs": 10,
+    "weight": "400",
+    "tag": "DIV",
+    "cls": "scroll-cue absolute bottom-6 left-1/2 -translate-x",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Python",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "SQL",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "PostgreSQL",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "ClickHouse",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "dbt",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Airflow",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Kafka",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Debezium",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "DuckDB",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Docker",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Terraform",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "FastAPI",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "scikit-learn",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Power BI",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Grafana",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Great Expectations",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Prometheus",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Git",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Python",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "SQL",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "PostgreSQL",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "ClickHouse",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "dbt",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Airflow",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Kafka",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Debezium",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "DuckDB",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Docker",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Terraform",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "FastAPI",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "scikit-learn",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Power BI",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Grafana",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Great Expectations",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Prometheus",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Git",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Featured work",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "P",
+    "cls": "font-mono text-xs uppercase tracking-[0.2em] text-",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "What I do",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "P",
+    "cls": "font-mono text-xs uppercase tracking-[0.2em] text-",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   },
+   {
+    "text": "Next step",
+    "ratio": "3.77",
+    "fs": 12,
+    "weight": "400",
+    "tag": "P",
+    "cls": "font-mono text-xs uppercase tracking-[0.2em] text-",
+    "fg": "rgb(92, 111, 108)",
+    "bg": "rgb(5,8,10)"
+   }
+  ],
+  "targets": [
+   {
+    "x": -1,
+    "y": -1,
+    "w": 1,
+    "h": 1,
+    "bottom": 0,
+    "text": "Skip to content",
+    "tag": "A",
+    "href": "#main",
+    "display": "block",
+    "fs": 16,
+    "inline": false
+   },
+   {
+    "x": 24,
+    "y": 20,
+    "w": 28,
+    "h": 24,
+    "bottom": 44,
+    "text": "DM_",
+    "tag": "A",
+    "href": "/",
+    "display": "block",
+    "fs": 16,
+    "inline": false
+   },
+   {
+    "x": 326,
+    "y": 12,
+    "w": 40,
+    "h": 40,
+    "bottom": 52,
+    "text": "Open menu",
+    "tag": "BUTTON",
+    "href": null,
+    "display": "flex",
+    "fs": 16,
+    "inline": false
+   },
+   {
+    "x": 24,
+    "y": 554,
+    "w": 194,
+    "h": 40,
+    "bottom": 594,
+    "text": "View case studies\n\u2192",
+    "tag": "A",
+    "href": "/projects",
+    "display": "flex",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 234,
+    "y": 553,
+    "w": 107,
+    "h": 42,
+    "bottom": 595,
+    "text": "R\u00e9sum\u00e9",
+    "tag": "A",
+    "href": "/resume",
+    "display": "flex",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 42,
+    "y": 6170,
+    "w": 131,
+    "h": 40,
+    "bottom": 6210,
+    "text": "Email me\n\u2197",
+    "tag": "A",
+    "href": "mailto:mwandairodavid@gmail.com",
+    "display": "flex",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 189,
+    "y": 6169,
+    "w": 159,
+    "h": 42,
+    "bottom": 6211,
+    "text": "All contact links",
+    "tag": "A",
+    "href": "/contact",
+    "display": "flex",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 24,
+    "y": 6484,
+    "w": 54,
+    "h": 20,
+    "bottom": 6504,
+    "text": "Projects",
+    "tag": "A",
+    "href": "/projects",
+    "display": "block",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 24,
+    "y": 6514,
+    "w": 39,
+    "h": 20,
+    "bottom": 6534,
+    "text": "About",
+    "tag": "A",
+    "href": "/about",
+    "display": "block",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 24,
+    "y": 6544,
+    "w": 74,
+    "h": 20,
+    "bottom": 6564,
+    "text": "Experience",
+    "tag": "A",
+    "href": "/experience",
+    "display": "block",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 24,
+    "y": 6574,
+    "w": 53,
+    "h": 20,
+    "bottom": 6594,
+    "text": "R\u00e9sum\u00e9",
+    "tag": "A",
+    "href": "/resume",
+    "display": "block",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 24,
+    "y": 6604,
+    "w": 52,
+    "h": 20,
+    "bottom": 6624,
+    "text": "Contact",
+    "tag": "A",
+    "href": "/contact",
+    "display": "block",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 24,
+    "y": 6664,
+    "w": 40,
+    "h": 40,
+    "bottom": 6704,
+    "text": "GitHub",
+    "tag": "A",
+    "href": "https://github.com/MghongoDev",
+    "display": "flex",
+    "fs": 16,
+    "inline": false
+   },
+   {
+    "x": 80,
+    "y": 6664,
+    "w": 40,
+    "h": 40,
+    "bottom": 6704,
+    "text": "LinkedIn",
+    "tag": "A",
+    "href": "https://www.linkedin.com/in/david-mwandairo/",
+    "display": "flex",
+    "fs": 16,
+    "inline": false
+   },
+   {
+    "x": 136,
+    "y": 6664,
+    "w": 40,
+    "h": 40,
+    "bottom": 6704,
+    "text": "Email",
+    "tag": "A",
+    "href": "mailto:mwandairodavid@gmail.com",
+    "display": "flex",
+    "fs": 16,
+    "inline": false
+   }
+  ],
+  "tinyTargets": [
+   {
+    "x": -1,
+    "y": -1,
+    "w": 1,
+    "h": 1,
+    "bottom": 0,
+    "text": "Skip to content",
+    "tag": "A",
+    "href": "#main",
+    "display": "block",
+    "fs": 16,
+    "inline": false
+   },
+   {
+    "x": 24,
+    "y": 6484,
+    "w": 54,
+    "h": 20,
+    "bottom": 6504,
+    "text": "Projects",
+    "tag": "A",
+    "href": "/projects",
+    "display": "block",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 24,
+    "y": 6514,
+    "w": 39,
+    "h": 20,
+    "bottom": 6534,
+    "text": "About",
+    "tag": "A",
+    "href": "/about",
+    "display": "block",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 24,
+    "y": 6544,
+    "w": 74,
+    "h": 20,
+    "bottom": 6564,
+    "text": "Experience",
+    "tag": "A",
+    "href": "/experience",
+    "display": "block",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 24,
+    "y": 6574,
+    "w": 53,
+    "h": 20,
+    "bottom": 6594,
+    "text": "R\u00e9sum\u00e9",
+    "tag": "A",
+    "href": "/resume",
+    "display": "block",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 24,
+    "y": 6604,
+    "w": 52,
+    "h": 20,
+    "bottom": 6624,
+    "text": "Contact",
+    "tag": "A",
+    "href": "/contact",
+    "display": "block",
+    "fs": 14,
+    "inline": false
+   }
+  ],
+  "imagesMissingAlt": [],
+  "imagesNotLoaded": 0,
+  "images": 3,
+  "headings": [
+   {
+    "level": 1,
+    "text": "DavidMwandairo."
+   },
+   {
+    "level": 2,
+    "text": "Systems that shipped."
+   },
+   {
+    "level": 3,
+    "text": "MarketFeed Lakehouse"
+   },
+   {
+    "level": 3,
+    "text": "Fineract Analytics Platform"
+   },
+   {
+    "level": 3,
+    "text": "SignalTel Churn Intelligence"
+   },
+   {
+    "level": 3,
+    "text": "Tembo Hotel Analysis"
+   },
+   {
+    "level": 2,
+    "text": "Four disciplines, one pipeline."
+   },
+   {
+    "level": 3,
+    "text": "Data Engineering"
+   },
+   {
+    "level": 3,
+    "text": "Analytics Engineering"
+   },
+   {
+    "level": 3,
+    "text": "Machine Learning & Data Science"
+   },
+   {
+    "level": 3,
+    "text": "Dashboards & Storytelling"
+   },
+   {
+    "level": 2,
+    "text": "Have data that misbehaves?"
+   }
+  ],
+  "headingSkips": [],
+  "unnamed": [],
+  "revealsHidden": 0,
+  "overflow": [
+   {
+    "tag": "DIV",
+    "cls": "absolute -top-32 right-[-10%] h-[420px] w-[420px] rounded-fu",
+    "x": 9,
+    "right": 429,
+    "w": 420
+   },
+   {
+    "tag": "DIV",
+    "cls": "absolute bottom-[-20%] left-[-10%] h-[480px] w-[480px] round",
+    "x": -39,
+    "right": 441,
+    "w": 480
+   }
+  ],
+  "revealFailures": [],
+  "zoom": {
+   "overflow": 0,
+   "clipped": [
+    {
+     "tag": "A",
+     "text": "Skip to content"
+    },
+    {
+     "tag": "H3",
+     "text": "MarketFeed Lakehouse"
+    },
+    {
+     "tag": "A",
+     "text": "{ }DebeziumKafkaClickHousedbtFineract Analytics Pl"
+    },
+    {
+     "tag": "P",
+     "text": "Apache Fineract \u2192 PostgreSQL \u2192 Debezium/Kafka \u2192 Cl"
+    },
+    {
+     "tag": "A",
+     "text": "scikit-learnFastAPIMachine LearningDockerSignalTel"
+    },
+    {
+     "tag": "H3",
+     "text": "SignalTel Churn Intelligence"
+    },
+    {
+     "tag": "P",
+     "text": "flagship builds"
+    },
+    {
+     "tag": "P",
+     "text": "7,021"
+    },
+    {
+     "tag": "P",
+     "text": "customers scored"
+    },
+    {
+     "tag": "P",
+     "text": "0.84"
+    },
+    {
+     "tag": "P",
+     "text": "DAX measures shipped"
+    },
+    {
+     "tag": "H2",
+     "text": "Four disciplines, one pipeline."
+    },
+    {
+     "tag": "H2",
+     "text": "Have data that misbehaves?"
+    }
+   ],
+   "docW": 390,
+   "vw": 390
+  },
+  "afterScroll": {
+   "viewport": {
+    "w": 390,
+    "h": 844,
+    "scrollW": 390,
+    "scrollH": 6857
+   },
+   "textIssues": [
+    {
+     "text": "scroll",
+     "ratio": "3.77",
+     "fs": 10,
+     "weight": "400",
+     "tag": "DIV",
+     "cls": "scroll-cue absolute bottom-6 left-1/2 -translate-x",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Python",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "SQL",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "PostgreSQL",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "ClickHouse",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "dbt",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Airflow",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Kafka",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Debezium",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "DuckDB",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Docker",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Terraform",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "FastAPI",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "scikit-learn",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Power BI",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Grafana",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Great Expectations",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Prometheus",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Git",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Python",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "SQL",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "PostgreSQL",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "ClickHouse",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "dbt",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Airflow",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Kafka",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Debezium",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "DuckDB",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Docker",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Terraform",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "FastAPI",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "scikit-learn",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Power BI",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Grafana",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Great Expectations",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Prometheus",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Git",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "SPAN",
+     "cls": "whitespace-nowrap font-mono text-xs uppercase trac",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Featured work",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "P",
+     "cls": "font-mono text-xs uppercase tracking-[0.2em] text-",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "What I do",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "P",
+     "cls": "font-mono text-xs uppercase tracking-[0.2em] text-",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    },
+    {
+     "text": "Next step",
+     "ratio": "3.77",
+     "fs": 12,
+     "weight": "400",
+     "tag": "P",
+     "cls": "font-mono text-xs uppercase tracking-[0.2em] text-",
+     "fg": "rgb(92, 111, 108)",
+     "bg": "rgb(5,8,10)"
+    }
+   ],
+   "targets": [
+    {
+     "x": -1,
+     "y": -1,
+     "w": 1,
+     "h": 1,
+     "bottom": 0,
+     "text": "Skip to content",
+     "tag": "A",
+     "href": "#main",
+     "display": "block",
+     "fs": 16,
+     "inline": false
+    },
+    {
+     "x": 24,
+     "y": 20,
+     "w": 28,
+     "h": 24,
+     "bottom": 44,
+     "text": "DM_",
+     "tag": "A",
+     "href": "/",
+     "display": "block",
+     "fs": 16,
+     "inline": false
+    },
+    {
+     "x": 326,
+     "y": 12,
+     "w": 40,
+     "h": 40,
+     "bottom": 52,
+     "text": "Open menu",
+     "tag": "BUTTON",
+     "href": null,
+     "display": "flex",
+     "fs": 16,
+     "inline": false
+    },
+    {
+     "x": 24,
+     "y": 554,
+     "w": 194,
+     "h": 40,
+     "bottom": 594,
+     "text": "View case studies\n\u2192",
+     "tag": "A",
+     "href": "/projects",
+     "display": "flex",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 234,
+     "y": 553,
+     "w": 107,
+     "h": 42,
+     "bottom": 595,
+     "text": "R\u00e9sum\u00e9",
+     "tag": "A",
+     "href": "/resume",
+     "display": "flex",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 42,
+     "y": 6170,
+     "w": 131,
+     "h": 40,
+     "bottom": 6210,
+     "text": "Email me\n\u2197",
+     "tag": "A",
+     "href": "mailto:mwandairodavid@gmail.com",
+     "display": "flex",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 189,
+     "y": 6169,
+     "w": 159,
+     "h": 42,
+     "bottom": 6211,
+     "text": "All contact links",
+     "tag": "A",
+     "href": "/contact",
+     "display": "flex",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 24,
+     "y": 6484,
+     "w": 54,
+     "h": 20,
+     "bottom": 6504,
+     "text": "Projects",
+     "tag": "A",
+     "href": "/projects",
+     "display": "block",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 24,
+     "y": 6514,
+     "w": 39,
+     "h": 20,
+     "bottom": 6534,
+     "text": "About",
+     "tag": "A",
+     "href": "/about",
+     "display": "block",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 24,
+     "y": 6544,
+     "w": 74,
+     "h": 20,
+     "bottom": 6564,
+     "text": "Experience",
+     "tag": "A",
+     "href": "/experience",
+     "display": "block",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 24,
+     "y": 6574,
+     "w": 53,
+     "h": 20,
+     "bottom": 6594,
+     "text": "R\u00e9sum\u00e9",
+     "tag": "A",
+     "href": "/resume",
+     "display": "block",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 24,
+     "y": 6604,
+     "w": 52,
+     "h": 20,
+     "bottom": 6624,
+     "text": "Contact",
+     "tag": "A",
+     "href": "/contact",
+     "display": "block",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 24,
+     "y": 6664,
+     "w": 40,
+     "h": 40,
+     "bottom": 6704,
+     "text": "GitHub",
+     "tag": "A",
+     "href": "https://github.com/MghongoDev",
+     "display": "flex",
+     "fs": 16,
+     "inline": false
+    },
+    {
+     "x": 80,
+     "y": 6664,
+     "w": 40,
+     "h": 40,
+     "bottom": 6704,
+     "text": "LinkedIn",
+     "tag": "A",
+     "href": "https://www.linkedin.com/in/david-mwandairo/",
+     "display": "flex",
+     "fs": 16,
+     "inline": false
+    },
+    {
+     "x": 136,
+     "y": 6664,
+     "w": 40,
+     "h": 40,
+     "bottom": 6704,
+     "text": "Email",
+     "tag": "A",
+     "href": "mailto:mwandairodavid@gmail.com",
+     "display": "flex",
+     "fs": 16,
+     "inline": false
+    }
+   ],
+   "tinyTargets": [
+    {
+     "x": -1,
+     "y": -1,
+     "w": 1,
+     "h": 1,
+     "bottom": 0,
+     "text": "Skip to content",
+     "tag": "A",
+     "href": "#main",
+     "display": "block",
+     "fs": 16,
+     "inline": false
+    },
+    {
+     "x": 24,
+     "y": 6484,
+     "w": 54,
+     "h": 20,
+     "bottom": 6504,
+     "text": "Projects",
+     "tag": "A",
+     "href": "/projects",
+     "display": "block",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 24,
+     "y": 6514,
+     "w": 39,
+     "h": 20,
+     "bottom": 6534,
+     "text": "About",
+     "tag": "A",
+     "href": "/about",
+     "display": "block",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 24,
+     "y": 6544,
+     "w": 74,
+     "h": 20,
+     "bottom": 6564,
+     "text": "Experience",
+     "tag": "A",
+     "href": "/experience",
+     "display": "block",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 24,
+     "y": 6574,
+     "w": 53,
+     "h": 20,
+     "bottom": 6594,
+     "text": "R\u00e9sum\u00e9",
+     "tag": "A",
+     "href": "/resume",
+     "display": "block",
+     "fs": 14,
+     "inline": false
+    },
+    {
+     "x": 24,
+     "y": 6604,
+     "w": 52,
+     "h": 20,
+     "bottom": 6624,
+     "text": "Contact",
+     "tag": "A",
+     "href": "/contact",
+     "display": "block",
+     "fs": 14,
+     "inline": false
+    }
+   ],
+   "imagesMissingAlt": [],
+   "imagesNotLoaded": 0,
+   "images": 3,
+   "headings": [
+    {
+     "level": 1,
+     "text": "DavidMwandairo."
+    },
+    {
+     "level": 2,
+     "text": "Systems that shipped."
+    },
+    {
+     "level": 3,
+     "text": "MarketFeed Lakehouse"
+    },
+    {
+     "level": 3,
+     "text": "Fineract Analytics Platform"
+    },
+    {
+     "level": 3,
+     "text": "SignalTel Churn Intelligence"
+    },
+    {
+     "level": 3,
+     "text": "Tembo Hotel Analysis"
+    },
+    {
+     "level": 2,
+     "text": "Four disciplines, one pipeline."
+    },
+    {
+     "level": 3,
+     "text": "Data Engineering"
+    },
+    {
+     "level": 3,
+     "text": "Analytics Engineering"
+    },
+    {
+     "level": 3,
+     "text": "Machine Learning & Data Science"
+    },
+    {
+     "level": 3,
+     "text": "Dashboards & Storytelling"
+    },
+    {
+     "level": 2,
+     "text": "Have data that misbehaves?"
+    }
+   ],
+   "headingSkips": [],
+   "unnamed": [],
+   "revealsHidden": 0,
+   "overflow": [
+    {
+     "tag": "DIV",
+     "cls": "absolute -top-32 right-[-10%] h-[420px] w-[420px] rounded-fu",
+     "x": 9,
+     "right": 429,
+     "w": 420
+    },
+    {
+     "tag": "DIV",
+     "cls": "absolute bottom-[-20%] left-[-10%] h-[480px] w-[480px] round",
+     "x": -39,
+     "right": 441,
+     "w": 480
+    }
+   ]
+  }
+ }
+}

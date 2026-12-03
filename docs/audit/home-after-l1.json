@@ -1,0 +1,509 @@
+{
+ "desktop": {
+  "viewport": {
+   "w": 1440,
+   "h": 900,
+   "scrollW": 1430,
+   "scrollH": 5776
+  },
+  "textIssues": [],
+  "targets": [
+   {
+    "x": -1,
+    "y": -1,
+    "w": 1,
+    "h": 1,
+    "bottom": 0,
+    "text": "Skip to content",
+    "tag": "A",
+    "href": "#main",
+    "display": "block",
+    "fs": 16,
+    "inline": false
+   },
+   {
+    "x": 163,
+    "y": 10,
+    "w": 28,
+    "h": 44,
+    "bottom": 54,
+    "text": "DM\n_",
+    "tag": "A",
+    "href": "/",
+    "display": "flex",
+    "fs": 16,
+    "inline": false
+   },
+   {
+    "x": 924,
+    "y": 10,
+    "w": 39,
+    "h": 44,
+    "bottom": 54,
+    "text": "About",
+    "tag": "A",
+    "href": "/about",
+    "display": "flex",
+    "fs": 14,
+    "inline": false
+   },
+   {
+    "x": 756,
+    "y": 5441,
+    "w": 39,
+    "h": 44,
+    "bottom": 5485,
+    "text": "About",
+    "tag": "A",
+    "href": "/about",
+    "display": "flex",
+    "fs": 14,
+    "inline": false
+   }
+  ],
+  "tinyTargets": [
+   {
+    "x": -1,
+    "y": -1,
+    "w": 1,
+    "h": 1,
+    "bottom": 0,
+    "text": "Skip to content",
+    "tag": "A",
+    "href": "#main",
+    "display": "block",
+    "fs": 16,
+    "inline": false
+   }
+  ],
+  "imagesMissingAlt": [],
+  "imagesNotLoaded": 0,
+  "images": 3,
+  "headings": [
+   {
+    "level": 1,
+    "text": "DavidMwandairo."
+   },
+   {
+    "level": 2,
+    "text": "Systems that shipped."
+   },
+   {
+    "level": 3,
+    "text": "MarketFeed Lakehouse"
+   },
+   {
+    "level": 3,
+    "text": "Fineract Analytics Platform"
+   },
+   {
+    "level": 3,
+    "text": "SignalTel Churn Intelligence"
+   },
+   {
+    "level": 3,
+    "text": "Tembo Hotel Analysis"
+   },
+   {
+    "level": 2,
+    "text": "Four disciplines, one pipeline."
+   },
+   {
+    "level": 3,
+    "text": "Data Engineering"
+   },
+   {
+    "level": 3,
+    "text": "Analytics Engineering"
+   },
+   {
+    "level": 3,
+    "text": "Machine Learning & Data Science"
+   },
+   {
+    "level": 3,
+    "text": "Dashboards & Storytelling"
+   },
+   {
+    "level": 2,
+    "text": "Have data that misbehaves?"
+   }
+  ],
+  "headingSkips": [],
+  "unnamed": [],
+  "revealsHidden": 0,
+  "overflow": [
+   {
+    "tag": "DIV",
+    "cls": "absolute -top-32 right-[-10%] h-[420px] w-[420px] rounded-fu",
+    "x": 1153,
+    "right": 1573,
+    "w": 420
+   },
+   {
+    "tag": "DIV",
+    "cls": "absolute bottom-[-20%] left-[-10%] h-[480px] w-[480px] round",
+    "x": -143,
+    "right": 337,
+    "w": 480
+   }
+  ],
+  "revealFailures": [],
+  "zoom": {
+   "overflow": -10,
+   "clipped": [
+    {
+     "tag": "A",
+     "text": "Skip to content"
+    }
+   ],
+   "docW": 1430,
+   "vw": 1440
+  },
+  "h1Label": "David Mwandairo."
+ },
+ "tablet": {
+  "viewport": {
+   "w": 768,
+   "h": 1024,
+   "scrollW": 758,
+   "scrollH": 6728
+  },
+  "textIssues": [],
+  "targets": [
+   {
+    "x": -1,
+    "y": -1,
+    "w": 1,
+    "h": 1,
+    "bottom": 0,
+    "text": "Skip to content",
+    "tag": "A",
+    "href": "#main",
+    "display": "block",
+    "fs": 16,
+    "inline": false
+   },
+   {
+    "x": 24,
+    "y": 10,
+    "w": 28,
+    "h": 44,
+    "bottom": 54,
+    "text": "DM\n_",
+    "tag": "A",
+    "href": "/",
+    "display": "flex",
+    "fs": 16,
+    "inline": false
+   },
+   {
+    "x": 24,
+    "y": 6309,
+    "w": 39,
+    "h": 44,
+    "bottom": 6353,
+    "text": "About",
+    "tag": "A",
+    "href": "/about",
+    "display": "flex",
+    "fs": 14,
+    "inline": false
+   }
+  ],
+  "tinyTargets": [
+   {
+    "x": -1,
+    "y": -1,
+    "w": 1,
+    "h": 1,
+    "bottom": 0,
+    "text": "Skip to content",
+    "tag": "A",
+    "href": "#main",
+    "display": "block",
+    "fs": 16,
+    "inline": false
+   }
+  ],
+  "imagesMissingAlt": [],
+  "imagesNotLoaded": 0,
+  "images": 3,
+  "headings": [
+   {
+    "level": 1,
+    "text": "DavidMwandairo."
+   },
+   {
+    "level": 2,
+    "text": "Systems that shipped."
+   },
+   {
+    "level": 3,
+    "text": "MarketFeed Lakehouse"
+   },
+   {
+    "level": 3,
+    "text": "Fineract Analytics Platform"
+   },
+   {
+    "level": 3,
+    "text": "SignalTel Churn Intelligence"
+   },
+   {
+    "level": 3,
+    "text": "Tembo Hotel Analysis"
+   },
+   {
+    "level": 2,
+    "text": "Four disciplines, one pipeline."
+   },
+   {
+    "level": 3,
+    "text": "Data Engineering"
+   },
+   {
+    "level": 3,
+    "text": "Analytics Engineering"
+   },
+   {
+    "level": 3,
+    "text": "Machine Learning & Data Science"
+   },
+   {
+    "level": 3,
+    "text": "Dashboards & Storytelling"
+   },
+   {
+    "level": 2,
+    "text": "Have data that misbehaves?"
+   }
+  ],
+  "headingSkips": [],
+  "unnamed": [],
+  "revealsHidden": 0,
+  "overflow": [
+   {
+    "tag": "DIV",
+    "cls": "absolute -top-32 right-[-10%] h-[420px] w-[420px] rounded-fu",
+    "x": 414,
+    "right": 834,
+    "w": 420
+   },
+   {
+    "tag": "DIV",
+    "cls": "absolute bottom-[-20%] left-[-10%] h-[480px] w-[480px] round",
+    "x": -76,
+    "right": 404,
+    "w": 480
+   }
+  ],
+  "revealFailures": [],
+  "zoom": {
+   "overflow": -10,
+   "clipped": [
+    {
+     "tag": "A",
+     "text": "Skip to content"
+    }
+   ],
+   "docW": 758,
+   "vw": 768
+  },
+  "h1Label": "David Mwandairo."
+ },
+ "phone": {
+  "viewport": {
+   "w": 390,
+   "h": 844,
+   "scrollW": 390,
+   "scrollH": 6538
+  },
+  "textIssues": [],
+  "targets": [
+   {
+    "x": -1,
+    "y": -1,
+    "w": 1,
+    "h": 1,
+    "bottom": 0,
+    "text": "Skip to content",
+    "tag": "A",
+    "href": "#main",
+    "display": "block",
+    "fs": 16,
+    "inline": false
+   },
+   {
+    "x": 24,
+    "y": 10,
+    "w": 28,
+    "h": 44,
+    "bottom": 54,
+    "text": "DM\n_",
+    "tag": "A",
+    "href": "/",
+    "display": "flex",
+    "fs": 16,
+    "inline": false
+   },
+   {
+    "x": 24,
+    "y": 6095,
+    "w": 39,
+    "h": 44,
+    "bottom": 6139,
+    "text": "About",
+    "tag": "A",
+    "href": "/about",
+    "display": "flex",
+    "fs": 14,
+    "inline": false
+   }
+  ],
+  "tinyTargets": [
+   {
+    "x": -1,
+    "y": -1,
+    "w": 1,
+    "h": 1,
+    "bottom": 0,
+    "text": "Skip to content",
+    "tag": "A",
+    "href": "#main",
+    "display": "block",
+    "fs": 16,
+    "inline": false
+   }
+  ],
+  "imagesMissingAlt": [],
+  "imagesNotLoaded": 0,
+  "images": 3,
+  "headings": [
+   {
+    "level": 1,
+    "text": "DavidMwandairo."
+   },
+   {
+    "level": 2,
+    "text": "Systems that shipped."
+   },
+   {
+    "level": 3,
+    "text": "MarketFeed Lakehouse"
+   },
+   {
+    "level": 3,
+    "text": "Fineract Analytics Platform"
+   },
+   {
+    "level": 3,
+    "text": "SignalTel Churn Intelligence"
+   },
+   {
+    "level": 3,
+    "text": "Tembo Hotel Analysis"
+   },
+   {
+    "level": 2,
+    "text": "Four disciplines, one pipeline."
+   },
+   {
+    "level": 3,
+    "text": "Data Engineering"
+   },
+   {
+    "level": 3,
+    "text": "Analytics Engineering"
+   },
+   {
+    "level": 3,
+    "text": "Machine Learning & Data Science"
+   },
+   {
+    "level": 3,
+    "text": "Dashboards & Storytelling"
+   },
+   {
+    "level": 2,
+    "text": "Have data that misbehaves?"
+   }
+  ],
+  "headingSkips": [],
+  "unnamed": [],
+  "revealsHidden": 0,
+  "overflow": [
+   {
+    "tag": "DIV",
+    "cls": "absolute -top-32 right-[-10%] h-[420px] w-[420px] rounded-fu",
+    "x": 9,
+    "right": 429,
+    "w": 420
+   },
+   {
+    "tag": "DIV",
+    "cls": "absolute bottom-[-20%] left-[-10%] h-[480px] w-[480px] round",
+    "x": -39,
+    "right": 441,
+    "w": 480
+   }
+  ],
+  "revealFailures": [],
+  "zoom": {
+   "overflow": 0,
+   "clipped": [
+    {
+     "tag": "A",
+     "text": "Skip to content"
+    },
+    {
+     "tag": "H3",
+     "text": "MarketFeed Lakehouse"
+    },
+    {
+     "tag": "A",
+     "text": "{ }DebeziumKafkaClickHousedbtFineract Analytics Pl"
+    },
+    {
+     "tag": "P",
+     "text": "Apache Fineract \u2192 PostgreSQL \u2192 Debezium/Kafka \u2192 Cl"
+    },
+    {
+     "tag": "H3",
+     "text": "SignalTel Churn Intelligence"
+    },
+    {
+     "tag": "P",
+     "text": "flagship builds"
+    },
+    {
+     "tag": "P",
+     "text": "7,021"
+    },
+    {
+     "tag": "P",
+     "text": "customers scored"
+    },
+    {
+     "tag": "P",
+     "text": "0.84"
+    },
+    {
+     "tag": "P",
+     "text": "DAX measures shipped"
+    },
+    {
+     "tag": "H2",
+     "text": "Four disciplines, one pipeline."
+    },
+    {
+     "tag": "H2",
+     "text": "Have data that misbehaves?"
+    }
+   ],
+   "docW": 390,
+   "vw": 390
+  },
+  "h1Label": "David Mwandairo."
+ }
+}

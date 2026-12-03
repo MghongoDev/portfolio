@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "design-tips": {
+      "commit": "d986a247da5286893d049196496a800ab9cf5a59",
+      "computedHash": "9da322faa0a4b307e69f90ef5c9afaa1de428188036b70382164e2f84c48363d",
+      "skillPath": "plugins/copybook/skills/design-tips/SKILL.md",
+      "source": "Heyvhuang/copybook-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

@@ -1,0 +1,1271 @@
+{
+ "/": {
+  "viewport": {
+   "w": 768,
+   "h": 1024,
+   "scrollW": 768,
+   "scrollH": 1024
+  },
+  "textIssues": [
+   {
+    "text": "localhost",
+    "ratio": "2.38",
+    "fs": 15,
+    "weight": "700",
+    "tag": "STRONG",
+    "cls": "",
+    "fg": "rgb(143, 143, 143)",
+    "bg": "rgb(221,221,221)"
+   },
+   {
+    "text": "Check any cables and reboot any routers, modems, or other network\n    ",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "DIV",
+    "cls": "suggestion-body",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "If it is already listed as a program allowed to access the network, tr",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "DIV",
+    "cls": "suggestion-body",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "Go to\n          the Chromium menu >",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "DIV",
+    "cls": "suggestion-body",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "Settings",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "System",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "Open your computer's proxy settings",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "and make sure your configuration is set to \"no proxy\" or \"direct.\"",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "DIV",
+    "cls": "suggestion-body",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   }
+  ],
+  "targets": [
+   {
+    "x": 610,
+    "y": 508,
+    "w": 74,
+    "h": 31,
+    "bottom": 539,
+    "text": "Reload",
+    "tag": "BUTTON",
+    "href": null,
+    "display": "block",
+    "fs": 13.125,
+    "inline": false
+   },
+   {
+    "x": 84,
+    "y": 508,
+    "w": 74,
+    "h": 33,
+    "bottom": 541,
+    "text": "Details",
+    "tag": "BUTTON",
+    "href": null,
+    "display": "block",
+    "fs": 13.125,
+    "inline": false
+   }
+  ],
+  "tinyTargets": [],
+  "imagesMissingAlt": [],
+  "imagesNotLoaded": 0,
+  "images": 2,
+  "headings": [
+   {
+    "level": 1,
+    "text": "This site can\u2019t be reached"
+   }
+  ],
+  "headingSkips": [],
+  "unnamed": [],
+  "revealsHidden": 0,
+  "overflow": [],
+  "revealFailures": [],
+  "zoom": {
+   "overflow": 0,
+   "clipped": [],
+   "docW": 768,
+   "vw": 768
+  },
+  "h1Label": null,
+  "ready": true
+ },
+ "/about": {
+  "viewport": {
+   "w": 768,
+   "h": 1024,
+   "scrollW": 768,
+   "scrollH": 1024
+  },
+  "textIssues": [
+   {
+    "text": "localhost",
+    "ratio": "2.38",
+    "fs": 15,
+    "weight": "700",
+    "tag": "STRONG",
+    "cls": "",
+    "fg": "rgb(143, 143, 143)",
+    "bg": "rgb(221,221,221)"
+   },
+   {
+    "text": "Check any cables and reboot any routers, modems, or other network\n    ",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "DIV",
+    "cls": "suggestion-body",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "If it is already listed as a program allowed to access the network, tr",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "DIV",
+    "cls": "suggestion-body",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "Go to\n          the Chromium menu >",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "DIV",
+    "cls": "suggestion-body",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "Settings",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "System",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "Open your computer's proxy settings",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "and make sure your configuration is set to \"no proxy\" or \"direct.\"",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "DIV",
+    "cls": "suggestion-body",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   }
+  ],
+  "targets": [
+   {
+    "x": 610,
+    "y": 508,
+    "w": 74,
+    "h": 31,
+    "bottom": 539,
+    "text": "Reload",
+    "tag": "BUTTON",
+    "href": null,
+    "display": "block",
+    "fs": 13.125,
+    "inline": false
+   },
+   {
+    "x": 84,
+    "y": 508,
+    "w": 74,
+    "h": 33,
+    "bottom": 541,
+    "text": "Details",
+    "tag": "BUTTON",
+    "href": null,
+    "display": "block",
+    "fs": 13.125,
+    "inline": false
+   }
+  ],
+  "tinyTargets": [],
+  "imagesMissingAlt": [],
+  "imagesNotLoaded": 0,
+  "images": 2,
+  "headings": [
+   {
+    "level": 1,
+    "text": "This site can\u2019t be reached"
+   }
+  ],
+  "headingSkips": [],
+  "unnamed": [],
+  "revealsHidden": 0,
+  "overflow": [],
+  "revealFailures": [],
+  "zoom": {
+   "overflow": 0,
+   "clipped": [],
+   "docW": 768,
+   "vw": 768
+  },
+  "h1Label": null,
+  "ready": true
+ },
+ "/projects": {
+  "viewport": {
+   "w": 768,
+   "h": 1024,
+   "scrollW": 768,
+   "scrollH": 1024
+  },
+  "textIssues": [
+   {
+    "text": "localhost",
+    "ratio": "2.38",
+    "fs": 15,
+    "weight": "700",
+    "tag": "STRONG",
+    "cls": "",
+    "fg": "rgb(143, 143, 143)",
+    "bg": "rgb(221,221,221)"
+   },
+   {
+    "text": "Check any cables and reboot any routers, modems, or other network\n    ",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "DIV",
+    "cls": "suggestion-body",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "If it is already listed as a program allowed to access the network, tr",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "DIV",
+    "cls": "suggestion-body",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "Go to\n          the Chromium menu >",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "DIV",
+    "cls": "suggestion-body",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "Settings",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "System",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "Open your computer's proxy settings",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "and make sure your configuration is set to \"no proxy\" or \"direct.\"",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "DIV",
+    "cls": "suggestion-body",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   }
+  ],
+  "targets": [
+   {
+    "x": 610,
+    "y": 508,
+    "w": 74,
+    "h": 31,
+    "bottom": 539,
+    "text": "Reload",
+    "tag": "BUTTON",
+    "href": null,
+    "display": "block",
+    "fs": 13.125,
+    "inline": false
+   },
+   {
+    "x": 84,
+    "y": 508,
+    "w": 74,
+    "h": 33,
+    "bottom": 541,
+    "text": "Details",
+    "tag": "BUTTON",
+    "href": null,
+    "display": "block",
+    "fs": 13.125,
+    "inline": false
+   }
+  ],
+  "tinyTargets": [],
+  "imagesMissingAlt": [],
+  "imagesNotLoaded": 0,
+  "images": 2,
+  "headings": [
+   {
+    "level": 1,
+    "text": "This site can\u2019t be reached"
+   }
+  ],
+  "headingSkips": [],
+  "unnamed": [],
+  "revealsHidden": 0,
+  "overflow": [],
+  "revealFailures": [],
+  "zoom": {
+   "overflow": 0,
+   "clipped": [],
+   "docW": 768,
+   "vw": 768
+  },
+  "h1Label": null,
+  "ready": true
+ },
+ "/projects/marketfeed-lakehouse": {
+  "viewport": {
+   "w": 768,
+   "h": 1024,
+   "scrollW": 768,
+   "scrollH": 1024
+  },
+  "textIssues": [
+   {
+    "text": "localhost",
+    "ratio": "2.38",
+    "fs": 15,
+    "weight": "700",
+    "tag": "STRONG",
+    "cls": "",
+    "fg": "rgb(143, 143, 143)",
+    "bg": "rgb(221,221,221)"
+   },
+   {
+    "text": "Check any cables and reboot any routers, modems, or other network\n    ",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "DIV",
+    "cls": "suggestion-body",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "If it is already listed as a program allowed to access the network, tr",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "DIV",
+    "cls": "suggestion-body",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "Go to\n          the Chromium menu >",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "DIV",
+    "cls": "suggestion-body",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "Settings",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "System",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "Open your computer's proxy settings",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "and make sure your configuration is set to \"no proxy\" or \"direct.\"",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "DIV",
+    "cls": "suggestion-body",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   }
+  ],
+  "targets": [
+   {
+    "x": 610,
+    "y": 508,
+    "w": 74,
+    "h": 31,
+    "bottom": 539,
+    "text": "Reload",
+    "tag": "BUTTON",
+    "href": null,
+    "display": "block",
+    "fs": 13.125,
+    "inline": false
+   },
+   {
+    "x": 84,
+    "y": 508,
+    "w": 74,
+    "h": 33,
+    "bottom": 541,
+    "text": "Details",
+    "tag": "BUTTON",
+    "href": null,
+    "display": "block",
+    "fs": 13.125,
+    "inline": false
+   }
+  ],
+  "tinyTargets": [],
+  "imagesMissingAlt": [],
+  "imagesNotLoaded": 0,
+  "images": 2,
+  "headings": [
+   {
+    "level": 1,
+    "text": "This site can\u2019t be reached"
+   }
+  ],
+  "headingSkips": [],
+  "unnamed": [],
+  "revealsHidden": 0,
+  "overflow": [],
+  "revealFailures": [],
+  "zoom": {
+   "overflow": 0,
+   "clipped": [],
+   "docW": 768,
+   "vw": 768
+  },
+  "h1Label": null,
+  "ready": true
+ },
+ "/projects/signaltel-churn-intelligence": {
+  "viewport": {
+   "w": 768,
+   "h": 1024,
+   "scrollW": 768,
+   "scrollH": 1024
+  },
+  "textIssues": [
+   {
+    "text": "localhost",
+    "ratio": "2.38",
+    "fs": 15,
+    "weight": "700",
+    "tag": "STRONG",
+    "cls": "",
+    "fg": "rgb(143, 143, 143)",
+    "bg": "rgb(221,221,221)"
+   },
+   {
+    "text": "Check any cables and reboot any routers, modems, or other network\n    ",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "DIV",
+    "cls": "suggestion-body",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "If it is already listed as a program allowed to access the network, tr",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "DIV",
+    "cls": "suggestion-body",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "Go to\n          the Chromium menu >",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "DIV",
+    "cls": "suggestion-body",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "Settings",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "System",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "Open your computer's proxy settings",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "and make sure your configuration is set to \"no proxy\" or \"direct.\"",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "DIV",
+    "cls": "suggestion-body",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   }
+  ],
+  "targets": [
+   {
+    "x": 610,
+    "y": 508,
+    "w": 74,
+    "h": 31,
+    "bottom": 539,
+    "text": "Reload",
+    "tag": "BUTTON",
+    "href": null,
+    "display": "block",
+    "fs": 13.125,
+    "inline": false
+   },
+   {
+    "x": 84,
+    "y": 508,
+    "w": 74,
+    "h": 33,
+    "bottom": 541,
+    "text": "Details",
+    "tag": "BUTTON",
+    "href": null,
+    "display": "block",
+    "fs": 13.125,
+    "inline": false
+   }
+  ],
+  "tinyTargets": [],
+  "imagesMissingAlt": [],
+  "imagesNotLoaded": 0,
+  "images": 2,
+  "headings": [
+   {
+    "level": 1,
+    "text": "This site can\u2019t be reached"
+   }
+  ],
+  "headingSkips": [],
+  "unnamed": [],
+  "revealsHidden": 0,
+  "overflow": [],
+  "revealFailures": [],
+  "zoom": {
+   "overflow": 0,
+   "clipped": [],
+   "docW": 768,
+   "vw": 768
+  },
+  "h1Label": null,
+  "ready": true
+ },
+ "/projects/tembo-hotel-analysis": {
+  "viewport": {
+   "w": 768,
+   "h": 1024,
+   "scrollW": 768,
+   "scrollH": 1024
+  },
+  "textIssues": [
+   {
+    "text": "localhost",
+    "ratio": "2.38",
+    "fs": 15,
+    "weight": "700",
+    "tag": "STRONG",
+    "cls": "",
+    "fg": "rgb(143, 143, 143)",
+    "bg": "rgb(221,221,221)"
+   },
+   {
+    "text": "Check any cables and reboot any routers, modems, or other network\n    ",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "DIV",
+    "cls": "suggestion-body",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "If it is already listed as a program allowed to access the network, tr",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "DIV",
+    "cls": "suggestion-body",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "Go to\n          the Chromium menu >",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "DIV",
+    "cls": "suggestion-body",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "Settings",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "System",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "Open your computer's proxy settings",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "and make sure your configuration is set to \"no proxy\" or \"direct.\"",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "DIV",
+    "cls": "suggestion-body",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   }
+  ],
+  "targets": [
+   {
+    "x": 610,
+    "y": 508,
+    "w": 74,
+    "h": 31,
+    "bottom": 539,
+    "text": "Reload",
+    "tag": "BUTTON",
+    "href": null,
+    "display": "block",
+    "fs": 13.125,
+    "inline": false
+   },
+   {
+    "x": 84,
+    "y": 508,
+    "w": 74,
+    "h": 33,
+    "bottom": 541,
+    "text": "Details",
+    "tag": "BUTTON",
+    "href": null,
+    "display": "block",
+    "fs": 13.125,
+    "inline": false
+   }
+  ],
+  "tinyTargets": [],
+  "imagesMissingAlt": [],
+  "imagesNotLoaded": 0,
+  "images": 2,
+  "headings": [
+   {
+    "level": 1,
+    "text": "This site can\u2019t be reached"
+   }
+  ],
+  "headingSkips": [],
+  "unnamed": [],
+  "revealsHidden": 0,
+  "overflow": [],
+  "revealFailures": [],
+  "zoom": {
+   "overflow": 0,
+   "clipped": [],
+   "docW": 768,
+   "vw": 768
+  },
+  "h1Label": null,
+  "ready": true
+ },
+ "/experience": {
+  "viewport": {
+   "w": 768,
+   "h": 1024,
+   "scrollW": 768,
+   "scrollH": 1024
+  },
+  "textIssues": [
+   {
+    "text": "localhost",
+    "ratio": "2.38",
+    "fs": 15,
+    "weight": "700",
+    "tag": "STRONG",
+    "cls": "",
+    "fg": "rgb(143, 143, 143)",
+    "bg": "rgb(221,221,221)"
+   },
+   {
+    "text": "Check any cables and reboot any routers, modems, or other network\n    ",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "DIV",
+    "cls": "suggestion-body",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "If it is already listed as a program allowed to access the network, tr",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "DIV",
+    "cls": "suggestion-body",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "Go to\n          the Chromium menu >",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "DIV",
+    "cls": "suggestion-body",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "Settings",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "System",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "Open your computer's proxy settings",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "and make sure your configuration is set to \"no proxy\" or \"direct.\"",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "DIV",
+    "cls": "suggestion-body",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   }
+  ],
+  "targets": [
+   {
+    "x": 610,
+    "y": 508,
+    "w": 74,
+    "h": 31,
+    "bottom": 539,
+    "text": "Reload",
+    "tag": "BUTTON",
+    "href": null,
+    "display": "block",
+    "fs": 13.125,
+    "inline": false
+   },
+   {
+    "x": 84,
+    "y": 508,
+    "w": 74,
+    "h": 33,
+    "bottom": 541,
+    "text": "Details",
+    "tag": "BUTTON",
+    "href": null,
+    "display": "block",
+    "fs": 13.125,
+    "inline": false
+   }
+  ],
+  "tinyTargets": [],
+  "imagesMissingAlt": [],
+  "imagesNotLoaded": 0,
+  "images": 2,
+  "headings": [
+   {
+    "level": 1,
+    "text": "This site can\u2019t be reached"
+   }
+  ],
+  "headingSkips": [],
+  "unnamed": [],
+  "revealsHidden": 0,
+  "overflow": [],
+  "revealFailures": [],
+  "zoom": {
+   "overflow": 0,
+   "clipped": [],
+   "docW": 768,
+   "vw": 768
+  },
+  "h1Label": null,
+  "ready": true
+ },
+ "/resume": {
+  "viewport": {
+   "w": 768,
+   "h": 1024,
+   "scrollW": 768,
+   "scrollH": 1024
+  },
+  "textIssues": [
+   {
+    "text": "localhost",
+    "ratio": "2.38",
+    "fs": 15,
+    "weight": "700",
+    "tag": "STRONG",
+    "cls": "",
+    "fg": "rgb(143, 143, 143)",
+    "bg": "rgb(221,221,221)"
+   },
+   {
+    "text": "Check any cables and reboot any routers, modems, or other network\n    ",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "DIV",
+    "cls": "suggestion-body",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "If it is already listed as a program allowed to access the network, tr",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "DIV",
+    "cls": "suggestion-body",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "Go to\n          the Chromium menu >",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "DIV",
+    "cls": "suggestion-body",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "Settings",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "System",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "Open your computer's proxy settings",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "and make sure your configuration is set to \"no proxy\" or \"direct.\"",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "DIV",
+    "cls": "suggestion-body",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   }
+  ],
+  "targets": [
+   {
+    "x": 610,
+    "y": 508,
+    "w": 74,
+    "h": 31,
+    "bottom": 539,
+    "text": "Reload",
+    "tag": "BUTTON",
+    "href": null,
+    "display": "block",
+    "fs": 13.125,
+    "inline": false
+   },
+   {
+    "x": 84,
+    "y": 508,
+    "w": 74,
+    "h": 33,
+    "bottom": 541,
+    "text": "Details",
+    "tag": "BUTTON",
+    "href": null,
+    "display": "block",
+    "fs": 13.125,
+    "inline": false
+   }
+  ],
+  "tinyTargets": [],
+  "imagesMissingAlt": [],
+  "imagesNotLoaded": 0,
+  "images": 2,
+  "headings": [
+   {
+    "level": 1,
+    "text": "This site can\u2019t be reached"
+   }
+  ],
+  "headingSkips": [],
+  "unnamed": [],
+  "revealsHidden": 0,
+  "overflow": [],
+  "revealFailures": [],
+  "zoom": {
+   "overflow": 0,
+   "clipped": [],
+   "docW": 768,
+   "vw": 768
+  },
+  "h1Label": null,
+  "ready": true
+ },
+ "/contact": {
+  "viewport": {
+   "w": 768,
+   "h": 1024,
+   "scrollW": 768,
+   "scrollH": 1024
+  },
+  "textIssues": [
+   {
+    "text": "localhost",
+    "ratio": "2.38",
+    "fs": 15,
+    "weight": "700",
+    "tag": "STRONG",
+    "cls": "",
+    "fg": "rgb(143, 143, 143)",
+    "bg": "rgb(221,221,221)"
+   },
+   {
+    "text": "Check any cables and reboot any routers, modems, or other network\n    ",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "DIV",
+    "cls": "suggestion-body",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "If it is already listed as a program allowed to access the network, tr",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "DIV",
+    "cls": "suggestion-body",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "Go to\n          the Chromium menu >",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "DIV",
+    "cls": "suggestion-body",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "Settings",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "System",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "Open your computer's proxy settings",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "SPAN",
+    "cls": "",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   },
+   {
+    "text": "and make sure your configuration is set to \"no proxy\" or \"direct.\"",
+    "ratio": "4.48",
+    "fs": 15,
+    "weight": "400",
+    "tag": "DIV",
+    "cls": "suggestion-body",
+    "fg": "rgb(119, 119, 119)",
+    "bg": "rgb(255,255,255)"
+   }
+  ],
+  "targets": [
+   {
+    "x": 610,
+    "y": 508,
+    "w": 74,
+    "h": 31,
+    "bottom": 539,
+    "text": "Reload",
+    "tag": "BUTTON",
+    "href": null,
+    "display": "block",
+    "fs": 13.125,
+    "inline": false
+   },
+   {
+    "x": 84,
+    "y": 508,
+    "w": 74,
+    "h": 33,
+    "bottom": 541,
+    "text": "Details",
+    "tag": "BUTTON",
+    "href": null,
+    "display": "block",
+    "fs": 13.125,
+    "inline": false
+   }
+  ],
+  "tinyTargets": [],
+  "imagesMissingAlt": [],
+  "imagesNotLoaded": 0,
+  "images": 2,
+  "headings": [
+   {
+    "level": 1,
+    "text": "This site can\u2019t be reached"
+   }
+  ],
+  "headingSkips": [],
+  "unnamed": [],
+  "revealsHidden": 0,
+  "overflow": [],
+  "revealFailures": [],
+  "zoom": {
+   "overflow": 0,
+   "clipped": [],
+   "docW": 768,
+   "vw": 768
+  },
+  "h1Label": null,
+  "ready": true
+ }
+}

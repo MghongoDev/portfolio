@@ -1,0 +1,874 @@
+{
+ "/": {
+  "viewport": {
+   "w": 780,
+   "h": 437,
+   "scrollW": 770,
+   "scrollH": 6545
+  },
+  "textIssues": [],
+  "targets": [
+   {
+    "x": -1,
+    "y": -1,
+    "w": 1,
+    "h": 1,
+    "bottom": 0,
+    "text": "Skip to content",
+    "tag": "A",
+    "href": "#main",
+    "display": "block",
+    "fs": 16,
+    "inline": false
+   }
+  ],
+  "tinyTargets": [
+   {
+    "x": -1,
+    "y": -1,
+    "w": 1,
+    "h": 1,
+    "bottom": 0,
+    "text": "Skip to content",
+    "tag": "A",
+    "href": "#main",
+    "display": "block",
+    "fs": 16,
+    "inline": false
+   }
+  ],
+  "imagesMissingAlt": [],
+  "imagesNotLoaded": 0,
+  "images": 3,
+  "headings": [
+   {
+    "level": 1,
+    "text": "DavidMwandairo."
+   },
+   {
+    "level": 2,
+    "text": "Systems that shipped."
+   },
+   {
+    "level": 3,
+    "text": "MarketFeed Lakehouse"
+   },
+   {
+    "level": 3,
+    "text": "Fineract Analytics Platform"
+   },
+   {
+    "level": 3,
+    "text": "SignalTel Churn Intelligence"
+   },
+   {
+    "level": 3,
+    "text": "Tembo Hotel Analysis"
+   },
+   {
+    "level": 2,
+    "text": "Four disciplines, one pipeline."
+   },
+   {
+    "level": 3,
+    "text": "Data Engineering"
+   },
+   {
+    "level": 3,
+    "text": "Analytics Engineering"
+   },
+   {
+    "level": 3,
+    "text": "Machine Learning & Data Science"
+   },
+   {
+    "level": 3,
+    "text": "Dashboards & Storytelling"
+   },
+   {
+    "level": 2,
+    "text": "Have data that misbehaves?"
+   }
+  ],
+  "headingSkips": [],
+  "unnamed": [],
+  "revealsHidden": 1,
+  "overflow": [
+   {
+    "tag": "DIV",
+    "cls": "absolute -top-32 right-[-10%] h-[420px] w-[420px] rounded-fu",
+    "x": 427,
+    "right": 847,
+    "w": 420
+   },
+   {
+    "tag": "DIV",
+    "cls": "absolute bottom-[-20%] left-[-10%] h-[480px] w-[480px] round",
+    "x": -77,
+    "right": 403,
+    "w": 480
+   }
+  ],
+  "revealFailures": [],
+  "zoom": {
+   "overflow": -10,
+   "clipped": [
+    {
+     "tag": "A",
+     "text": "Skip to content"
+    }
+   ],
+   "docW": 770,
+   "vw": 780
+  },
+  "h1Label": "David Mwandairo.",
+  "ready": true
+ },
+ "/about": {
+  "viewport": {
+   "w": 780,
+   "h": 437,
+   "scrollW": 770,
+   "scrollH": 2797
+  },
+  "textIssues": [],
+  "targets": [
+   {
+    "x": -1,
+    "y": -1,
+    "w": 1,
+    "h": 1,
+    "bottom": 0,
+    "text": "Skip to content",
+    "tag": "A",
+    "href": "#main",
+    "display": "block",
+    "fs": 16,
+    "inline": false
+   }
+  ],
+  "tinyTargets": [
+   {
+    "x": -1,
+    "y": -1,
+    "w": 1,
+    "h": 1,
+    "bottom": 0,
+    "text": "Skip to content",
+    "tag": "A",
+    "href": "#main",
+    "display": "block",
+    "fs": 16,
+    "inline": false
+   }
+  ],
+  "imagesMissingAlt": [],
+  "imagesNotLoaded": 0,
+  "images": 0,
+  "headings": [
+   {
+    "level": 1,
+    "text": "I like the unglamorous parts of data."
+   },
+   {
+    "level": 2,
+    "text": "How I work"
+   },
+   {
+    "level": 3,
+    "text": "Raw data is sacred"
+   },
+   {
+    "level": 3,
+    "text": "The grain decides"
+   },
+   {
+    "level": 3,
+    "text": "Test the pipeline, not just the code"
+   },
+   {
+    "level": 3,
+    "text": "Write the decision down"
+   },
+   {
+    "level": 2,
+    "text": "Toolbox"
+   },
+   {
+    "level": 3,
+    "text": "Languages"
+   },
+   {
+    "level": 3,
+    "text": "Warehouses & stores"
+   },
+   {
+    "level": 3,
+    "text": "Modeling & quality"
+   },
+   {
+    "level": 3,
+    "text": "Orchestration & streaming"
+   },
+   {
+    "level": 3,
+    "text": "ML & serving"
+   },
+   {
+    "level": 3,
+    "text": "BI & observability"
+   },
+   {
+    "level": 3,
+    "text": "Platform"
+   }
+  ],
+  "headingSkips": [],
+  "unnamed": [],
+  "revealsHidden": 2,
+  "overflow": [],
+  "revealFailures": [],
+  "zoom": {
+   "overflow": -10,
+   "clipped": [
+    {
+     "tag": "A",
+     "text": "Skip to content"
+    }
+   ],
+   "docW": 770,
+   "vw": 780
+  },
+  "h1Label": null,
+  "ready": true
+ },
+ "/projects": {
+  "viewport": {
+   "w": 780,
+   "h": 437,
+   "scrollW": 770,
+   "scrollH": 2279
+  },
+  "textIssues": [],
+  "targets": [
+   {
+    "x": -1,
+    "y": -1,
+    "w": 1,
+    "h": 1,
+    "bottom": 0,
+    "text": "Skip to content",
+    "tag": "A",
+    "href": "#main",
+    "display": "block",
+    "fs": 16,
+    "inline": false
+   }
+  ],
+  "tinyTargets": [
+   {
+    "x": -1,
+    "y": -1,
+    "w": 1,
+    "h": 1,
+    "bottom": 0,
+    "text": "Skip to content",
+    "tag": "A",
+    "href": "#main",
+    "display": "block",
+    "fs": 16,
+    "inline": false
+   }
+  ],
+  "imagesMissingAlt": [],
+  "imagesNotLoaded": 0,
+  "images": 0,
+  "headings": [
+   {
+    "level": 1,
+    "text": "All projects."
+   }
+  ],
+  "headingSkips": [],
+  "unnamed": [],
+  "revealsHidden": 0,
+  "overflow": [],
+  "revealFailures": [],
+  "zoom": {
+   "overflow": -10,
+   "clipped": [
+    {
+     "tag": "A",
+     "text": "Skip to content"
+    }
+   ],
+   "docW": 770,
+   "vw": 780
+  },
+  "h1Label": null,
+  "ready": true
+ },
+ "/projects/marketfeed-lakehouse": {
+  "viewport": {
+   "w": 780,
+   "h": 437,
+   "scrollW": 770,
+   "scrollH": 4369
+  },
+  "textIssues": [],
+  "targets": [
+   {
+    "x": -1,
+    "y": -1,
+    "w": 1,
+    "h": 1,
+    "bottom": 0,
+    "text": "Skip to content",
+    "tag": "A",
+    "href": "#main",
+    "display": "block",
+    "fs": 16,
+    "inline": false
+   }
+  ],
+  "tinyTargets": [
+   {
+    "x": -1,
+    "y": -1,
+    "w": 1,
+    "h": 1,
+    "bottom": 0,
+    "text": "Skip to content",
+    "tag": "A",
+    "href": "#main",
+    "display": "block",
+    "fs": 16,
+    "inline": false
+   }
+  ],
+  "imagesMissingAlt": [],
+  "imagesNotLoaded": 0,
+  "images": 2,
+  "headings": [
+   {
+    "level": 1,
+    "text": "MarketFeed Lakehouse"
+   },
+   {
+    "level": 2,
+    "text": "Context"
+   },
+   {
+    "level": 2,
+    "text": "Problem"
+   },
+   {
+    "level": 2,
+    "text": "Approach & Architecture"
+   },
+   {
+    "level": 2,
+    "text": "Stack"
+   },
+   {
+    "level": 2,
+    "text": "Results"
+   },
+   {
+    "level": 2,
+    "text": "Links"
+   }
+  ],
+  "headingSkips": [],
+  "unnamed": [],
+  "revealsHidden": 1,
+  "overflow": [],
+  "revealFailures": [
+   {
+    "text": "Context\nMarket analysis needs two kinds of data that behave ",
+    "cls": "reveal  mx-auto max-w-3xl px-6 py-14 lg:py-20"
+   }
+  ],
+  "zoom": {
+   "overflow": -10,
+   "clipped": [
+    {
+     "tag": "A",
+     "text": "Skip to content"
+    }
+   ],
+   "docW": 770,
+   "vw": 780
+  },
+  "h1Label": null,
+  "ready": true
+ },
+ "/projects/signaltel-churn-intelligence": {
+  "viewport": {
+   "w": 780,
+   "h": 437,
+   "scrollW": 770,
+   "scrollH": 5113
+  },
+  "textIssues": [],
+  "targets": [
+   {
+    "x": -1,
+    "y": -1,
+    "w": 1,
+    "h": 1,
+    "bottom": 0,
+    "text": "Skip to content",
+    "tag": "A",
+    "href": "#main",
+    "display": "block",
+    "fs": 16,
+    "inline": false
+   }
+  ],
+  "tinyTargets": [
+   {
+    "x": -1,
+    "y": -1,
+    "w": 1,
+    "h": 1,
+    "bottom": 0,
+    "text": "Skip to content",
+    "tag": "A",
+    "href": "#main",
+    "display": "block",
+    "fs": 16,
+    "inline": false
+   }
+  ],
+  "imagesMissingAlt": [],
+  "imagesNotLoaded": 0,
+  "images": 3,
+  "headings": [
+   {
+    "level": 1,
+    "text": "SignalTel Churn Intelligence"
+   },
+   {
+    "level": 2,
+    "text": "Context"
+   },
+   {
+    "level": 2,
+    "text": "Problem"
+   },
+   {
+    "level": 2,
+    "text": "Approach & Architecture"
+   },
+   {
+    "level": 2,
+    "text": "Stack"
+   },
+   {
+    "level": 2,
+    "text": "Results"
+   },
+   {
+    "level": 2,
+    "text": "Links"
+   }
+  ],
+  "headingSkips": [],
+  "unnamed": [],
+  "revealsHidden": 1,
+  "overflow": [],
+  "revealFailures": [
+   {
+    "text": "Context\nA telecommunications company wants to know which cus",
+    "cls": "reveal  mx-auto max-w-3xl px-6 py-14 lg:py-20"
+   }
+  ],
+  "zoom": {
+   "overflow": 262,
+   "clipped": [
+    {
+     "tag": "A",
+     "text": "Skip to content"
+    }
+   ],
+   "docW": 770,
+   "vw": 780
+  },
+  "h1Label": null,
+  "ready": true
+ },
+ "/projects/tembo-hotel-analysis": {
+  "viewport": {
+   "w": 780,
+   "h": 437,
+   "scrollW": 770,
+   "scrollH": 5297
+  },
+  "textIssues": [],
+  "targets": [
+   {
+    "x": -1,
+    "y": -1,
+    "w": 1,
+    "h": 1,
+    "bottom": 0,
+    "text": "Skip to content",
+    "tag": "A",
+    "href": "#main",
+    "display": "block",
+    "fs": 16,
+    "inline": false
+   }
+  ],
+  "tinyTargets": [
+   {
+    "x": -1,
+    "y": -1,
+    "w": 1,
+    "h": 1,
+    "bottom": 0,
+    "text": "Skip to content",
+    "tag": "A",
+    "href": "#main",
+    "display": "block",
+    "fs": 16,
+    "inline": false
+   }
+  ],
+  "imagesMissingAlt": [],
+  "imagesNotLoaded": 0,
+  "images": 3,
+  "headings": [
+   {
+    "level": 1,
+    "text": "Tembo Hotel Analysis"
+   },
+   {
+    "level": 2,
+    "text": "Context"
+   },
+   {
+    "level": 2,
+    "text": "Problem"
+   },
+   {
+    "level": 2,
+    "text": "Approach & Architecture"
+   },
+   {
+    "level": 2,
+    "text": "Stack"
+   },
+   {
+    "level": 2,
+    "text": "Results"
+   },
+   {
+    "level": 2,
+    "text": "Links"
+   }
+  ],
+  "headingSkips": [],
+  "unnamed": [],
+  "revealsHidden": 1,
+  "overflow": [],
+  "revealFailures": [
+   {
+    "text": "Context\nTembo Hotel & Suites, a mid-range business hotel in ",
+    "cls": "reveal  mx-auto max-w-3xl px-6 py-14 lg:py-20"
+   }
+  ],
+  "zoom": {
+   "overflow": -10,
+   "clipped": [
+    {
+     "tag": "A",
+     "text": "Skip to content"
+    }
+   ],
+   "docW": 770,
+   "vw": 780
+  },
+  "h1Label": null,
+  "ready": true
+ },
+ "/experience": {
+  "viewport": {
+   "w": 780,
+   "h": 437,
+   "scrollW": 770,
+   "scrollH": 2956
+  },
+  "textIssues": [],
+  "targets": [
+   {
+    "x": -1,
+    "y": -1,
+    "w": 1,
+    "h": 1,
+    "bottom": 0,
+    "text": "Skip to content",
+    "tag": "A",
+    "href": "#main",
+    "display": "block",
+    "fs": 16,
+    "inline": false
+   }
+  ],
+  "tinyTargets": [
+   {
+    "x": -1,
+    "y": -1,
+    "w": 1,
+    "h": 1,
+    "bottom": 0,
+    "text": "Skip to content",
+    "tag": "A",
+    "href": "#main",
+    "display": "block",
+    "fs": 16,
+    "inline": false
+   }
+  ],
+  "imagesMissingAlt": [],
+  "imagesNotLoaded": 0,
+  "images": 0,
+  "headings": [
+   {
+    "level": 1,
+    "text": "The story so far."
+   },
+   {
+    "level": 2,
+    "text": "Data Engineer"
+   },
+   {
+    "level": 2,
+    "text": "Data Engineer"
+   },
+   {
+    "level": 2,
+    "text": "Data Engineer"
+   },
+   {
+    "level": 2,
+    "text": "Data Engineer / Laboratory Data Analyst"
+   }
+  ],
+  "headingSkips": [],
+  "unnamed": [],
+  "revealsHidden": 0,
+  "overflow": [],
+  "revealFailures": [],
+  "zoom": {
+   "overflow": -10,
+   "clipped": [
+    {
+     "tag": "A",
+     "text": "Skip to content"
+    }
+   ],
+   "docW": 770,
+   "vw": 780
+  },
+  "h1Label": null,
+  "ready": true
+ },
+ "/resume": {
+  "viewport": {
+   "w": 780,
+   "h": 437,
+   "scrollW": 770,
+   "scrollH": 5181
+  },
+  "textIssues": [],
+  "targets": [
+   {
+    "x": -1,
+    "y": -1,
+    "w": 1,
+    "h": 1,
+    "bottom": 0,
+    "text": "Skip to content",
+    "tag": "A",
+    "href": "#main",
+    "display": "block",
+    "fs": 16,
+    "inline": false
+   }
+  ],
+  "tinyTargets": [
+   {
+    "x": -1,
+    "y": -1,
+    "w": 1,
+    "h": 1,
+    "bottom": 0,
+    "text": "Skip to content",
+    "tag": "A",
+    "href": "#main",
+    "display": "block",
+    "fs": 16,
+    "inline": false
+   }
+  ],
+  "imagesMissingAlt": [],
+  "imagesNotLoaded": 0,
+  "images": 0,
+  "headings": [
+   {
+    "level": 1,
+    "text": "David Mghongo Mwandairo."
+   },
+   {
+    "level": 2,
+    "text": "Summary"
+   },
+   {
+    "level": 2,
+    "text": "Skills"
+   },
+   {
+    "level": 3,
+    "text": "Data Pipelines & Orchestration"
+   },
+   {
+    "level": 3,
+    "text": "Data Warehousing & Modeling"
+   },
+   {
+    "level": 3,
+    "text": "Data Quality, Governance & Observability"
+   },
+   {
+    "level": 3,
+    "text": "Security, Privacy & Resilience"
+   },
+   {
+    "level": 3,
+    "text": "DevOps & Engineering Practices"
+   },
+   {
+    "level": 3,
+    "text": "Programming & Scripting"
+   },
+   {
+    "level": 3,
+    "text": "Collaboration & Leadership"
+   },
+   {
+    "level": 2,
+    "text": "Experience"
+   },
+   {
+    "level": 3,
+    "text": "Data Engineer"
+   },
+   {
+    "level": 3,
+    "text": "Data Engineer"
+   },
+   {
+    "level": 3,
+    "text": "Data Engineer"
+   },
+   {
+    "level": 3,
+    "text": "Data Engineer / Laboratory Data Analyst"
+   },
+   {
+    "level": 2,
+    "text": "Contact"
+   }
+  ],
+  "headingSkips": [],
+  "unnamed": [],
+  "revealsHidden": 0,
+  "overflow": [],
+  "revealFailures": [],
+  "zoom": {
+   "overflow": -10,
+   "clipped": [
+    {
+     "tag": "A",
+     "text": "Skip to content"
+    }
+   ],
+   "docW": 770,
+   "vw": 780
+  },
+  "h1Label": null,
+  "ready": true
+ },
+ "/contact": {
+  "viewport": {
+   "w": 780,
+   "h": 437,
+   "scrollW": 770,
+   "scrollH": 1740
+  },
+  "textIssues": [],
+  "targets": [
+   {
+    "x": -1,
+    "y": -1,
+    "w": 1,
+    "h": 1,
+    "bottom": 0,
+    "text": "Skip to content",
+    "tag": "A",
+    "href": "#main",
+    "display": "block",
+    "fs": 16,
+    "inline": false
+   }
+  ],
+  "tinyTargets": [
+   {
+    "x": -1,
+    "y": -1,
+    "w": 1,
+    "h": 1,
+    "bottom": 0,
+    "text": "Skip to content",
+    "tag": "A",
+    "href": "#main",
+    "display": "block",
+    "fs": 16,
+    "inline": false
+   }
+  ],
+  "imagesMissingAlt": [],
+  "imagesNotLoaded": 0,
+  "images": 0,
+  "headings": [
+   {
+    "level": 1,
+    "text": "Let's talk."
+   }
+  ],
+  "headingSkips": [],
+  "unnamed": [],
+  "revealsHidden": 1,
+  "overflow": [],
+  "revealFailures": [],
+  "zoom": {
+   "overflow": 38,
+   "clipped": [
+    {
+     "tag": "A",
+     "text": "Skip to content"
+    },
+    {
+     "tag": "A",
+     "text": "Emailmwandairodavid@gmail.comFastest: I reply with"
+    }
+   ],
+   "docW": 770,
+   "vw": 780
+  },
+  "h1Label": null,
+  "ready": true
+ }
+}
