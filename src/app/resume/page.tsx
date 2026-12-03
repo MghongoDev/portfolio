@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Reveal from "@/components/reveal";
-import { site } from "@/lib/site";
 import fs from "node:fs";
 import path from "node:path";
 
@@ -127,14 +126,9 @@ export default function ResumePage() {
   return (
     <div className="mx-auto max-w-4xl px-6 py-24 lg:py-32">
       <Reveal>
-        <p className="font-mono text-xs uppercase tracking-[0.2em] text-faint">Résumé</p>
         <h1 className="mt-4 font-display text-4xl font-semibold tracking-tight text-paper sm:text-5xl">
           David Mghongo Mwandairo<span className="text-accent">.</span>
         </h1>
-        <p className="mt-2 font-mono text-xs uppercase tracking-[0.14em] text-muted">
-          {site.role}
-        </p>
-        <p className="mt-4 max-w-xl text-lg leading-relaxed text-muted">{site.tagline}</p>
         <div className="mt-8 flex flex-wrap gap-4">
           <a href="/David-Mwandairo-Resume.pdf" download className="btn btn-primary press">
             Download PDF
@@ -197,32 +191,6 @@ export default function ResumePage() {
           ))}
         </div>
       </section>
-
-      <section className="mt-16 border-t border-line pt-10">
-        <Reveal>
-          <h2 className="font-display text-2xl font-semibold tracking-tight text-paper">Contact</h2>
-          <p className="mt-4 text-muted">Reach me by the channels on this site. The PDF above holds the forwardable detail.</p>
-        </Reveal>
-      </section>
-
-      <Reveal className="mt-16 border-t border-line pt-8">
-        <p className="text-sm text-muted">
-          Full detail lives in the{" "}
-          <Link href="/projects" className="link-slide text-accent">
-            case studies
-          </Link>{" "}
-          and on{" "}
-          <a
-            href={site.links.github}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="link-slide text-accent"
-          >
-            GitHub
-          </a>
-          .
-        </p>
-      </Reveal>
     </div>
   );
 }

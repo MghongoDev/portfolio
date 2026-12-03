@@ -64,18 +64,17 @@ export default async function ProjectPage(props: PageProps<"/projects/[slug]">) 
             <h1 className="mt-5 font-display text-4xl font-bold tracking-tight text-paper sm:text-5xl">
               {meta.title}
             </h1>
-            <p className="mt-4 text-lg leading-relaxed text-muted sm:text-xl">{meta.tagline}</p>
             <div className="mt-8 flex flex-wrap items-center gap-4">
               <span className="font-mono text-xs uppercase tracking-[0.14em] text-faint">
                 {formatDate(meta.date)}
               </span>
               {meta.repo && (
-                <a href={meta.repo} target="_blank" rel="noopener noreferrer" className="btn btn-ghost press !px-4 !py-2 text-xs">
+                <a href={meta.repo} target="_blank" rel="noopener noreferrer" className="btn btn-ghost press !px-4 text-xs">
                   Source repo <span aria-hidden="true">↗</span>
                 </a>
               )}
               {meta.demo && (
-                <a href={meta.demo} target="_blank" rel="noopener noreferrer" className="btn btn-primary press !px-4 !py-2 text-xs">
+                <a href={meta.demo} target="_blank" rel="noopener noreferrer" className="btn btn-primary press !px-4 text-xs">
                   Live demo <span aria-hidden="true">↗</span>
                 </a>
               )}
@@ -109,8 +108,7 @@ export default async function ProjectPage(props: PageProps<"/projects/[slug]">) 
             href={`/projects/${prev.slug}`}
             className="group px-6 py-10 transition-colors [transition-timing-function:var(--ease-snap)] hover:bg-ink-2/60"
           >
-            <span className="font-mono text-xs uppercase tracking-[0.14em] text-faint">← Previous</span>
-            <span className="tcolor mt-2 block font-display text-lg font-semibold text-paper group-hover:text-accent">
+            <span className="tcolor block font-display text-lg font-semibold text-paper group-hover:text-accent">
               {prev.title}
             </span>
           </Link>
@@ -118,8 +116,7 @@ export default async function ProjectPage(props: PageProps<"/projects/[slug]">) 
             href={`/projects/${next.slug}`}
             className="group px-6 py-10 text-right transition-colors [transition-timing-function:var(--ease-snap)] hover:bg-ink-2/60"
           >
-            <span className="font-mono text-xs uppercase tracking-[0.14em] text-faint">Next →</span>
-            <span className="tcolor mt-2 block font-display text-lg font-semibold text-paper group-hover:text-accent">
+            <span className="tcolor block font-display text-lg font-semibold text-paper group-hover:text-accent">
               {next.title}
             </span>
           </Link>

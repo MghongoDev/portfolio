@@ -53,19 +53,16 @@ export default function Footer() {
   return (
     <footer className="border-t border-line">
       <Reveal className="mx-auto max-w-6xl px-6 py-12">
-        <div className="flex flex-col gap-10 md:flex-row md:items-start md:justify-between">
+        <div className="flex flex-col gap-10 lg:flex-row lg:items-start lg:justify-between">
           <div>
             <p className="font-mono text-base font-semibold text-paper">
               DM<span className="text-accent">_</span>
-            </p>
-            <p className="mt-3 max-w-xs text-sm leading-relaxed text-muted">
-              {site.role} building pipelines, models, and dashboards that hold up under audit.
             </p>
           </div>
 
           <nav className="flex flex-col gap-2.5" aria-label="Footer">
             {navLinks.map((link) => (
-              <Link key={link.href} href={link.href} className="link-slide w-fit text-sm text-muted tcolor hover:text-paper">
+              <Link key={link.href} href={link.href} className="link-slide inline-flex min-h-11 w-fit items-center px-2 text-sm text-muted tcolor hover:text-paper">
                 {link.label}
               </Link>
             ))}
@@ -77,7 +74,7 @@ export default function Footer() {
                 key={label}
                 href={href}
                 aria-label={label}
-                className="press flex h-10 w-10 items-center justify-center rounded-lg border border-line text-muted tcolor hover:border-line-strong hover:text-accent"
+                className="press flex h-11 w-11 items-center justify-center rounded-lg border border-line text-muted tcolor hover:border-line-strong hover:text-accent"
                 {...(href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}
               >
                 <Icon />
@@ -88,9 +85,6 @@ export default function Footer() {
 
         <div className="mt-10 flex flex-col gap-2 border-t border-line pt-6 text-xs text-faint sm:flex-row sm:items-center sm:justify-between">
           <p>© 2026 {site.name}</p>
-          <p className="font-mono">
-            Built with Next.js · Deployed on <span className="text-muted">Vercel</span>
-          </p>
         </div>
       </Reveal>
     </footer>

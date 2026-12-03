@@ -7,7 +7,7 @@
   --color-ink-3: #0d1419;
   --color-paper: #e9f1ee;
   --color-muted: #8fa39e;
-  --color-faint: #5c6f6c;
+  --color-faint: #6b807c;
   --color-line: rgba(151, 199, 187, 0.1);
   --color-line-strong: rgba(151, 199, 187, 0.24);
   --color-accent: #c8f04b;
@@ -299,6 +299,7 @@ body::after {
   gap: 0.5rem;
   border-radius: 9999px;
   padding: 0.8rem 1.6rem;
+  min-height: 2.75rem;
   font-size: 0.875rem;
   font-weight: 500;
   line-height: 1;
@@ -344,7 +345,7 @@ body::after {
   border: 1px solid var(--color-line);
   border-radius: 9999px;
   padding: 0.3rem 0.7rem;
-  white-space: nowrap;
+  max-width: 100%;
 }
 
 /* ---- case-study article ---- */

@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { site } from "@/lib/site";
 
 const links = [
@@ -15,39 +15,53 @@ const links = [
 export default function Nav() {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
+  const buttonRef = useRef<HTMLButtonElement>(null);
+
+  useEffect(() => {
+    if (!open) return;
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") {
+        setOpen(false);
+        buttonRef.current?.focus();
+      }
+    };
+    document.addEventListener("keydown", onKeyDown);
+    return () => document.removeEventListener("keydown", onKeyDown);
+  }, [open]);
 
   return (
     <header className="rise sticky top-0 z-50 border-b border-line bg-ink/75 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-6">
         <Link
           href="/"
-          className="press font-mono text-base font-semibold tracking-tight text-paper"
+          className="inline-flex min-h-11 items-center px-2 press font-mono text-base font-semibold tracking-tight text-paper"
           aria-label={`${site.name}: home`}
           onClick={() => setOpen(false)}
         >
           DM<span className="blink text-accent">_</span>
         </Link>
 
-        <nav className="hidden items-center gap-7 md:flex" aria-label="Primary">
+        <nav className="hidden items-center gap-7 lg:flex" aria-label="Primary">
           {links.map((link) => (
             <Link
               key={link.href}
               href={link.href}
-              className={`link-slide text-sm tcolor ${
+              className={`link-slide inline-flex min-h-11 items-center px-2 text-sm tcolor ${
                 pathname.startsWith(link.href) ? "text-paper" : "text-muted hover:text-paper"
               }`}
             >
               {link.label}
             </Link>
           ))}
-          <Link href="/contact" className="btn btn-primary press !px-4 !py-2 text-xs">
+          <Link href="/contact" className="btn btn-primary press !px-4 text-xs">
             Let&apos;s talk
           </Link>
         </nav>
 
         <button
           type="button"
-          className="press flex h-10 w-10 items-center justify-center rounded-lg border border-line text-paper md:hidden"
+          ref={buttonRef}
+          className="press flex h-11 w-11 items-center justify-center rounded-lg border border-line text-paper lg:hidden"
           aria-expanded={open}
           aria-controls="mobile-menu"
           aria-label={open ? "Close menu" : "Open menu"}

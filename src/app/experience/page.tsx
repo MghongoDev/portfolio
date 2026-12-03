@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import fs from "node:fs";
 import path from "node:path";
-import Link from "next/link";
 import Reveal from "@/components/reveal";
 
 export const metadata: Metadata = {
@@ -17,9 +16,9 @@ type Entry = {
   tags: string[];
 };
 
-function readEntries(): { note: string; entries: Entry[] } {
+function readEntries(): { entries: Entry[] } {
   const file = path.join(process.cwd(), "content", "experience.json");
-  const parsed = JSON.parse(fs.readFileSync(file, "utf8")) as { note: string; entries: Entry[] };
+  const parsed = JSON.parse(fs.readFileSync(file, "utf8")) as { entries: Entry[] };
   if (!Array.isArray(parsed.entries) || parsed.entries.length === 0) {
     throw new Error("content/experience.json must define a non-empty entries array");
   }
@@ -34,22 +33,14 @@ function readEntries(): { note: string; entries: Entry[] } {
 }
 
 export default function ExperiencePage() {
-  const { note, entries } = readEntries();
+  const { entries } = readEntries();
 
   return (
     <div className="mx-auto max-w-4xl px-6 py-24 lg:py-32">
       <Reveal>
-        <p className="font-mono text-xs uppercase tracking-[0.2em] text-faint">Experience</p>
         <h1 className="mt-4 font-display text-4xl font-semibold tracking-tight text-paper sm:text-5xl">
           The story so far<span className="text-accent">.</span>
         </h1>
-        <p className="mt-4 max-w-2xl text-lg text-muted">
-          Roles and platforms I&apos;ve built, newest first. The{" "}
-          <Link href="/projects" className="link-slide text-accent">
-            case studies
-          </Link>{" "}
-          are the evidence behind each line.
-        </p>
       </Reveal>
 
       <div className="relative mt-14 space-y-14 border-l border-line pl-8 lg:pl-12">

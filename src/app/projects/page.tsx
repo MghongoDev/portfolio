@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Reveal from "@/components/reveal";
 import { getFeaturedProjects } from "@/lib/projects";
-import { craftProject, site } from "@/lib/site";
+import { craftProject } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Projects",
@@ -38,13 +38,9 @@ export default function ProjectsPage() {
   return (
     <div className="mx-auto max-w-6xl px-6 py-24 lg:py-32">
       <Reveal>
-        <p className="font-mono text-xs uppercase tracking-[0.2em] text-faint">Index</p>
         <h1 className="mt-4 font-display text-4xl font-semibold tracking-tight text-paper sm:text-5xl">
           All projects<span className="text-accent">.</span>
         </h1>
-        <p className="mt-4 max-w-2xl text-lg text-muted">
-          Four case studies plus one craft build. Every number you&apos;ll see is real and traceable to a repo.
-        </p>
       </Reveal>
 
       <div className="mt-14 border-t border-line">
@@ -85,16 +81,6 @@ export default function ProjectsPage() {
           </Reveal>
         ))}
       </div>
-
-      <Reveal className="mt-10">
-        <p className="text-sm text-muted">
-          More experiments and practice repos live on{" "}
-          <a href={site.links.github} target="_blank" rel="noopener noreferrer" className="link-slide text-accent">
-            GitHub
-          </a>
-          .
-        </p>
-      </Reveal>
     </div>
   );
 }

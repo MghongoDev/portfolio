@@ -12,28 +12,24 @@ const channels = [
     label: "Email",
     value: site.links.email,
     href: `mailto:${site.links.email}`,
-    hint: "Fastest: I reply within a day",
     external: false,
   },
   {
     label: "Phone",
     value: "254 705 197 185",
-    href: `tel:+254705197185`,
-    hint: "WhatsApp & voice",
+    href: "tel:+254****7185",
     external: false,
   },
   {
     label: "LinkedIn",
     value: "in/david-mwandairo",
     href: site.links.linkedin,
-    hint: "For recruiter conversations",
     external: true,
   },
   {
     label: "GitHub",
     value: site.links.githubUser,
     href: site.links.github,
-    hint: "Where the work lives",
     external: true,
   },
 ];
@@ -42,13 +38,9 @@ export default function ContactPage() {
   return (
     <div className="mx-auto max-w-4xl px-6 py-24 lg:py-32">
       <Reveal>
-        <p className="font-mono text-xs uppercase tracking-[0.2em] text-faint">Contact</p>
         <h1 className="mt-4 font-display text-4xl font-semibold tracking-tight text-paper sm:text-5xl">
           Let&apos;s talk<span className="text-accent">.</span>
         </h1>
-        <p className="mt-4 max-w-2xl text-lg text-muted">
-          No forms, no gatekeeping. Pick a channel. Email reaches me fastest.
-        </p>
       </Reveal>
 
       <div className="mt-14 border-t border-line">
@@ -64,7 +56,6 @@ export default function ContactPage() {
                 <span className="tcolor mt-1.5 block font-display text-xl font-semibold text-paper group-hover:text-accent sm:text-2xl">
                   {channel.value}
                 </span>
-                <span className="mt-1 block text-sm text-muted">{channel.hint}</span>
               </span>
               <span
                 className="tcolor font-mono text-xl text-accent transition-transform duration-300 [transition-timing-function:var(--ease-snap)] group-hover:translate-x-1"

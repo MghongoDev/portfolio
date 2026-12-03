@@ -2,7 +2,6 @@
 
 import Link from "next/link";
 import { useEffect, useRef } from "react";
-import { site } from "@/lib/site";
 
 /* Deterministic PRNG so the chart shape is stable across renders */
 function mulberry32(seed: number) {
@@ -221,14 +220,10 @@ export default function Hero() {
       <ChartCanvas />
 
       <div className="relative mx-auto flex min-h-[88vh] max-w-6xl flex-col justify-center px-6 pb-24 pt-28 lg:min-h-[92vh] lg:pt-32">
-        <p
-          className="rise font-mono text-xs uppercase tracking-[0.22em] text-muted"
-          style={{ animationDelay: "80ms" }}
+        <h1
+          aria-label="David Mwandairo."
+          className="font-display text-hero-name font-bold leading-[0.92] tracking-[-0.04em] text-paper"
         >
-          {site.role}
-        </p>
-
-        <h1 className="mt-6 font-display text-hero-name font-bold leading-[0.92] tracking-[-0.04em] text-paper">
           <span className="mask-line">
             <span style={{ animationDelay: "160ms" }}>David</span>
           </span>
@@ -239,13 +234,6 @@ export default function Hero() {
           </span>
         </h1>
 
-        <p
-          className="rise-blur mt-7 max-w-xl text-lg leading-relaxed text-muted"
-          style={{ animationDelay: "460ms" }}
-        >
-          {site.tagline}
-        </p>
-
         <div className="rise mt-9 flex flex-wrap items-center gap-4" style={{ animationDelay: "580ms" }}>
           <Link href="/projects" className="btn btn-primary press">
             View case studies
@@ -255,21 +243,6 @@ export default function Hero() {
             Résumé
           </Link>
         </div>
-
-        <p
-          className="rise mt-8 inline-flex w-fit items-center gap-2.5 rounded-full border border-line px-4 py-2 font-mono text-xs text-muted"
-          style={{ animationDelay: "680ms" }}
-        >
-          <span className="pulse-dot inline-block h-1.5 w-1.5 rounded-full bg-accent" aria-hidden="true" />
-          Open to data engineering &amp; science roles
-        </p>
-      </div>
-
-      <div
-        className="scroll-cue absolute bottom-6 left-1/2 -translate-x-1/2 font-mono text-[10px] uppercase tracking-[0.3em] text-faint"
-        aria-hidden="true"
-      >
-        scroll
       </div>
     </section>
   );

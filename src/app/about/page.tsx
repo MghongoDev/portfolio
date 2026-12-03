@@ -1,7 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import Reveal from "@/components/reveal";
-import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "About",
@@ -46,7 +44,6 @@ export default function AboutPage() {
   return (
     <div className="mx-auto max-w-4xl px-6 py-24 lg:py-32">
       <Reveal>
-        <p className="font-mono text-xs uppercase tracking-[0.2em] text-faint">About</p>
         <h1 className="mt-4 font-display text-4xl font-semibold tracking-tight text-paper sm:text-5xl">
           I like the unglamorous parts of data<span className="text-accent">.</span>
         </h1>
@@ -109,20 +106,6 @@ export default function AboutPage() {
           ))}
         </div>
       </section>
-
-      <Reveal className="mt-20 border-t border-line pt-10">
-        <p className="text-muted">
-          The best proof is the work itself:{" "}
-          <Link href="/projects" className="link-slide text-accent">
-            start with the case studies
-          </Link>
-          , or{" "}
-          <a href={`mailto:${site.links.email}`} className="link-slide text-accent">
-            email me
-          </a>
-          .
-        </p>
-      </Reveal>
     </div>
   );
 }

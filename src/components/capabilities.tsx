@@ -1,6 +1,4 @@
-import Link from "next/link";
 import Reveal from "@/components/reveal";
-import { site } from "@/lib/site";
 
 const capabilities = [
   {
@@ -33,7 +31,6 @@ export default function Capabilities() {
   return (
     <section className="mx-auto max-w-6xl px-6 py-24 lg:py-32">
       <Reveal>
-        <p className="font-mono text-xs uppercase tracking-[0.2em] text-faint">What I do</p>
         <h2 className="mt-4 max-w-2xl font-display text-3xl font-semibold tracking-tight text-paper sm:text-4xl">
           Four disciplines, one pipeline.
         </h2>
@@ -47,7 +44,7 @@ export default function Capabilities() {
               <h3 className="tcolor font-display text-xl font-semibold text-paper group-hover:text-accent lg:text-2xl">
                 {cap.title}
               </h3>
-              <div>
+              <div className="col-span-2 lg:col-span-1 lg:col-start-3">
                 <p className="text-sm leading-relaxed text-muted lg:text-base">{cap.body}</p>
                 <div className="mt-4 flex flex-wrap gap-2">
                   {cap.stack.map((tool) => (
@@ -61,20 +58,6 @@ export default function Capabilities() {
           </Reveal>
         ))}
       </div>
-
-      <Reveal className="mt-10">
-        <p className="text-sm text-muted">
-          The full story is in the work:{" "}
-          <Link href="/projects" className="link-slide text-accent">
-            read the case studies
-          </Link>{" "}
-          or{" "}
-          <a href={`mailto:${site.links.email}`} className="link-slide text-accent">
-            email me
-          </a>{" "}
-          about yours.
-        </p>
-      </Reveal>
     </section>
   );
 }
