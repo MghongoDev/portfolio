@@ -30,11 +30,9 @@ Screenshots: `docs/audit/2026-12-06/`.
 
 ## Open rows
 
-| Page | Viewport | Issue | Severity | Status |
-|---|---|---|---|---|
-| none | | | | |
+None.
 
-Closed on 2026-12-06: the duplicated Experience timeline and the muddy chart Covers, the hero guards needing `CHROME_BIN` (#30), and the Fineract Stack tile wrapping on desktop (#29; screenshots `home-stack-tile-1440-{before,after}.png`).
+Closed on 2026-12-06: the duplicated Experience timeline and the muddy chart Covers, the hero guards needing `CHROME_BIN` (#30, `ce00b46`), and the Fineract Stack tile wrapping on desktop (#29, `9289207`; screenshots `home-stack-tile-*.png`; held by the `check-stack-tile` guard).
 
 ## Intended
 

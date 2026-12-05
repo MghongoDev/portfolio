@@ -11,6 +11,7 @@ npm run build
 node scripts/hero-harness.mjs scripts/check-hero-scale.mjs
 node scripts/hero-harness.mjs scripts/check-hero-grain.mjs
 node scripts/hero-harness.mjs scripts/check-hero-chart.mjs
+node scripts/hero-harness.mjs scripts/check-stack-tile.mjs
 ```
 
 A pass ends with `PASS:` and `harness: both ports free`.
@@ -20,6 +21,7 @@ A pass ends with `PASS:` and `harness: both ports free`.
 | `check-hero-scale` | the name or the line under it does not read cleanly at a tested width |
 | `check-hero-grain` | the grain layer takes clicks, moves, or lowers text contrast |
 | `check-hero-chart` | the chart reaches the name at a tested width |
+| `check-stack-tile` | a home Stack tile wraps at 768, 1024 or 1440, overflows its card, or makes the page scroll sideways |
 
 ## Prove the guards can fail
 

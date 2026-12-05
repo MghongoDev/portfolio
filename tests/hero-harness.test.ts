@@ -1,8 +1,8 @@
-import { describe, expect, it } from "vitest";
+import { afterAll, describe, expect, it } from "vitest";
 import http from "node:http";
 import net from "node:net";
 import { spawn, spawnSync } from "node:child_process";
-import { chmodSync, mkdirSync, mkdtempSync, writeFileSync } from "node:fs";
+import { chmodSync, existsSync, mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import {
@@ -12,6 +12,7 @@ import {
   buildChildArgv,
   childCommand,
   parseArgs,
+  playwrightChromes,
   portIsFree,
   resolveChrome,
   waitForFreePorts,
@@ -107,12 +108,26 @@ describe("chrome resolution", () => {
   });
 });
 
-// Lays out a fake Playwright browser cache: one empty, executable "chrome" per
-// version, at the path Playwright uses on Linux.
-function fakePlaywrightCache(versions: string[]) {
+// Each layout is the path Playwright 1.58 uses inside a chromium-<version>
+// folder, written out here rather than imported, so a wrong table in the
+// harness cannot agree with itself.
+const LINUX_X64 = ["chrome-linux64", "chrome"];
+const MAC_ARM64 = ["chrome-mac-arm64", "Google Chrome for Testing.app", "Contents", "MacOS", "Google Chrome for Testing"];
+const MAC_X64 = ["chrome-mac-x64", "Google Chrome for Testing.app", "Contents", "MacOS", "Google Chrome for Testing"];
+const WIN_X64 = ["chrome-win64", "chrome.exe"];
+
+const tempDirs: string[] = [];
+afterAll(() => {
+  for (const d of tempDirs) rmSync(d, { recursive: true, force: true });
+});
+
+// Lays out a fake Playwright browser cache: one empty, executable binary per
+// version, at the given layout.
+function fakePlaywrightCache(versions: string[], layout = LINUX_X64) {
   const dir = mkdtempSync(join(tmpdir(), "pw-cache-"));
+  tempDirs.push(dir);
   for (const v of versions) {
-    const bin = join(dir, `chromium-${v}`, "chrome-linux64", "chrome");
+    const bin = join(dir, `chromium-${v}`, ...layout);
     mkdirSync(join(bin, ".."), { recursive: true });
     writeFileSync(bin, "");
     chmodSync(bin, 0o755);
@@ -120,20 +135,21 @@ function fakePlaywrightCache(versions: string[]) {
   return dir;
 }
 
-// Runs fn with only the given variables changed, then puts them back.
-function withEnv(vars: Record<string, string | undefined>, fn: () => void) {
-  const saved = Object.fromEntries(Object.keys(vars).map((k) => [k, process.env[k]]));
+function applyEnv(vars: Record<string, string | undefined>) {
   for (const [k, v] of Object.entries(vars)) {
     if (v === undefined) delete process.env[k];
     else process.env[k] = v;
   }
+}
+
+// Runs fn with only the given variables changed, then puts them back.
+function withEnv(vars: Record<string, string | undefined>, fn: () => void) {
+  const saved = Object.fromEntries(Object.keys(vars).map((k) => [k, process.env[k]]));
+  applyEnv(vars);
   try {
     fn();
   } finally {
-    for (const [k, v] of Object.entries(saved)) {
-      if (v === undefined) delete process.env[k];
-      else process.env[k] = v;
-    }
+    applyEnv(saved);
   }
 }
 
@@ -141,14 +157,14 @@ describe.runIf(process.platform === "linux")("chrome resolution from Playwright'
   it("finds Playwright's Chromium when no Chrome is on the path", () => {
     const cache = fakePlaywrightCache(["1255"]);
     withEnv({ PATH: "", CHROME_BIN: undefined, PLAYWRIGHT_BROWSERS_PATH: cache }, () => {
-      expect(resolveChrome()).toBe(join(cache, "chromium-1255", "chrome-linux64", "chrome"));
+      expect(resolveChrome()).toBe(join(cache, "chromium-1255", ...LINUX_X64));
     });
   });
 
   it("picks the newest Chromium when the cache holds several", () => {
     const cache = fakePlaywrightCache(["987", "1255", "1100"]);
     withEnv({ PATH: "", CHROME_BIN: undefined, PLAYWRIGHT_BROWSERS_PATH: cache }, () => {
-      expect(resolveChrome()).toBe(join(cache, "chromium-1255", "chrome-linux64", "chrome"));
+      expect(resolveChrome()).toBe(join(cache, "chromium-1255", ...LINUX_X64));
     });
   });
 
@@ -162,17 +178,35 @@ describe.runIf(process.platform === "linux")("chrome resolution from Playwright'
     });
   });
 
-  it("names --chrome and CHROME_BIN when no browser exists at all", () => {
+  it("names every way to supply a browser when none exists", () => {
     const empty = mkdtempSync(join(tmpdir(), "pw-empty-"));
+    tempDirs.push(empty);
     const env: NodeJS.ProcessEnv = { ...process.env, PATH: "", PLAYWRIGHT_BROWSERS_PATH: empty };
     delete env.CHROME_BIN;
     const run = spawnSync(process.execPath, ["scripts/hero-harness.mjs", "scripts/check-hero-scale.mjs"], {
       env,
       encoding: "utf8",
     });
+    const out = run.stderr + run.stdout;
     expect(run.status).toBe(2);
-    expect(run.stderr + run.stdout).toMatch(/--chrome/);
-    expect(run.stderr + run.stdout).toMatch(/CHROME_BIN/);
+    expect(out).toMatch(/--chrome/);
+    expect(out).toMatch(/CHROME_BIN/);
+    expect(out).toMatch(/npx playwright install chromium/);
+  });
+});
+
+describe("Playwright's Chromium on other platforms", () => {
+  it.each<[NodeJS.Platform, NodeJS.Architecture, string[]]>([
+    ["darwin", "arm64", MAC_ARM64],
+    ["darwin", "x64", MAC_X64],
+    ["win32", "x64", WIN_X64],
+  ])("finds the %s %s build", (platform, arch, layout) => {
+    const cache = fakePlaywrightCache(["1255"], layout);
+    withEnv({ PLAYWRIGHT_BROWSERS_PATH: cache }, () => {
+      const [first] = playwrightChromes(platform, arch);
+      expect(first).toBe(join(cache, "chromium-1255", ...layout));
+      expect(existsSync(first)).toBe(true);
+    });
   });
 });
 

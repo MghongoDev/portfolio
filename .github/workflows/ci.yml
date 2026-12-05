@@ -39,3 +39,5 @@ jobs:
         run: node scripts/hero-harness.mjs scripts/check-hero-grain.mjs
       - name: Run hero chart guard
         run: node scripts/hero-harness.mjs scripts/check-hero-chart.mjs
+      - name: Run Stack tile guard
+        run: node scripts/hero-harness.mjs scripts/check-stack-tile.mjs

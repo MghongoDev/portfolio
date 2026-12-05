@@ -117,37 +117,42 @@ export function parseArgs(argv) {
   return spec;
 }
 
+// Where Playwright puts Chromium inside each version folder, copied from the
+// path table in playwright-core 1.58 (lib/server/registry/index.js).
+const PLAYWRIGHT_CHROMIUM = {
+  "linux-x64": ["chrome-linux64", "chrome"],
+  "linux-arm64": ["chrome-linux", "chrome"],
+  "darwin-x64": ["chrome-mac-x64", "Google Chrome for Testing.app", "Contents", "MacOS", "Google Chrome for Testing"],
+  "darwin-arm64": ["chrome-mac-arm64", "Google Chrome for Testing.app", "Contents", "MacOS", "Google Chrome for Testing"],
+  "win32-x64": ["chrome-win64", "chrome.exe"],
+};
+
 /** Where Playwright keeps its browsers on this platform. */
-function playwrightCacheDir() {
+function playwrightCacheDir(platform) {
   if (process.env.PLAYWRIGHT_BROWSERS_PATH) return process.env.PLAYWRIGHT_BROWSERS_PATH;
-  if (process.platform === "win32") {
+  if (platform === "win32") {
     return process.env.LOCALAPPDATA ? join(process.env.LOCALAPPDATA, "ms-playwright") : null;
   }
-  if (process.platform === "darwin") return join(homedir(), "Library", "Caches", "ms-playwright");
+  if (platform === "darwin") return join(homedir(), "Library", "Caches", "ms-playwright");
   return join(process.env.XDG_CACHE_HOME || join(homedir(), ".cache"), "ms-playwright");
 }
 
 /**
  * Chromium binaries in Playwright's cache, newest version first. A developer
- * who has run `npx playwright install` already has a browser the guards can
- * drive, so they should not have to find it and set CHROME_BIN by hand (#30).
+ * who has run `npx playwright install chromium` already has a browser the
+ * guards can drive, so they should not have to find it and set CHROME_BIN by
+ * hand (#30). The platform is a parameter so every layout can be tested on
+ * any machine.
  */
-function playwrightChromes() {
-  const dir = playwrightCacheDir();
-  if (!dir || !existsSync(dir)) return [];
-  const versions = readdirSync(dir)
+export function playwrightChromes(platform = process.platform, arch = process.arch) {
+  const inside = PLAYWRIGHT_CHROMIUM[`${platform}-${arch}`];
+  const dir = playwrightCacheDir(platform);
+  if (!inside || !dir || !existsSync(dir)) return [];
+  return readdirSync(dir)
     .map((name) => /^chromium-(\d+)$/.exec(name))
     .filter(Boolean)
     .sort((a, b) => Number(b[1]) - Number(a[1]))
-    .map((m) => join(dir, m[0]));
-  const inside = {
-    win32: [["chrome-win64", "chrome.exe"], ["chrome-win", "chrome.exe"]],
-    darwin: [
-      ["chrome-mac-arm64", "Chromium.app", "Contents", "MacOS", "Chromium"],
-      ["chrome-mac", "Chromium.app", "Contents", "MacOS", "Chromium"],
-    ],
-  }[process.platform] ?? [["chrome-linux64", "chrome"], ["chrome-linux", "chrome"]];
-  return versions.flatMap((v) => inside.map((parts) => join(v, ...parts)));
+    .map((m) => join(dir, m[0], ...inside));
 }
 
 /** Every place Chrome might live, most specific first. */
@@ -435,7 +440,7 @@ export async function run(spec) {
   if (!chrome) {
     return {
       harnessError:
-        `no Chrome found. Pass --chrome <path>, or set CHROME_BIN.\n` +
+        `no Chrome found. Pass --chrome <path>, set CHROME_BIN, or run \`npx playwright install chromium\`.\n` +
         `looked for: ${chromeCandidates(spec.chrome).join(", ")}`,
     };
   }
