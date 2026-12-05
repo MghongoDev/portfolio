@@ -1,6 +1,6 @@
 ---
 title: "Fineract Analytics Platform"
-tagline: "CDC done end to end: every OLTP change in a microfinance core streamed into ClickHouse within seconds, shaped by dbt, watched by Grafana."
+tagline: "CDC done end to end: every OLTP change in a microfinance core streamed into ClickHouse in under a second, shaped by dbt, watched by Grafana."
 summary: "Apache Fineract → PostgreSQL → Debezium/Kafka → ClickHouse → dbt marts and ML features, orchestrated by Airflow with Prometheus/Grafana observability. The whole stack starts with one command."
 date: "2026-10"
 tags: [Debezium, Kafka, ClickHouse, dbt, Airflow, Grafana, Docker]
@@ -8,6 +8,7 @@ repo: https://github.com/MghongoDev/fineract-analytics-platform
 featured: true
 home: true
 order: 3
+cover: /assets/fineract/cover.svg
 ---
 
 ## Context
@@ -53,10 +54,11 @@ The platform is a chain where every link is observable and each stage answers ex
 
 ## Results
 
+- Measured on 6 December 2026 with the offline mock source: 30 changes committed in PostgreSQL each reached ClickHouse in under a second (median 0.45 s, slowest 0.92 s). The figures run from the PostgreSQL commit time to the ClickHouse insert time, which come from two clocks, so read each as plus or minus 0.1 s. All eight tables reconcile, 9,606 rows in each store, with `cdc_errors = 0`.
 - Near-real-time warehouse with mechanical trust: reconciliation counts between ClickHouse and PostgreSQL must match, replication slot lag is monitored in bytes, and `cdc_errors = 0` is a checkable invariant, not an assumption.
 - Six staged verification questions, each answerable by one command or query: did the API reach PostgreSQL, is CDC streaming, did changes land in ClickHouse, did dbt build, is the output usable, is it observable.
 - Analytics that answer real portfolio questions, such as the PAR ratio by branch, plus an ML training table of loan-default features with maturity-gated labels.
-- The entire platform, twelve services, starts with `make up` and reports its own health before returning.
+- The entire platform starts with `make up`: sixteen containers, including Kafka, ClickHouse, Airflow, Prometheus and Grafana.
 
 ## Links
 
