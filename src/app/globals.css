@@ -469,6 +469,15 @@ body::after {
   margin-top: 1.4em;
 }
 
+.prose-case .table-scroll {
+  overflow-x: auto;
+  margin-top: 1.4em;
+}
+
+.prose-case .table-scroll table {
+  margin-top: 0;
+}
+
 .prose-case th {
   font-family: var(--font-mono);
   font-size: 0.7rem;

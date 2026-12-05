@@ -43,4 +43,12 @@ describe("content pipeline", () => {
     expect(html).toContain(MARKERS[slug]);
     expect(html).not.toContain("[object Object]");
   });
+
+  it("wraps every case-study table in a labelled, keyboard-scrollable region", async () => {
+    const html = await getProjectHtml("signaltel-churn-intelligence");
+    const tables = html.match(/<table/g)?.length ?? 0;
+    const wrapped = html.match(/<div class="table-scroll" role="region" aria-label="[^"]+" tabindex="0"><table/g)?.length ?? 0;
+    expect(tables).toBeGreaterThan(0);
+    expect(wrapped).toBe(tables);
+  });
 });
