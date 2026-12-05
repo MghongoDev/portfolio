@@ -39,7 +39,7 @@ export default function ProjectCard({ project, wide = false }: { project: Projec
             </p>
           </div>
         )}
-        {project.cover && (
+        {project.cover && !project.cover.endsWith(".svg") && (
           <div className="absolute inset-0 bg-gradient-to-t from-ink-3 via-ink-3/10 to-transparent" aria-hidden="true" />
         )}
       </div>

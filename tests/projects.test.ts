@@ -21,6 +21,14 @@ describe("content pipeline", () => {
     expect(getFeaturedProjects().map((p) => p.slug)).toEqual(EXPECTED_FEATURED);
   });
 
+  it.each(getAllProjectSlugs())("%s has a cover that the dark theme can show", (slug) => {
+    const { cover } = getProjectMeta(slug);
+    // Covers are SVGs drawn in the site palette, because a light raster export
+    // looks muddy on ink. A raster joins this list only once it is checked dark.
+    const darkRasters = ["/assets/marketfeed/medallion-carousel.png"];
+    if (cover && !darkRasters.includes(cover)) expect(cover).toMatch(/\.svg$/);
+  });
+
   it("throws loudly for an unknown project", () => {
     expect(() => getProjectMeta("does-not-exist")).toThrow();
   });

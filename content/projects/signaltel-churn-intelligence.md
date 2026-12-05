@@ -4,7 +4,7 @@ tagline: "An end-to-end churn model for a telecom: leakage-safe pipelines, hones
 summary: "7,021 customers scored; logistic regression chosen over gradient boosting for recall; F1 0.6129 and ROC-AUC 0.8397, served through a documented FastAPI service in Docker."
 date: "2026-08"
 tags: [scikit-learn, FastAPI, Machine Learning, Docker, pytest]
-cover: /assets/signaltel/churn-distribution.png
+cover: /assets/signaltel/cover.svg
 repo: https://github.com/MghongoDev/SignalTel-Churn-Intelligence
 demo: https://signaltel-churn-intelligence-1.onrender.com/
 featured: true
