@@ -1,27 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Reveal from "@/components/reveal";
-import fs from "node:fs";
-import path from "node:path";
+import { getExperience } from "@/lib/experience";
 
 export const metadata: Metadata = {
   title: "Résumé",
   description:
     "David Mghongo Mwandairo's résumé: data engineering summary, skills, and experience, with a downloadable PDF.",
 };
-
-type ExperienceEntry = {
-  period: string;
-  role: string;
-  org: string;
-  summary: string;
-  tags: string[];
-};
-
-const experienceFile = path.join(process.cwd(), "content", "experience.json");
-const experienceJson = JSON.parse(
-  fs.readFileSync(experienceFile, "utf8")
-) as { entries: ExperienceEntry[] };
 
 const summary =
   "Data Engineer with 7+ years of experience designing, developing, testing and maintaining batch, streaming and real-time data pipelines and curated analytical datasets, including in banking, financial services and other regulated data environments. Proven record delivering production ETL/ELT pipelines with Python, SQL, Apache Kafka, Apache Spark, Apache Airflow and dbt into Snowflake, BigQuery and ClickHouse, building reusable data products that power business intelligence, analytics and AI solutions, including the data infrastructure behind a proprietary credit-scoring and machine-learning system. Experienced implementing data quality controls, reconciliation, metadata, lineage and monitoring (dbt tests, Great Expectations, Prometheus, Grafana), alongside RBAC, access controls, encryption, backup, disaster recovery and SOC2-aligned auditability. Skilled in automated testing, Git source control, Docker and CI/CD to support deployments across development, testing and production environments. Collaborates with cross-functional teams and business data owners to translate business requirements into fit-for-purpose data solutions, with a strong drive to extend into unstructured data pipelines for generative AI.";
@@ -165,12 +151,12 @@ export default function ResumePage() {
         </div>
       </section>
 
-      <section className="mt-16">
+      <section id="experience" className="mt-16 scroll-mt-24">
         <Reveal>
           <h2 className="font-display text-2xl font-semibold tracking-tight text-paper">Experience</h2>
         </Reveal>
         <div className="mt-7 space-y-10">
-          {experienceJson.entries.map((entry, i) => (
+          {getExperience().map((entry, i) => (
             <Reveal key={`${entry.period}-${entry.role}`} delay={i * 70}>
               <div className="relative">
                 <p className="font-mono text-xs uppercase tracking-[0.14em] text-accent">{entry.period}</p>

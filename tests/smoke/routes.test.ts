@@ -11,8 +11,7 @@ const ROUTES: { path: string; status: number; contains: string }[] = [
   { path: "/projects/signaltel-churn-intelligence", status: 200, contains: "SignalTel Churn Intelligence" },
   { path: "/projects/tembo-hotel-analysis", status: 200, contains: "Tembo Hotel Analysis" },
   { path: "/about", status: 200, contains: "unglamorous parts of data" },
-  { path: "/experience", status: 200, contains: "The story so far" },
-  { path: "/resume", status: 200, contains: "David Mghongo Mwandairo" },
+  { path: "/resume", status: 200, contains: 'id="experience"' },
   { path: "/contact", status: 200, contains: 'href="tel:+254705197185"' },
   { path: "/nowhere", status: 404, contains: "Page not found" },
 ];
@@ -40,4 +39,13 @@ it.each(ROUTES)("GET $path answers $status with its key text", async ({ path, st
   const res = await fetch(`${base}${path}`);
   expect(res.status).toBe(status);
   expect(await res.text()).toContain(contains);
+});
+
+// Retired routes: each must answer a permanent redirect to where its content went.
+const REDIRECTS: { path: string; location: string }[] = [{ path: "/experience", location: "/resume#experience" }];
+
+it.each(REDIRECTS)("GET $path redirects permanently to $location", async ({ path, location }) => {
+  const res = await fetch(`${base}${path}`, { redirect: "manual" });
+  expect(res.status).toBe(308);
+  expect(res.headers.get("location")).toBe(location);
 });
