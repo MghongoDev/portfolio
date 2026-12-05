@@ -1,0 +1,51 @@
+# Run the hero guards
+
+Run the hero guards after any change to the hero, the global CSS or the fonts. Each guard opens the production build in headless Chrome and fails if the hero regresses. Why the guards exist is in ADRs [0001](../adr/0001-editorial-hero-type-scale.md), [0002](../adr/0002-hero-grain-texture.md) and [0003](../adr/0003-hero-chart-recede.md).
+
+## Run each guard
+
+The guards serve the production build, so build first:
+
+```bash
+npm run build
+node scripts/hero-harness.mjs scripts/check-hero-scale.mjs
+node scripts/hero-harness.mjs scripts/check-hero-grain.mjs
+node scripts/hero-harness.mjs scripts/check-hero-chart.mjs
+```
+
+A pass ends with `PASS:` and `harness: both ports free`.
+
+| Guard | Fails when |
+|---|---|
+| `check-hero-scale` | the name or the line under it does not read cleanly at a tested width |
+| `check-hero-grain` | the grain layer takes clicks, moves, or lowers text contrast |
+| `check-hero-chart` | the chart reaches the name at a tested width |
+
+## Prove the guards can fail
+
+```bash
+node scripts/verify-hero-harness.mjs
+```
+
+This runs the Break-restore cycles. The scale and grain cycles break what they guard and expect red. The chart guard has no break flag yet, so its cycle takes the baseline only and says so.
+
+## If Chrome is not found
+
+The harness looks for `google-chrome`, `google-chrome-stable`, `chromium` and `chromium-browser`. If none is on your path, the run stops with `no Chrome found`. Point it at a binary:
+
+```bash
+node scripts/hero-harness.mjs scripts/check-hero-scale.mjs --chrome /path/to/chrome
+# or
+CHROME_BIN=/path/to/chrome node scripts/verify-hero-harness.mjs
+```
+
+A Playwright install keeps one under `~/.cache/ms-playwright/chromium-*/chrome-linux64/chrome`.
+
+## Other failures
+
+- **The harness names a service that never came up, with its log tail.** Usually the build is missing or stale. Run `npm run build` again.
+- **Two runs clash.** They should not: each run takes its own ports. Pass `--server-port` and `--cdp-port` to choose them.
+
+## Why a Node script and not a GitHub Action
+
+The same command has to run on a laptop and in CI. A composite GitHub Action runs only on GitHub.

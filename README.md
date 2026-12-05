@@ -1,84 +1,111 @@
 # Portfolio
 
-Personal site of David Mwandairo at [dmwandairo.vercel.app](https://dmwandairo.vercel.app): a Next.js site presenting data engineering, analytics engineering, and ML work as case studies. Content lives as Markdown in this repo: no CMS, no database.
+The personal site of David Mwandairo at [dmwandairo.vercel.app](https://dmwandairo.vercel.app). It presents data engineering, analytics and AI work as Case Studies, to win interviews for data and AI engineering roles.
 
-## Stack
+Content lives as Markdown and JSON in this repo. There is no CMS and no database.
 
-- [Next.js](https://nextjs.org) (App Router, static generation) + TypeScript
-- Tailwind CSS v4 with a custom dark "data-made-visible" design system
-- Case studies compile at build time (remark/rehype, GFM tables, Shiki highlighting)
-- Vercel Web Analytics; auto-deploys from `main`
+## Quick start
 
-## Local development
+You need Node.js and npm. CI runs Node 24.
 
 ```bash
 npm install
-npm run dev         # http://localhost:3000
-npm run build       # production build
-npm test            # content pipeline tests (vitest)
-npm run test:routes # build, serve, and check every route over HTTP
-npm run test:smoke  # check every route against a server that is already running
+npm run dev      # http://localhost:3000
 ```
 
-## Hero guards
-
-Three scripts measure the rendered hero through headless Chrome and fail the
-build when it regresses: the editorial type scale, the grain texture, and the
-chart receding behind the name.
-
-The scale and grain cycles prove their guard can go red, not only that it is
-green today: each takes a baseline, breaks the thing it guards, then restores.
-The chart guard has no break flag yet, so its cycle takes the baseline only and
-says so, rather than implying a proof it cannot give.
-
-Run a guard, or a cycle, with:
+To check a change before you push it:
 
 ```bash
-node scripts/hero-harness.mjs scripts/check-hero-scale.mjs
-node scripts/verify-hero-harness.mjs
+npm test             # content pipeline tests
+npm run lint
+npm run test:routes  # build, serve, and check every route over HTTP
 ```
 
-`scripts/hero-harness.mjs` starts Chrome and the production server on ports it
-is given, waits for both to answer, runs the script against them, and tears both
-down whatever the verdict is. A service that never comes up fails the run and
-names itself, with its own log tail, instead of surfacing as a hero that never
-rendered. Two runs coexist by taking different ports.
+If `npm run build` stops with a Next.js security notice, run it again; the second run completes.
 
-Every hero script takes the same two arguments: the base URL first, then
-`--cdp`. The harness supplies both, so a caller only ever passes the guard's own
-break flags, and the shape is learned once.
+## What the site has
 
-This is a Node script rather than a composite GitHub Action. The same command has
-to work on the author's machine and in CI, and a composite action would be
-idiomatic for GitHub and would run nowhere else.
+| Route | What it shows |
+|---|---|
+| `/` | The name, the Availability line, four Home Case Studies, headline metrics, capabilities, contact |
+| `/projects` | Every Featured Case Study, then the Showcase Projects |
+| `/projects/<slug>` | One Case Study |
+| `/about` | How David works, and his toolbox |
+| `/resume` | Summary, skills, the Experience timeline and a PDF download |
+| `/contact` | Email, phone, LinkedIn and GitHub |
 
-## Editing content
+`/experience` redirects to `/resume#experience`. The full list is in [Routes](docs/reference/routes.md).
 
-**Add or edit a case study:** create/modify a Markdown file in `content/projects/`. Required front-matter:
+## Common tasks
 
-```yaml
----
-title: "Project Title"
-tagline: "One sentence for the page header."
-summary: "One sentence for cards and meta description."
-date: "YYYY-MM"
-tags: [Tag, Tag]
-cover: /assets/<project>/cover.png   # optional
-repo: https://github.com/...
-demo: https://...                    # optional
-featured: true
-order: 1                             # display order among featured
----
+- Add a Case Study: [the tutorial](docs/tutorials/add-your-first-case-study.md).
+- Add a repo-linked project: [the Showcase Project guide](docs/how-to/add-a-showcase-project.md).
+- Say whether you are looking for work: [Turn the Availability line on or off](docs/how-to/turn-availability-on-or-off.md).
+- Change the résumé or the Experience timeline: [Update the résumé](docs/how-to/update-the-resume.md).
+- Check the hero after a design change: [Run the hero guards](docs/how-to/run-the-hero-guards.md).
+- Check every page at every width: [Run a UI audit](docs/how-to/run-a-ui-audit.md).
+
+## Stack
+
+- Next.js 16 (App Router, static generation) and TypeScript
+- Tailwind CSS v4 with the site's own dark [design system](docs/explanation/design-system.md)
+- Case Studies compile at build time with remark and rehype (GFM tables, Shiki highlighting). See [the content pipeline](docs/explanation/content-pipeline.md).
+- Vitest for unit and route tests; headless Chrome for the hero guards
+- Vercel Web Analytics
+
+## Layout
+
+```
+content/
+  projects/*.md        Case Studies (front-matter + Markdown body)
+  experience.json      the Experience timeline
+public/
+  assets/<project>/    Covers and case-study images
+  David-Mwandairo-Resume.pdf
+src/
+  app/                 routes
+  components/          hero, cards, nav, footer, metrics
+  lib/site.ts          identity, links, Availability line, Showcase Projects
+  lib/projects.ts      Case Study loading and compilation
+  lib/experience.ts    Experience timeline loading
+scripts/               hero guards and their harness
+tests/                 unit tests; tests/smoke/ holds the route tests
+docs/
+  tutorials/           learn by doing
+  how-to/              one task each
+  reference/           front-matter, routes, commands, design tokens
+  explanation/         why the site is built this way
+  adr/                 decision records
+  ui-audit.md          the last UI audit and its open rows
+GLOSSARY.md            the terms code and docs use
 ```
 
-The body uses the case-study skeleton: `Context → Problem → Approach & Architecture → Stack → Results → Links`.
+## Status
 
-**Experience timeline:** edit `content/experience.json` (period, role, org, summary, tags per entry).
+Live, and deployed from `main`. The last UI audit, its open rows and what was checked are in [docs/ui-audit.md](docs/ui-audit.md).
 
-**Site identity and links:** `src/lib/site.ts`.
+## Cost
 
-The test suite validates front-matter and compilation. Run `npm test` after content edits. The route smoke suite (`npm run test:routes`) builds the site, serves it, and checks every route; `npm run test:smoke` runs only the checks against a server that is already up. Set `SMOKE_BASE_URL` to skip the local server and sweep a running site instead, such as the live deployment: `SMOKE_BASE_URL=https://dmwandairo.vercel.app npm run test:smoke`. The route table lives in one place (`tests/smoke/routes.test.ts`) and drives both, so adding a route is one table entry.
+Vercel's free Hobby tier hosts the site, so it costs nothing to run.
 
 ## Deployment
 
-Imported on Vercel as project `dmwandairo` (free Hobby tier). Pushes to `main` deploy automatically. The résumé download serves `public/David-Mwandairo-Resume.pdf`. Replace that file to update the résumé.
+The Vercel project is `dmwandairo`. Every push to `main` deploys. To check the live site after a deploy, run the route tests against it:
+
+```bash
+SMOKE_BASE_URL=https://dmwandairo.vercel.app npm run test:smoke
+```
+
+## Issues
+
+Issues live in this repo's GitHub Issues. Labels and the workflow are in [docs/agents/triage-labels.md](docs/agents/triage-labels.md).
+
+## Documentation
+
+| You want to | Read |
+|---|---|
+| Learn how a Case Study goes from Markdown to page | [the Case Study tutorial](docs/tutorials/add-your-first-case-study.md) |
+| Do one task | [docs/how-to/](docs/how-to/) |
+| Look up a field, route, command or token | [docs/reference/](docs/reference/) |
+| Understand a design choice | [docs/explanation/](docs/explanation/) and [docs/adr/](docs/adr/README.md) |
+| Check a term | [GLOSSARY.md](GLOSSARY.md) |

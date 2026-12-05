@@ -18,13 +18,24 @@ The next audit starts from **Open rows**.
 
 Before and after screenshots are in `docs/audit/2026-12-05/`.
 
+## Accepted (2026-12-06)
+
+| Commit | Change |
+|---|---|
+| `979fcbc` | `/experience` merged into `/resume#experience` with a 308 ([ADR 0005](adr/0005-merge-experience-into-resume.md)) |
+| `8aa6635` | Dark SVG Covers for SignalTel and Tembo ([ADR 0007](adr/0007-themed-svg-covers.md)) |
+| `48a1b53` | AI monitor Case Study, Home Case Study flag, Duebell and Thusfar on `/projects`, Availability line, ticker removed ([ADR 0006](adr/0006-showcase-selection.md)) |
+
+Screenshots: `docs/audit/2026-12-06/`.
+
 ## Open rows
 
 | Page | Viewport | Issue | Severity | Status |
 |---|---|---|---|---|
-| /experience, /resume | all | Both pages render the same `experience.json` timeline and the menu links to both. Proposal: drop Experience from the menu and redirect `/experience` to `/resume#experience`. | Med | L3 proposal, awaiting decision |
-| Home, case studies | all | Cover images are white matplotlib/Power BI exports under a dark fade, and look muddy on the dark theme. Proposal: re-export them dark. | Med | L3 proposal, awaiting decision |
-| All | — | `scripts/verify-hero-harness.mjs` finds no Chrome unless `CHROME_BIN` is set. Each guard passes with Playwright's Chromium. | Low | Open |
+| All | all | `scripts/verify-hero-harness.mjs` finds no Chrome unless `CHROME_BIN` is set. Each guard passes with Playwright's Chromium. Documented in [Run the hero guards](how-to/run-the-hero-guards.md). | Low | Open |
+| Home | ≥1024 | The Fineract card's Stack tile wraps onto two lines at 540 px card width. | Low | Open |
+
+Closed on 2026-12-06: the duplicated Experience timeline and the muddy chart Covers.
 
 ## Intended
 
