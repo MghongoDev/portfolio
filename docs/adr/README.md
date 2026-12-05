@@ -5,7 +5,7 @@ Each record states one decision, why it was made and what it costs. Records are 
 | No. | Decision | Status |
 |---|---|---|
 | [0001](0001-editorial-hero-type-scale.md) | Editorial type scale for the hero name | Accepted |
-| [0002](0002-hero-grain-texture.md) | Hero canvas grain texture | Accepted |
+| [0002](0002-hero-grain-texture.md) | Hero canvas grain texture | Proposed |
 | [0003](0003-hero-chart-recede.md) | Hero chart recedes behind the name | Accepted |
 | [0004](0004-design-redecoration.md) | Visual re-decoration target | Accepted |
 | [0005](0005-merge-experience-into-resume.md) | Merge the experience page into the résumé | Accepted |
