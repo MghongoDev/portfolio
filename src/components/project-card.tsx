@@ -24,10 +24,13 @@ export default function ProjectCard({ project, wide = false }: { project: Projec
             className="kenburns object-cover"
           />
         ) : (
-          <div className="bg-grid flex h-full items-center px-6 lg:px-7">
-            <p className="flex flex-wrap items-center gap-x-3 gap-y-1 font-mono text-xl text-paper sm:text-2xl">
+          // The type follows the card's width, not the window's, so a stack fits on
+          // one line in the half-width cards too (#29). It wraps only when a stack
+          // is too long to fit even at the smallest size.
+          <div className="bg-grid @container flex h-full items-center px-6 lg:px-7">
+            <p className="flex flex-wrap items-center gap-x-[0.5em] gap-y-1 font-mono text-[clamp(1rem,4.6cqi,1.5rem)] leading-[1.4] text-paper">
               {stack.map((tool, i) => (
-                <span key={tool} className="flex items-center gap-3">
+                <span key={tool} className="flex items-center gap-[0.5em]">
                   {i > 0 && (
                     <span className="text-accent" aria-hidden="true">
                       →

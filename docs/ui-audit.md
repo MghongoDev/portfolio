@@ -32,9 +32,9 @@ Screenshots: `docs/audit/2026-12-06/`.
 
 | Page | Viewport | Issue | Severity | Status |
 |---|---|---|---|---|
-| Home | ≥1024 | The Fineract card's Stack tile wraps onto two lines at 540 px card width. | Low | Open |
+| none | | | | |
 
-Closed on 2026-12-06: the duplicated Experience timeline and the muddy chart Covers, and the hero guards needing `CHROME_BIN` (#30).
+Closed on 2026-12-06: the duplicated Experience timeline and the muddy chart Covers, the hero guards needing `CHROME_BIN` (#30), and the Fineract Stack tile wrapping on desktop (#29; screenshots `home-stack-tile-1440-{before,after}.png`).
 
 ## Intended
 
