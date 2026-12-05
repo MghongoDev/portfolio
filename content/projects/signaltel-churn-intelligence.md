@@ -8,7 +8,8 @@ cover: /assets/signaltel/cover.svg
 repo: https://github.com/MghongoDev/SignalTel-Churn-Intelligence
 demo: https://signaltel-churn-intelligence-1.onrender.com/
 featured: true
-order: 3
+home: true
+order: 4
 ---
 
 ## Context

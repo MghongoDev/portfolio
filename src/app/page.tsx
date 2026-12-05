@@ -4,16 +4,14 @@ import Hero from "@/components/hero";
 import Metrics from "@/components/metrics";
 import ProjectCard from "@/components/project-card";
 import Reveal from "@/components/reveal";
-import Ticker from "@/components/ticker";
-import { getFeaturedProjects } from "@/lib/projects";
+import { getHomeProjects } from "@/lib/projects";
 
 export default function Home() {
-  const featured = getFeaturedProjects();
+  const featured = getHomeProjects();
 
   return (
     <>
       <Hero />
-      <Ticker />
 
       <section className="mx-auto max-w-6xl px-6 py-24 lg:py-32">
         <Reveal>
@@ -40,10 +38,10 @@ export default function Home() {
         <Reveal className="mx-auto max-w-6xl px-6 py-16 lg:py-20">
           <Metrics
             items={[
-              { value: 4, label: "flagship builds" },
               { value: 7021, label: "customers scored" },
               { value: 0.84, decimals: 2, label: "ROC-AUC, churn task" },
               { value: 25, label: "DAX measures shipped" },
+              { value: 116, label: "tests, AI cost monitor" },
             ]}
           />
         </Reveal>

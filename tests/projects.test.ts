@@ -1,11 +1,20 @@
 import { describe, expect, it } from "vitest";
-import { getAllProjectSlugs, getFeaturedProjects, getProjectHtml, getProjectMeta } from "../src/lib/projects";
+import { getAllProjectSlugs, getFeaturedProjects, getHomeProjects, getProjectHtml, getProjectMeta } from "../src/lib/projects";
 
 const EXPECTED_FEATURED = [
   "marketfeed-lakehouse",
+  "ai-usage-cost-reliability-monitor",
   "fineract-analytics-platform",
   "signaltel-churn-intelligence",
   "tembo-hotel-analysis",
+];
+
+// The home page shows the four case studies that speak most to data and AI roles.
+const EXPECTED_HOME = [
+  "marketfeed-lakehouse",
+  "ai-usage-cost-reliability-monitor",
+  "fineract-analytics-platform",
+  "signaltel-churn-intelligence",
 ];
 
 // A distinctive string that must survive compilation into each case study's HTML.
@@ -14,11 +23,16 @@ const MARKERS: Record<string, string> = {
   "fineract-analytics-platform": "diagram",
   "signaltel-churn-intelligence": "0.6129",
   "tembo-hotel-analysis": "Power BI",
+  "ai-usage-cost-reliability-monitor": "simulator",
 };
 
 describe("content pipeline", () => {
-  it("exposes exactly the four featured case studies in display order", () => {
+  it("exposes exactly the featured case studies in display order", () => {
     expect(getFeaturedProjects().map((p) => p.slug)).toEqual(EXPECTED_FEATURED);
+  });
+
+  it("puts four featured case studies on the home page, in display order", () => {
+    expect(getHomeProjects().map((p) => p.slug)).toEqual(EXPECTED_HOME);
   });
 
   it.each(getAllProjectSlugs())("%s has a cover that the dark theme can show", (slug) => {

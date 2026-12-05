@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Reveal from "@/components/reveal";
 import { getFeaturedProjects } from "@/lib/projects";
-import { craftProject } from "@/lib/site";
+import { showcaseProjects } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Projects",
@@ -21,18 +21,16 @@ export default function ProjectsPage() {
       year: p.date.slice(0, 4),
       href: `/projects/${p.slug}`,
       external: false,
-      badge: null as string | null,
     })),
-    {
-      slug: craftProject.slug,
-      title: craftProject.title,
-      summary: craftProject.summary,
-      tags: craftProject.tags,
-      year: craftProject.year,
-      href: craftProject.repo,
+    ...showcaseProjects.map((p) => ({
+      slug: p.slug,
+      title: p.title,
+      summary: p.summary,
+      tags: p.tags,
+      year: p.year,
+      href: p.repo,
       external: true,
-      badge: "Engineering craft",
-    },
+    })),
   ];
 
   return (
@@ -57,7 +55,6 @@ export default function ProjectsPage() {
                   <span className="tcolor font-display text-xl font-semibold text-paper group-hover:text-accent sm:text-2xl">
                     {row.title}
                   </span>
-                  {row.badge && <span className="chip !border-accent/30 !text-accent">{row.badge}</span>}
                 </span>
                 <span className="mt-2 block max-w-2xl text-sm leading-relaxed text-muted">{row.summary}</span>
                 <span className="mt-4 flex flex-wrap gap-2">

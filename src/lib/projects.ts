@@ -22,6 +22,8 @@ export type ProjectMeta = {
   repo?: string;
   demo?: string;
   featured: boolean;
+  /** Shown on the home page as well as on /projects. */
+  home: boolean;
   order: number;
 };
 
@@ -55,6 +57,7 @@ export function getProjectMeta(slug: string): ProjectMeta {
     repo: typeof data.repo === "string" ? data.repo : undefined,
     demo: typeof data.demo === "string" ? data.demo : undefined,
     featured: data.featured === true,
+    home: data.home === true,
     order: typeof data.order === "number" ? data.order : 99,
   };
 }
@@ -66,6 +69,10 @@ export function getFeaturedProjects(): ProjectMeta[] {
     .map((f) => getProjectMeta(f.replace(/\.md$/, "")))
     .filter((p) => p.featured)
     .sort((a, b) => a.order - b.order);
+}
+
+export function getHomeProjects(): ProjectMeta[] {
+  return getFeaturedProjects().filter((p) => p.home);
 }
 
 export function getAllProjectSlugs(): string[] {
