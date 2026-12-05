@@ -17,7 +17,7 @@ export default function Home() {
 
       <section className="mx-auto max-w-6xl px-6 py-24 lg:py-32">
         <Reveal>
-          <h2 className="mt-4 max-w-2xl font-display text-3xl font-semibold tracking-tight text-paper sm:text-4xl">
+          <h2 className="max-w-2xl font-display text-3xl font-semibold tracking-tight text-paper sm:text-4xl">
             Systems that shipped.
           </h2>
         </Reveal>

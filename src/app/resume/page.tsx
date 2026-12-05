@@ -126,7 +126,7 @@ export default function ResumePage() {
   return (
     <div className="mx-auto max-w-4xl px-6 py-24 lg:py-32">
       <Reveal>
-        <h1 className="mt-4 font-display text-4xl font-semibold tracking-tight text-paper sm:text-5xl">
+        <h1 className="font-display text-4xl font-semibold tracking-tight text-paper sm:text-5xl">
           David Mghongo Mwandairo<span className="text-accent">.</span>
         </h1>
         <div className="mt-8 flex flex-wrap gap-4">

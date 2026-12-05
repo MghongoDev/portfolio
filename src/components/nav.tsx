@@ -81,7 +81,7 @@ export default function Nav() {
         <nav
           id="mobile-menu"
           aria-label="Mobile"
-          className="rise absolute inset-x-0 top-full border-b border-line bg-ink/95 backdrop-blur-md md:hidden"
+          className="rise absolute inset-x-0 top-full border-b border-line bg-ink/95 backdrop-blur-md lg:hidden"
         >
           <div className="mx-auto flex max-w-6xl flex-col gap-1 px-6 py-4">
             {[...links, { href: "/contact", label: "Contact" }].map((link) => (

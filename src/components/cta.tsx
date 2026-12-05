@@ -6,7 +6,7 @@ export default function Cta() {
   return (
     <section className="border-t border-line bg-ink-2/40">
       <Reveal className="mx-auto max-w-6xl px-6 py-20 text-center lg:py-28">
-        <h2 className="mx-auto mt-4 max-w-2xl font-display text-3xl font-semibold tracking-tight text-paper sm:text-5xl">
+        <h2 className="mx-auto max-w-2xl font-display text-3xl font-semibold tracking-tight text-paper sm:text-5xl">
           Have data that misbehaves?
         </h2>
         <div className="mt-9 flex flex-wrap items-center justify-center gap-4">

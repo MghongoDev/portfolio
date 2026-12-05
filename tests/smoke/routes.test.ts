@@ -13,8 +13,8 @@ const ROUTES: { path: string; status: number; contains: string }[] = [
   { path: "/about", status: 200, contains: "unglamorous parts of data" },
   { path: "/experience", status: 200, contains: "The story so far" },
   { path: "/resume", status: 200, contains: "David Mghongo Mwandairo" },
-  { path: "/contact", status: 200, contains: "gatekeeping" },
-  { path: "/nowhere", status: 404, contains: "No rows returned for this route" },
+  { path: "/contact", status: 200, contains: 'href="tel:+254705197185"' },
+  { path: "/nowhere", status: 404, contains: "Page not found" },
 ];
 
 // Set SMOKE_BASE_URL to skip the local server and sweep a site that is already
