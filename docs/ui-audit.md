@@ -32,10 +32,9 @@ Screenshots: `docs/audit/2026-12-06/`.
 
 | Page | Viewport | Issue | Severity | Status |
 |---|---|---|---|---|
-| All | all | `scripts/verify-hero-harness.mjs` finds no Chrome unless `CHROME_BIN` is set. Each guard passes with Playwright's Chromium. Documented in [Run the hero guards](how-to/run-the-hero-guards.md). | Low | Open |
 | Home | ≥1024 | The Fineract card's Stack tile wraps onto two lines at 540 px card width. | Low | Open |
 
-Closed on 2026-12-06: the duplicated Experience timeline and the muddy chart Covers.
+Closed on 2026-12-06: the duplicated Experience timeline and the muddy chart Covers, and the hero guards needing `CHROME_BIN` (#30).
 
 ## Intended
 

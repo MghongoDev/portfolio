@@ -32,8 +32,8 @@
 import { spawn, spawnSync } from "node:child_process";
 import http from "node:http";
 import net from "node:net";
-import { existsSync, mkdtempSync, rmSync } from "node:fs";
-import { tmpdir } from "node:os";
+import { existsSync, mkdtempSync, readdirSync, rmSync } from "node:fs";
+import { homedir, tmpdir } from "node:os";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
@@ -117,6 +117,39 @@ export function parseArgs(argv) {
   return spec;
 }
 
+/** Where Playwright keeps its browsers on this platform. */
+function playwrightCacheDir() {
+  if (process.env.PLAYWRIGHT_BROWSERS_PATH) return process.env.PLAYWRIGHT_BROWSERS_PATH;
+  if (process.platform === "win32") {
+    return process.env.LOCALAPPDATA ? join(process.env.LOCALAPPDATA, "ms-playwright") : null;
+  }
+  if (process.platform === "darwin") return join(homedir(), "Library", "Caches", "ms-playwright");
+  return join(process.env.XDG_CACHE_HOME || join(homedir(), ".cache"), "ms-playwright");
+}
+
+/**
+ * Chromium binaries in Playwright's cache, newest version first. A developer
+ * who has run `npx playwright install` already has a browser the guards can
+ * drive, so they should not have to find it and set CHROME_BIN by hand (#30).
+ */
+function playwrightChromes() {
+  const dir = playwrightCacheDir();
+  if (!dir || !existsSync(dir)) return [];
+  const versions = readdirSync(dir)
+    .map((name) => /^chromium-(\d+)$/.exec(name))
+    .filter(Boolean)
+    .sort((a, b) => Number(b[1]) - Number(a[1]))
+    .map((m) => join(dir, m[0]));
+  const inside = {
+    win32: [["chrome-win64", "chrome.exe"], ["chrome-win", "chrome.exe"]],
+    darwin: [
+      ["chrome-mac-arm64", "Chromium.app", "Contents", "MacOS", "Chromium"],
+      ["chrome-mac", "Chromium.app", "Contents", "MacOS", "Chromium"],
+    ],
+  }[process.platform] ?? [["chrome-linux64", "chrome"], ["chrome-linux", "chrome"]];
+  return versions.flatMap((v) => inside.map((parts) => join(v, ...parts)));
+}
+
 /** Every place Chrome might live, most specific first. */
 export function chromeCandidates(explicit) {
   if (explicit) return [explicit];
@@ -129,10 +162,17 @@ export function chromeCandidates(explicit) {
       "C:/Program Files (x86)/Google/Chrome/Application/chrome.exe",
       local ? join(local, "Google", "Chrome", "Application", "chrome.exe") : null,
       "google-chrome",
+      ...playwrightChromes(),
     ].filter(Boolean);
   }
 
-  return ["google-chrome", "google-chrome-stable", "chromium", "chromium-browser"];
+  return [
+    "google-chrome",
+    "google-chrome-stable",
+    "chromium",
+    "chromium-browser",
+    ...playwrightChromes(),
+  ];
 }
 
 function onPath(name) {

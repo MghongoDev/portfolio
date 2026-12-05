@@ -17,6 +17,7 @@
 | Variable | Used by | Effect |
 |---|---|---|
 | `SMOKE_BASE_URL` | `npm run test:smoke` | Check a running site, such as the live one, instead of serving the local build |
-| `CHROME_BIN` | hero harness | Chrome binary to launch when none is on the path |
+| `CHROME_BIN` | hero harness | Chrome binary to launch; wins over the lookup |
+| `PLAYWRIGHT_BROWSERS_PATH` | hero harness | Where to look for Playwright's Chromium, if not the default cache |
 
 The site itself reads no environment variables.

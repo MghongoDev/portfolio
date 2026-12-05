@@ -1,7 +1,10 @@
 import { describe, expect, it } from "vitest";
 import http from "node:http";
 import net from "node:net";
-import { spawn } from "node:child_process";
+import { spawn, spawnSync } from "node:child_process";
+import { chmodSync, mkdirSync, mkdtempSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
 import {
   DEFAULT_CDP_PORT,
   DEFAULT_SERVER_PORT,
@@ -101,6 +104,75 @@ describe("chrome resolution", () => {
     } finally {
       if (saved) process.env.CHROME_BIN = saved;
     }
+  });
+});
+
+// Lays out a fake Playwright browser cache: one empty, executable "chrome" per
+// version, at the path Playwright uses on Linux.
+function fakePlaywrightCache(versions: string[]) {
+  const dir = mkdtempSync(join(tmpdir(), "pw-cache-"));
+  for (const v of versions) {
+    const bin = join(dir, `chromium-${v}`, "chrome-linux64", "chrome");
+    mkdirSync(join(bin, ".."), { recursive: true });
+    writeFileSync(bin, "");
+    chmodSync(bin, 0o755);
+  }
+  return dir;
+}
+
+// Runs fn with only the given variables changed, then puts them back.
+function withEnv(vars: Record<string, string | undefined>, fn: () => void) {
+  const saved = Object.fromEntries(Object.keys(vars).map((k) => [k, process.env[k]]));
+  for (const [k, v] of Object.entries(vars)) {
+    if (v === undefined) delete process.env[k];
+    else process.env[k] = v;
+  }
+  try {
+    fn();
+  } finally {
+    for (const [k, v] of Object.entries(saved)) {
+      if (v === undefined) delete process.env[k];
+      else process.env[k] = v;
+    }
+  }
+}
+
+describe.runIf(process.platform === "linux")("chrome resolution from Playwright's cache", () => {
+  it("finds Playwright's Chromium when no Chrome is on the path", () => {
+    const cache = fakePlaywrightCache(["1255"]);
+    withEnv({ PATH: "", CHROME_BIN: undefined, PLAYWRIGHT_BROWSERS_PATH: cache }, () => {
+      expect(resolveChrome()).toBe(join(cache, "chromium-1255", "chrome-linux64", "chrome"));
+    });
+  });
+
+  it("picks the newest Chromium when the cache holds several", () => {
+    const cache = fakePlaywrightCache(["987", "1255", "1100"]);
+    withEnv({ PATH: "", CHROME_BIN: undefined, PLAYWRIGHT_BROWSERS_PATH: cache }, () => {
+      expect(resolveChrome()).toBe(join(cache, "chromium-1255", "chrome-linux64", "chrome"));
+    });
+  });
+
+  it("lets CHROME_BIN and --chrome win over the cache", () => {
+    const cache = fakePlaywrightCache(["1255"]);
+    withEnv({ PATH: "", CHROME_BIN: __filename, PLAYWRIGHT_BROWSERS_PATH: cache }, () => {
+      expect(resolveChrome()).toBe(__filename);
+    });
+    withEnv({ PATH: "", CHROME_BIN: undefined, PLAYWRIGHT_BROWSERS_PATH: cache }, () => {
+      expect(resolveChrome(__filename)).toBe(__filename);
+    });
+  });
+
+  it("names --chrome and CHROME_BIN when no browser exists at all", () => {
+    const empty = mkdtempSync(join(tmpdir(), "pw-empty-"));
+    const env: NodeJS.ProcessEnv = { ...process.env, PATH: "", PLAYWRIGHT_BROWSERS_PATH: empty };
+    delete env.CHROME_BIN;
+    const run = spawnSync(process.execPath, ["scripts/hero-harness.mjs", "scripts/check-hero-scale.mjs"], {
+      env,
+      encoding: "utf8",
+    });
+    expect(run.status).toBe(2);
+    expect(run.stderr + run.stdout).toMatch(/--chrome/);
+    expect(run.stderr + run.stdout).toMatch(/CHROME_BIN/);
   });
 });
 

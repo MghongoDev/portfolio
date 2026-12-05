@@ -31,7 +31,7 @@ This runs the Break-restore cycles. The scale and grain cycles break what they g
 
 ## If Chrome is not found
 
-The harness looks for `google-chrome`, `google-chrome-stable`, `chromium` and `chromium-browser`. If none is on your path, the run stops with `no Chrome found`. Point it at a binary:
+The harness looks for `google-chrome`, `google-chrome-stable`, `chromium` and `chromium-browser` on your path, then for the newest Chromium in Playwright's browser cache. Set `PLAYWRIGHT_BROWSERS_PATH` if your cache is somewhere other than the default. If neither has a browser, the run stops with `no Chrome found`. Install one with `npx playwright install chromium`, or point the harness at a binary:
 
 ```bash
 node scripts/hero-harness.mjs scripts/check-hero-scale.mjs --chrome /path/to/chrome
@@ -39,7 +39,7 @@ node scripts/hero-harness.mjs scripts/check-hero-scale.mjs --chrome /path/to/chr
 CHROME_BIN=/path/to/chrome node scripts/verify-hero-harness.mjs
 ```
 
-A Playwright install keeps one under `~/.cache/ms-playwright/chromium-*/chrome-linux64/chrome`.
+`--chrome` and `CHROME_BIN` always win over anything the harness finds itself.
 
 ## Other failures
 
