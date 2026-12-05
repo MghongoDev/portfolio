@@ -21,8 +21,6 @@ npm run lint
 npm run test:routes  # build, serve, and check every route over HTTP
 ```
 
-If `npm run build` stops with a Next.js security notice, run it again; the second run completes.
-
 ## What the site has
 
 | Route | What it shows |
