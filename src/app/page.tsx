@@ -23,11 +23,16 @@ export default function Home() {
         </Reveal>
 
         <div className="mt-14 grid grid-cols-1 gap-6 lg:grid-cols-2">
-          {featured.map((project, i) => (
-            <Reveal key={project.slug} delay={i === 0 ? 0 : 80} className={i === 0 ? "lg:col-span-2" : ""}>
-              <ProjectCard project={project} wide={i === 0} />
-            </Reveal>
-          ))}
+          {featured.map((project, i) => {
+            // The first card leads at full width. If that leaves an odd count
+            // behind it, the last card spans too, so no card sits alone in a row.
+            const wide = i === 0 || (i === featured.length - 1 && (featured.length - 1) % 2 === 1);
+            return (
+              <Reveal key={project.slug} delay={i === 0 ? 0 : 80} className={wide ? "h-full lg:col-span-2" : "h-full"}>
+                <ProjectCard project={project} wide={wide} />
+              </Reveal>
+            );
+          })}
         </div>
       </section>
 
