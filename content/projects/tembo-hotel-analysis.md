@@ -4,10 +4,10 @@ tagline: "From a dirty hotel spreadsheet to a Power BI board the Director can tr
 summary: "286 messy bookings cleaned to 285 in PostgreSQL, six business questions answered in SQL, and a three-page Power BI dashboard with 25 DAX measures."
 date: "2026-09"
 tags: [SQL, PostgreSQL, Power BI, DAX]
-cover: /assets/tembo/executive-overview.png
+cover: /assets/tembo/cover.svg
 repo: https://github.com/MghongoDev/Tembo-Hotel-Analysis
 featured: true
-order: 4
+order: 5
 ---
 
 ## Context

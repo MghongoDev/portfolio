@@ -51,10 +51,10 @@ export default async function ProjectPage(props: PageProps<"/projects/[slug]">) 
       <header className="border-b border-line bg-ink-2/40">
         <div className="mx-auto max-w-4xl px-6 pb-14 pt-16 lg:pt-20">
           <Reveal>
-            <Link href="/projects" className="link-slide text-sm text-muted tcolor hover:text-paper">
+            <Link href="/projects" className="-mx-2 inline-flex min-h-11 items-center px-2 text-sm text-muted tcolor hover:text-paper">
               ← All projects
             </Link>
-            <div className="mt-8 flex flex-wrap gap-2">
+            <div className="mt-6 flex flex-wrap gap-2">
               {meta.tags.map((tag) => (
                 <span key={tag} className="chip">
                   {tag}
@@ -108,16 +108,18 @@ export default async function ProjectPage(props: PageProps<"/projects/[slug]">) 
             href={`/projects/${prev.slug}`}
             className="group px-6 py-10 transition-colors [transition-timing-function:var(--ease-snap)] hover:bg-ink-2/60"
           >
-            <span className="tcolor block font-display text-lg font-semibold text-paper group-hover:text-accent">
-              {prev.title}
+            <span className="tcolor flex items-center gap-3 font-display text-lg font-semibold text-paper group-hover:text-accent">
+              <span className="text-accent" aria-hidden="true">←</span>
+              <span>{prev.title}</span>
             </span>
           </Link>
           <Link
             href={`/projects/${next.slug}`}
             className="group px-6 py-10 text-right transition-colors [transition-timing-function:var(--ease-snap)] hover:bg-ink-2/60"
           >
-            <span className="tcolor block font-display text-lg font-semibold text-paper group-hover:text-accent">
-              {next.title}
+            <span className="tcolor flex items-center gap-3 justify-end font-display text-lg font-semibold text-paper group-hover:text-accent">
+              <span>{next.title}</span>
+              <span className="text-accent" aria-hidden="true">→</span>
             </span>
           </Link>
         </div>

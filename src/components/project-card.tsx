@@ -3,10 +3,14 @@ import Link from "next/link";
 import type { ProjectMeta } from "@/lib/projects";
 
 export default function ProjectCard({ project, wide = false }: { project: ProjectMeta; wide?: boolean }) {
+  // Without a cover image, the stack itself is the visual: the data flow reads
+  // left to right, so the tag chips below would only repeat it.
+  const stack = project.tags.slice(0, 4);
+
   return (
     <Link
       href={`/projects/${project.slug}`}
-      className={`group card-hover press relative flex flex-col overflow-hidden rounded-2xl border border-line bg-ink-3 ${
+      className={`group card-hover press relative flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-ink-3 ${
         wide ? "lg:col-span-2" : ""
       }`}
     >
@@ -20,23 +24,36 @@ export default function ProjectCard({ project, wide = false }: { project: Projec
             className="kenburns object-cover"
           />
         ) : (
-          <div className="bg-grid flex h-full items-center justify-center">
-            <span className="font-mono text-5xl text-line-strong" aria-hidden="true">
-              {"{ }"}
-            </span>
+          <div className="bg-grid flex h-full items-center px-6 lg:px-7">
+            <p className="flex flex-wrap items-center gap-x-3 gap-y-1 font-mono text-xl text-paper sm:text-2xl">
+              {stack.map((tool, i) => (
+                <span key={tool} className="flex items-center gap-3">
+                  {i > 0 && (
+                    <span className="text-accent" aria-hidden="true">
+                      →
+                    </span>
+                  )}
+                  {tool}
+                </span>
+              ))}
+            </p>
           </div>
         )}
-        <div className="absolute inset-0 bg-gradient-to-t from-ink-3 via-ink-3/10 to-transparent" aria-hidden="true" />
+        {project.cover && !project.cover.endsWith(".svg") && (
+          <div className="absolute inset-0 bg-gradient-to-t from-ink-3 via-ink-3/10 to-transparent" aria-hidden="true" />
+        )}
       </div>
 
       <div className="flex flex-1 flex-col gap-3 p-6 lg:p-7">
-        <div className="flex flex-wrap gap-2">
-          {project.tags.slice(0, 4).map((tag) => (
-            <span key={tag} className="chip">
-              {tag}
-            </span>
-          ))}
-        </div>
+        {project.cover && (
+          <div className="flex flex-wrap gap-2">
+            {stack.map((tag) => (
+              <span key={tag} className="chip">
+                {tag}
+              </span>
+            ))}
+          </div>
+        )}
         <h3 className="tcolor font-display text-xl font-semibold text-paper group-hover:text-accent lg:text-2xl">
           {project.title}
         </h3>

@@ -6,7 +6,8 @@ date: "2026-10"
 tags: [Debezium, Kafka, ClickHouse, dbt, Airflow, Grafana, Docker]
 repo: https://github.com/MghongoDev/fineract-analytics-platform
 featured: true
-order: 2
+home: true
+order: 3
 ---
 
 ## Context

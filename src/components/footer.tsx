@@ -5,7 +5,6 @@ import { site } from "@/lib/site";
 const navLinks = [
   { href: "/projects", label: "Projects" },
   { href: "/about", label: "About" },
-  { href: "/experience", label: "Experience" },
   { href: "/resume", label: "Résumé" },
   { href: "/contact", label: "Contact" },
 ];

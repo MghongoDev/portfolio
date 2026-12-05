@@ -16,8 +16,8 @@ const channels = [
   },
   {
     label: "Phone",
-    value: "254 705 197 185",
-    href: "tel:+254****7185",
+    value: site.links.phone,
+    href: `tel:${site.links.phone.replace(/[^\d+]/g, "")}`,
     external: false,
   },
   {
@@ -38,7 +38,7 @@ export default function ContactPage() {
   return (
     <div className="mx-auto max-w-4xl px-6 py-24 lg:py-32">
       <Reveal>
-        <h1 className="mt-4 font-display text-4xl font-semibold tracking-tight text-paper sm:text-5xl">
+        <h1 className="font-display text-4xl font-semibold tracking-tight text-paper sm:text-5xl">
           Let&apos;s talk<span className="text-accent">.</span>
         </h1>
       </Reveal>

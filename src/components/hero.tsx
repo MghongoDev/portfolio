@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { site } from "@/lib/site";
 import { useEffect, useRef } from "react";
 
 /* Deterministic PRNG so the chart shape is stable across renders */
@@ -234,7 +235,20 @@ export default function Hero() {
           </span>
         </h1>
 
-        <div className="rise mt-9 flex flex-wrap items-center gap-4" style={{ animationDelay: "580ms" }}>
+        {site.openToRoles && (
+          <p
+            className="rise mt-9 flex items-center gap-3 font-mono text-xs uppercase tracking-[0.14em] text-muted"
+            style={{ animationDelay: "480ms" }}
+          >
+            <span className="pulse-dot h-2 w-2 rounded-full bg-accent" aria-hidden="true" />
+            Open to data and AI engineering roles
+          </p>
+        )}
+
+        <div
+          className={`rise flex flex-wrap items-center gap-4 ${site.openToRoles ? "mt-6" : "mt-9"}`}
+          style={{ animationDelay: "580ms" }}
+        >
           <Link href="/projects" className="btn btn-primary press">
             View case studies
             <span aria-hidden="true">→</span>

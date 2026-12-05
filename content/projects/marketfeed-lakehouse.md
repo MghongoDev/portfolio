@@ -7,6 +7,7 @@ tags: [Python, Airflow, dbt, DuckDB, SCD Type 2, Great Expectations, Docker, Ter
 cover: /assets/marketfeed/medallion-carousel.png
 repo: https://github.com/MghongoDev/marketfeed-lakehouse
 featured: true
+home: true
 order: 1
 ---
 
