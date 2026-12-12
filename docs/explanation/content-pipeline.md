@@ -33,3 +33,5 @@ Showcase Projects skip the pipeline. They are entries in `src/lib/site.ts` that 
 | `tests/projects.test.ts` | front-matter fields, each body's sections and a marker phrase, the Featured and Home lists, Cover format, table wrapping |
 | `tests/smoke/routes.test.ts` | each route's status and key text, and the `/experience` redirect |
 | `tests/hero-harness.test.ts` | the hero guard harness itself |
+| `tests/hero-chart-guard.test.ts` | the chart guard's flags and the verdict it reaches from its measurements and controls |
+| `tests/break-restore-cycle.test.ts` | the verdict a Break-restore cycle reaches from its three exit codes |

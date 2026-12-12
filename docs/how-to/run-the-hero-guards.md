@@ -20,16 +20,22 @@ A pass ends with `PASS:` and `harness: both ports free`.
 |---|---|
 | `check-hero-scale` | the name or the line under it does not read cleanly at a tested width |
 | `check-hero-grain` | the grain layer takes clicks, moves, or lowers text contrast |
-| `check-hero-chart` | the chart reaches the name at a tested width |
+| `check-hero-chart` | the chart reaches the name, or moves when the reader prefers reduced motion, at a tested width |
 | `check-stack-tile` | a home Stack tile wraps at 768, 1024 or 1440, overflows its card, or makes the page scroll sideways |
 
 ## Prove the guards can fail
 
+Each hero guard has a Break-restore cycle. CI runs these three commands, not the bare guards:
+
 ```bash
-node scripts/verify-hero-harness.mjs
+node scripts/hero-harness.mjs scripts/verify-hero-guard.mjs
+node scripts/hero-harness.mjs scripts/verify-hero-grain.mjs
+node scripts/hero-harness.mjs scripts/verify-hero-chart.mjs
 ```
 
-This runs the Break-restore cycles. The scale and grain cycles break what they guard and expect red. The chart guard has no break flag yet, so its cycle takes the baseline only and says so.
+A cycle runs its guard, runs it again with the guard's break flag, then runs it once more. It stands when the three verdicts read `PASS`, and exits 0. It exits 2 when the baseline is already red, when the guard misses the break, or when the guard does not recover. The Stack tile guard has no cycle.
+
+To check the harness itself, run `node scripts/verify-hero-harness.mjs`. It proves the harness names a service that never comes up, frees both ports after a failed run, and lets two runs share a machine.
 
 ## If Chrome is not found
 
