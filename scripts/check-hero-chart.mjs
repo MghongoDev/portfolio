@@ -1,9 +1,14 @@
 #!/usr/bin/env node
 /**
- * Hero chart guard (ticket #12, repaired by ticket #19).
+ * Hero chart guard (ticket #12, repaired by #19, given its control by #20).
+ * Decision record: docs/adr/0003-hero-chart-recede.md.
  *
  * Measures the real rendered hero through the Chrome DevTools Protocol and fails
  * if the chart's drawn area overlaps the name.
+ *
+ * At every viewport it also runs a control: it stretches the canvas over the
+ * name and requires the same overlap check to trip. A check that cannot see a
+ * forced overlap proves nothing, so a control that never trips exits 2.
  *
  * The guard this replaces could not reach Chrome at all. It stripped the protocol
  * off the CDP address before the HTTP call, so the first request died with
@@ -19,6 +24,11 @@
  * Usage:
  *   node scripts/check-hero-chart.mjs <baseUrl> [--cdp http://127.0.0.1:9229]
  *                                        [--widths 375,768,1024,1440,1920]
+ *                                        [--force-overlap]
+ *
+ *   --force-overlap  stretch the canvas over the name before measuring, so the
+ *                    guard must exit 1. The break-restore cycle uses it. It is
+ *                    injected into the page, so the source tree is never edited.
  *
  * Exit codes:
  *   0  the chart does not overlap the name at any viewport
@@ -30,10 +40,21 @@
  * starts neither; it measures what is actually shipped.
  */
 
+import { pathToFileURL } from "node:url";
+
 const VIEWPORTS = [375, 768, 1024, 1440, 1920];
 
-function parseArgs(argv) {
-  const out = { base: null, cdp: "http://127.0.0.1:9229", widths: VIEWPORTS };
+// Stretches the canvas to fill the hero section, which holds the name. The
+// break flag and the control both use it, so they force the same overlap.
+const FORCE_OVERLAP_CSS = "main canvas{top:0!important;bottom:0!important;height:100%!important}";
+
+export function parseArgs(argv) {
+  const out = {
+    base: null,
+    cdp: "http://127.0.0.1:9229",
+    widths: VIEWPORTS,
+    forceOverlap: false,
+  };
   for (let i = 0; i < argv.length; i += 1) {
     const a = argv[i];
     if (a === "--cdp") out.cdp = argv[++i];
@@ -46,9 +67,42 @@ function parseArgs(argv) {
         .map(Number)
         .filter((n) => Number.isFinite(n) && n > 0);
       out.widths = parsed;
-    } else if (!a.startsWith("--")) out.base = a;
+    } else if (a === "--force-overlap") out.forceOverlap = true;
+    else if (!a.startsWith("--")) out.base = a;
   }
   return out;
+}
+
+/** True when two boxes share area. Boxes that only touch do not overlap. */
+export function boxesOverlap(a, b) {
+  return !(a.right <= b.left || a.left >= b.right || a.bottom <= b.top || a.top >= b.bottom);
+}
+
+/**
+ * Turns the per-viewport measurements into a verdict. Each row carries the
+ * canvas and name boxes and the canvas box with the overlap forced. The real
+ * check and the control go through the same boxesOverlap, so a check that
+ * stops seeing overlaps also stops the control from tripping, and the guard
+ * exits 2 instead of passing.
+ */
+export function judge(rows) {
+  const silent = rows.filter((r) => !boxesOverlap(r.control, r.name)).map((r) => `${r.width}px`);
+  if (silent.length) {
+    return {
+      code: 2,
+      failures: [],
+      fatal: `the overlap control did not trip at ${silent.join(", ")}, so this guard cannot see an overlap`,
+    };
+  }
+  const failures = [];
+  for (const r of rows) {
+    if (boxesOverlap(r.canvas, r.name)) {
+      const w = Math.min(r.canvas.right, r.name.right) - Math.max(r.canvas.left, r.name.left);
+      const h = Math.min(r.canvas.bottom, r.name.bottom) - Math.max(r.canvas.top, r.name.top);
+      failures.push(`${r.width}px: chart overlaps the name by ${w}x${h}px`);
+    }
+  }
+  return { code: failures.length ? 1 : 0, failures, fatal: null };
 }
 
 function sleep(ms) {
@@ -192,17 +246,35 @@ async function main() {
       returnByValue: true,
     });
 
-    const res = await send("Runtime.evaluate", {
-      expression: MEASURE_JS,
-      returnByValue: true,
-    });
+    const probe = async () => {
+      const res = await send("Runtime.evaluate", { expression: MEASURE_JS, returnByValue: true });
+      return JSON.parse(res.result.value);
+    };
+    const addStyle = async (css) => {
+      await send("Runtime.evaluate", {
+        expression:
+          "(()=>{const s=document.createElement('style');s.dataset.guard='1';" +
+          `s.textContent=${JSON.stringify(css)};document.head.appendChild(s);})()`,
+        returnByValue: true,
+      });
+    };
+
+    if (args.forceOverlap) await addStyle(FORCE_OVERLAP_CSS);
+    const real = await probe();
+
+    // The control: force the overlap on the same page and measure again.
+    await addStyle(FORCE_OVERLAP_CSS);
+    const control = await probe();
 
     await send("Emulation.clearDeviceMetricsOverride");
-    return JSON.parse(res.result.value);
+    return { ...real, control: control.canvas, controlOk: control.probe_ok };
   };
 
-  const failures = [];
-  console.log(`hero chart guard: ${args.base} via ${args.cdp}`);
+  const rows = [];
+  console.log(
+    `hero chart guard: ${args.base} via ${args.cdp}` +
+      (args.forceOverlap ? "  [--force-overlap: canvas stretched over the name]" : ""),
+  );
 
   for (const width of args.widths) {
     let m;
@@ -214,7 +286,7 @@ async function main() {
       return 2;
     }
 
-    if (!m || !m.probe_ok) {
+    if (!m || !m.probe_ok || !m.controlOk) {
       console.error(`FATAL: probe could not find the canvas or the name at ${width}px`);
       ws.close();
       return 2;
@@ -224,23 +296,26 @@ async function main() {
       `  ${String(width).padStart(5)}px  ` +
         `canvas=${m.canvas.x},${m.canvas.y} ${m.canvas.w}x${m.canvas.h}  ` +
         `name=${m.name.x},${m.name.y} ${m.name.w}x${m.name.h}  ` +
-        `overlap=${m.overlap}`,
+        `overlap=${boxesOverlap(m.canvas, m.name)}  ` +
+        `control=${boxesOverlap(m.control, m.name) ? "tripped" : "SILENT"}`,
     );
-
-    if (m.overlap) {
-      failures.push(`${width}px: chart overlaps the name by ${m.overlapW}x${m.overlapH}px`);
-    }
+    rows.push({ width, canvas: m.canvas, name: m.name, control: m.control });
   }
 
   ws.close();
 
-  if (failures.length) {
-    console.error(`\nFAIL: ${failures.length} problem(s)`);
-    for (const f of failures) console.error(`  - ${f}`);
+  const verdict = judge(rows);
+  if (verdict.fatal) {
+    console.error(`\nFATAL: ${verdict.fatal}`);
+    return 2;
+  }
+  if (verdict.failures.length) {
+    console.error(`\nFAIL: ${verdict.failures.length} problem(s)`);
+    for (const f of verdict.failures) console.error(`  - ${f}`);
     return 1;
   }
 
-  console.log("\nPASS: the chart stays clear of the name at every viewport");
+  console.log("\nPASS: the chart stays clear of the name at every viewport; the overlap control tripped at each");
   return 0;
 }
 
@@ -263,18 +338,13 @@ const MEASURE_JS = String.raw`
     };
   };
 
-  const c = box(canvas);
-  const n = box(name);
-  out.canvas = c;
-  out.name = n;
-  out.overlap = !(
-    c.right <= n.left || c.left >= n.right || c.bottom <= n.top || c.top >= n.bottom
-  );
-  out.overlapW = Math.max(0, Math.min(c.right, n.right) - Math.max(c.left, n.left));
-  out.overlapH = Math.max(0, Math.min(c.bottom, n.bottom) - Math.max(c.top, n.top));
+  out.canvas = box(canvas);
+  out.name = box(name);
   out.probe_ok = true;
   return JSON.stringify(out);
 })()
 `;
 
-process.exitCode = await main();
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  process.exitCode = await main();
+}

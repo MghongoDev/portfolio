@@ -1,0 +1,65 @@
+import { describe, expect, it } from "vitest";
+import { boxesOverlap, judge, parseArgs } from "../scripts/check-hero-chart.mjs";
+
+// The chart guard measures a live page through CDP, which these tests cannot
+// reach. They cover the parts that decide the verdict once the boxes are in:
+// how flags are read, when two boxes overlap, and which exit code a set of
+// measurements earns. The live red runs are recorded on issues #20 and #21.
+
+const box = (left: number, top: number, w: number, h: number) => ({
+  x: left,
+  y: top,
+  w,
+  h,
+  left,
+  top,
+  right: left + w,
+  bottom: top + h,
+});
+
+const name = box(24, 300, 300, 100);
+const clearCanvas = box(0, 650, 400, 200);
+const overCanvas = box(0, 0, 400, 900);
+
+const row = (overrides: Record<string, unknown> = {}) => ({
+  width: 375,
+  canvas: clearCanvas,
+  name,
+  control: overCanvas,
+  ...overrides,
+});
+
+describe("chart guard flags", () => {
+  it("reads --force-overlap", () => {
+    expect(parseArgs(["http://x/", "--force-overlap"]).forceOverlap).toBe(true);
+    expect(parseArgs(["http://x/"]).forceOverlap).toBe(false);
+  });
+});
+
+describe("boxesOverlap", () => {
+  it("sees a canvas that covers the name", () => {
+    expect(boxesOverlap(overCanvas, name)).toBe(true);
+  });
+
+  it("does not count boxes that only touch", () => {
+    expect(boxesOverlap(box(0, 400, 400, 100), name)).toBe(false);
+  });
+});
+
+describe("judge", () => {
+  it("passes when the canvas is clear and the control trips at every viewport", () => {
+    expect(judge([row(), row({ width: 1920 })]).code).toBe(0);
+  });
+
+  it("fails with 1 when the canvas overlaps the name", () => {
+    const v = judge([row({ canvas: overCanvas })]);
+    expect(v.code).toBe(1);
+    expect(v.failures[0]).toMatch(/375px: chart overlaps the name/);
+  });
+
+  it("exits 2 when the overlap control does not trip at some viewport", () => {
+    const v = judge([row(), row({ width: 768, control: clearCanvas })]);
+    expect(v.code).toBe(2);
+    expect(v.fatal).toMatch(/768px/);
+  });
+});
