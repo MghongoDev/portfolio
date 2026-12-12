@@ -29,15 +29,19 @@ jobs:
         run: npm run test:smoke
       # Each hero guard is a one-liner. scripts/hero-harness.mjs starts Chrome
       # and the production server on ports it is given, waits for both, runs
-      # the guard, and tears both down whatever the verdict is, so the three
-      # steps cannot drift apart the way three hand-rolled copies did. A
-      # service that never comes up fails the step and names itself, rather
-      # than surfacing as a hero that never rendered.
-      - name: Run hero type-scale guard
-        run: node scripts/hero-harness.mjs scripts/check-hero-scale.mjs
-      - name: Run hero grain guard
-        run: node scripts/hero-harness.mjs scripts/check-hero-grain.mjs
-      - name: Run hero chart guard
-        run: node scripts/hero-harness.mjs scripts/check-hero-chart.mjs
+      # the script, and tears both down whatever the verdict is. A service
+      # that never comes up fails the step and names itself, rather than
+      # surfacing as a hero that never rendered.
+      #
+      # A hero guard runs inside its break-restore cycle: the guard against
+      # the build, then with its violation forced, then again. The step fails
+      # unless the three read pass, fail, pass, so a guard that has stopped
+      # seeing its violation turns the build red instead of passing.
+      - name: Run hero type-scale guard and its break-restore cycle
+        run: node scripts/hero-harness.mjs scripts/verify-hero-guard.mjs
+      - name: Run hero grain guard and its break-restore cycle
+        run: node scripts/hero-harness.mjs scripts/verify-hero-grain.mjs
+      - name: Run hero chart guard and its break-restore cycle
+        run: node scripts/hero-harness.mjs scripts/verify-hero-chart.mjs
       - name: Run Stack tile guard
         run: node scripts/hero-harness.mjs scripts/check-stack-tile.mjs

@@ -6,11 +6,12 @@
 | `npm run build` | Production build into `.next/` |
 | `npm start` | Serve the production build |
 | `npm run lint` | ESLint |
-| `npm test` | Unit tests: content pipeline, front-matter, home and featured lists, Covers, hero harness |
+| `npm test` | Unit tests: content pipeline, front-matter, home and featured lists, Covers, hero harness, chart guard verdict, Break-restore cycle verdict |
 | `npm run test:routes` | Build, serve in-process on port 3311, and check every route |
 | `npm run test:smoke` | Check every route against an existing build, without rebuilding |
 | `node scripts/hero-harness.mjs scripts/<guard>.mjs` | Run one hero guard. See [Run the hero guards](../how-to/run-the-hero-guards.md). |
-| `node scripts/verify-hero-harness.mjs` | Run the Break-restore cycles |
+| `node scripts/hero-harness.mjs scripts/verify-hero-<guard>.mjs` | Run a hero guard's Break-restore cycle: `verify-hero-guard` for the type scale, `verify-hero-grain`, `verify-hero-chart` |
+| `node scripts/verify-hero-harness.mjs` | Check the hero harness itself |
 
 ## Environment variables
 
