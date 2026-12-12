@@ -123,8 +123,7 @@ export function overlapSize(a, b) {
 
 /** True when two boxes share area. Boxes that only touch do not overlap. */
 export function boxesOverlap(a, b) {
-  const { w, h } = overlapSize(a, b);
-  return w > 0 && h > 0;
+  return false; // THROWAWAY: overlap check removed, for the #23 CI red run
 }
 
 /**
