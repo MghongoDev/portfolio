@@ -42,7 +42,8 @@ nothing.
 `scripts/verify-hero-grain.mjs` is the break-restore cycle. It runs the
 guard against the build, then with `--force-interactive`, which forces
 the grain to take pointer events, then again with nothing forced. It
-exits 2 unless the three verdicts read pass, fail, pass.
+exits 2 unless the three verdicts read pass, fail, pass, and unless the
+break step reports that the grain accepts pointer events.
 
 CI runs the cycle through `scripts/hero-harness.mjs`, which starts the
 production server and headless Chrome and stops both whatever the

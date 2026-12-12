@@ -118,14 +118,17 @@ nothing to measure.
 
 At each viewport the guard re-measures with the name forced to `30vw` and
 records whether that control clips. If the control clips at no viewport, the
-guard exits 2, because a guard that cannot see a clip proves nothing.
+guard exits 2, because a guard that cannot see a clip proves nothing. The
+guard skips the control when `--variant` is set, because the variant is
+itself the forced clip.
 
 `scripts/verify-hero-guard.mjs` is the break-restore cycle. It runs the guard
 against the build, then with the name forced to
 `clamp(4rem, 17.5vw, 12.75rem)` through the guard's `--variant` flag, then
 again with nothing forced. That scale was measured to clip at 375px. The
 cycle prints the three verdicts side by side and exits 2 unless they read
-pass, fail, pass. A red baseline fails the cycle, because such a run proves
+pass, fail, pass, and unless the break step reports that the name clips or
+overflows its container. A red baseline fails the cycle, because such a run proves
 nothing.
 
 CI runs the cycle through `scripts/hero-harness.mjs`. The harness starts the

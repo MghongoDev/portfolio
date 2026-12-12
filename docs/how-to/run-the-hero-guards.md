@@ -33,7 +33,7 @@ node scripts/hero-harness.mjs scripts/verify-hero-grain.mjs
 node scripts/hero-harness.mjs scripts/verify-hero-chart.mjs
 ```
 
-A cycle runs its guard, runs it again with the guard's break flag, then runs it once more. It stands when the three verdicts read `PASS`, and exits 0. It exits 2 when the baseline is already red, when the guard misses the break, or when the guard does not recover. The Stack tile guard has no cycle.
+A cycle runs its guard, runs it again with the guard's break flag, then runs it once more. It stands when the three verdicts read `PASS`, and exits 0. It exits 2 when the baseline is already red, when the guard misses the break or does not report each violation the break forced, or when the guard does not recover. The Stack tile guard has no cycle.
 
 To check the harness itself, run `node scripts/verify-hero-harness.mjs`. It proves the harness names a service that never comes up, frees both ports after a failed run, and lets two runs share a machine.
 

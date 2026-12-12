@@ -48,5 +48,8 @@ A script that measures the rendered hero in headless Chrome and fails when it re
 **Break-restore cycle**:
 A run that takes a guard's baseline, breaks the thing it guards, checks the guard goes red, then restores. It proves a guard can fail.
 
+**Break flag**:
+A hero guard flag that forces the violation the guard looks for, such as `--force-overlap`. A Break-restore cycle uses it. It works inside the page and never edits the source.
+
 **Control**:
 A violation a hero guard forces on itself at each viewport, beside the real measurement. If the guard cannot see it, the guard exits 2 instead of passing.

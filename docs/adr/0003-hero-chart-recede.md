@@ -55,7 +55,8 @@ checks at each viewport:
   guard emulates `prefers-reduced-motion: reduce` through CDP before the
   page loads, samples the canvas pixels twice a second apart, and fails if
   the samples differ. Because the media is emulated, the check also runs on
-  a CI runner, which prefers nothing.
+  a CI runner, which prefers nothing. The guard reads the preference back
+  from the page and exits 2 if the page did not see it.
 
 Each check has a control, and both controls run at every viewport. The
 overlap control stretches the canvas over the name and requires the overlap
@@ -72,7 +73,9 @@ source.
 `scripts/verify-hero-chart.mjs` is the break-restore cycle. It runs the guard
 against the build, then with both flags, then again with nothing forced. It
 prints the three verdicts side by side and exits 2 unless they read pass,
-fail, pass.
+fail, pass. The break step must also report both violations: one flag
+alone would make the guard exit 1, so a flag that stopped working would
+otherwise go unnoticed.
 
 CI runs the cycle through `scripts/hero-harness.mjs`, which starts the
 production server and headless Chrome and stops both whatever the verdict:
