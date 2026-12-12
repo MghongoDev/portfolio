@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { cycleVerdict } from "../scripts/break-restore-cycle.mjs";
 
+// Issues #22 and #23; decision records docs/adr/0001, 0002 and 0003.
 // The cycles themselves need Chrome and a built app. These tests cover the
 // verdict they reach from the three exit codes, which decides whether CI goes
 // red. The live red runs are recorded on issues #22 and #23.
@@ -32,5 +33,30 @@ describe("cycleVerdict", () => {
     const v = cycleVerdict({ baseline: 0, broken: 1, restored: 1 });
     expect(v.ok).toBe(false);
     expect(v.reason).toMatch(/did not return to green/);
+  });
+
+  it("fails when the break goes red without every violation it forced", () => {
+    // Two flags forced together: if one stopped working, the other alone would
+    // still make the guard exit 1. Each forced violation must show in the output.
+    const v = cycleVerdict({
+      baseline: 0,
+      broken: 1,
+      restored: 0,
+      brokenText: "- 375px: chart overlaps the name by 10x10px",
+      expect: [/chart overlaps the name/, /chart animates under reduced motion/],
+    });
+    expect(v.ok).toBe(false);
+    expect(v.reason).toMatch(/chart animates under reduced motion/);
+  });
+
+  it("stands when the break output shows every forced violation", () => {
+    const v = cycleVerdict({
+      baseline: 0,
+      broken: 1,
+      restored: 0,
+      brokenText: "chart overlaps the name\nchart animates under reduced motion",
+      expect: [/chart overlaps the name/, /chart animates under reduced motion/],
+    });
+    expect(v.ok).toBe(true);
   });
 });

@@ -24,5 +24,5 @@ process.exitCode = runCycle({
   breakFlags: ["--force-overlap", "--force-animate"],
   breakLabel: "stretch the canvas over the name and keep it drawing under reduced motion",
   brokenTag: "overlap+motion",
-  usage: "usage: node scripts/verify-hero-chart.mjs <baseUrl> [--cdp url]",
+  expect: [/chart overlaps the name/, /chart animates under reduced motion/],
 });

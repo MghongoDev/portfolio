@@ -7,7 +7,9 @@
  * prints the three verdicts side by side and stands only when they read pass,
  * fail, pass. That is the only shape that shows a guard can go red: a guard
  * that has stopped seeing its violation passes the break step, and the cycle
- * fails.
+ * fails. The break step must also print the failure line of each violation it
+ * forced: when two flags are forced together, one dead flag would otherwise
+ * hide behind the other's exit 1.
  *
  * Every break goes through a flag the guard accepts and is injected into the
  * page when the guard measures, so a cycle never edits the source tree and
@@ -19,26 +21,39 @@
  */
 
 import { spawnSync } from "node:child_process";
+import { basename } from "node:path";
 
 /**
  * Reads the three exit codes. The break step must exit exactly 1: exit 2 means
  * the measurement itself failed, which says nothing about whether the guard can
- * see a violation.
+ * see a violation. Its output must also match every pattern in expect, one per
+ * forced violation. A failed verdict names the step whose output explains it.
+ *
+ * @param {{ baseline: number | null, broken: number | null, restored: number | null,
+ *           brokenText?: string, expect?: RegExp[] }} codes
  */
-export function cycleVerdict({ baseline, broken, restored }) {
+export function cycleVerdict({ baseline, broken, restored, brokenText = "", expect = [] }) {
   if (baseline !== 0) {
-    return { ok: false, reason: "The baseline was already red, so this cycle proves nothing." };
+    return { ok: false, step: "baseline", reason: "The baseline was already red, so this cycle proves nothing." };
   }
   if (broken !== 1) {
-    return { ok: false, reason: "The guard did not go red on the violation it was given." };
+    return { ok: false, step: "broken", reason: "The guard did not go red on the violation it was given." };
+  }
+  const missing = expect.filter((re) => !re.test(brokenText));
+  if (missing.length) {
+    return {
+      ok: false,
+      step: "broken",
+      reason: `The break step went red, but did not report every violation it forced: missing ${missing.map(String).join(", ")}.`,
+    };
   }
   if (restored !== 0) {
-    return { ok: false, reason: "The guard did not return to green after the restore." };
+    return { ok: false, step: "restored", reason: "The guard did not return to green after the restore." };
   }
   return { ok: true, reason: "The guard fails for the intended reason and recovers, so its green is evidence." };
 }
 
-function parseArgs(argv, usage) {
+function parseArgs(argv) {
   const out = { base: null, cdp: "http://127.0.0.1:9229" };
   for (let i = 0; i < argv.length; i += 1) {
     const a = argv[i];
@@ -46,7 +61,7 @@ function parseArgs(argv, usage) {
     else if (!a.startsWith("--")) out.base = a;
   }
   if (!out.base) {
-    console.error(usage);
+    console.error(`usage: node scripts/${basename(process.argv[1])} <baseUrl> [--cdp url]`);
     process.exit(2);
   }
   return out;
@@ -75,10 +90,11 @@ const indent = (text) =>
  *   breakFlags  the guard flags that force its violation
  *   breakLabel  what the break does, for the step line
  *   brokenTag   a short name for the broken verdict line
- *   usage       the usage line printed when the base URL is missing
+ *   expect      one pattern per forced violation; the break step's output must
+ *               match each
  */
-export function runCycle({ guard, breakFlags, breakLabel, brokenTag, usage, argv = process.argv.slice(2) }) {
-  const args = parseArgs(argv, usage);
+export function runCycle({ guard, breakFlags, breakLabel, brokenTag, expect }) {
+  const args = parseArgs(process.argv.slice(2));
 
   // The baseline's output is printed in full: it is the guard's own
   // measurement, and CI shows it here instead of in a separate guard step.
@@ -95,17 +111,26 @@ export function runCycle({ guard, breakFlags, breakLabel, brokenTag, usage, argv
   const restored = runGuard(guard, args);
   console.log(`          exit=${restored.code}`);
 
+  const v = cycleVerdict({
+    baseline: baseline.code,
+    broken: broken.code,
+    restored: restored.code,
+    brokenText: broken.text,
+    expect,
+  });
+
+  // The break row fails when the step that explains the verdict is the break,
+  // even on exit 1, so the table never reads PASS beside a failed cycle.
   const col = (s) => s.padEnd(28);
   const mark = (ok) => (ok ? "PASS" : "FAIL");
   console.log("\n================ verdict ================");
   console.log(`${col("baseline (unbroken)")}exit=${baseline.code}  ${mark(baseline.code === 0)}`);
-  console.log(`${col(`broken   (${brokenTag})`)}exit=${broken.code}  ${mark(broken.code === 1)}`);
+  console.log(`${col(`broken   (${brokenTag})`)}exit=${broken.code}  ${mark(broken.code === 1 && v.step !== "broken")}`);
   console.log(`${col("restored (unbroken)")}exit=${restored.code}  ${mark(restored.code === 0)}`);
 
-  const v = cycleVerdict({ baseline: baseline.code, broken: broken.code, restored: restored.code });
   if (!v.ok) {
     console.error(`\n${v.reason}`);
-    const evidence = baseline.code !== 0 ? baseline : broken.code !== 1 ? broken : restored;
+    const evidence = { baseline, broken, restored }[v.step];
     console.error(evidence.text.split("\n").slice(-14).join("\n"));
     return 2;
   }

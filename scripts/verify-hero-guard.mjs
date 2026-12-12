@@ -27,5 +27,5 @@ process.exitCode = runCycle({
   breakFlags: ["--variant", BAD_SCALE],
   breakLabel: `force the hero to ${BAD_SCALE} (measured to clip at 375px)`,
   brokenTag: "clips",
-  usage: "usage: node scripts/verify-hero-guard.mjs <baseUrl> [--cdp url]",
+  expect: [/name (clips|overflows) its container/],
 });

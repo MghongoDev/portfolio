@@ -21,5 +21,5 @@ process.exitCode = runCycle({
   breakFlags: ["--force-interactive"],
   breakLabel: "force the grain to accept pointer events",
   brokenTag: "interactive",
-  usage: "usage: node scripts/verify-hero-grain.mjs <baseUrl> [--cdp url]",
+  expect: [/grain layer accepts pointer events/],
 });
