@@ -109,17 +109,29 @@ smaller than the tagline.
 
 ## Verification
 
-`scripts/check-hero-scale.mjs` measures the shipped build through the Chrome
-DevTools Protocol at 375, 768, 1024, 1440 and 1920px and fails if the name or
-the tagline clips, or if the name fills less than 75% of its container. It
-also re-measures with the name forced to `30vw` and requires that control to
-clip; if the control does not trip, the script exits non-zero on the grounds
-that a guard which cannot see a clip proves nothing.
+`scripts/check-hero-scale.mjs` measures the production build through the
+Chrome DevTools Protocol at 375, 768, 1024, 1440 and 1920px. It fails if the
+name clips, overflows its container, or fills less than 75% of it. It also
+checks the tagline, a paragraph of more than 40 characters under the name.
+The hero has had no tagline since the copy cleanup, so that check finds
+nothing to measure.
 
-It runs as a CI step, so the scale is gated rather than merely present.
+At each viewport the guard re-measures with the name forced to `30vw` and
+records whether that control clips. If the control clips at no viewport, the
+guard exits 2, because a guard that cannot see a clip proves nothing.
 
-`scripts/verify-hero-guard.mjs` is the break-restore cycle for that guard. It
-takes the baseline before breaking anything, forces the hero to a scale
-measured to clip at 375px via the guard's `--variant` flag, then restores and
-prints all three verdicts side by side. A run whose baseline is already red
-exits non-zero and says so, because such a run proves nothing.
+`scripts/verify-hero-guard.mjs` is the break-restore cycle. It runs the guard
+against the build, then with the name forced to
+`clamp(4rem, 17.5vw, 12.75rem)` through the guard's `--variant` flag, then
+again with nothing forced. That scale was measured to clip at 375px. The
+cycle prints the three verdicts side by side and exits 2 unless they read
+pass, fail, pass. A red baseline fails the cycle, because such a run proves
+nothing.
+
+CI runs the cycle through `scripts/hero-harness.mjs`. The harness starts the
+production server and headless Chrome, runs the cycle, and stops both
+whatever the verdict:
+
+```bash
+node scripts/hero-harness.mjs scripts/verify-hero-guard.mjs
+```
