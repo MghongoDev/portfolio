@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { boxesOverlap, judge, parseArgs } from "../scripts/check-hero-chart.mjs";
 
+// Issues #20 and #21; decision record docs/adr/0003-hero-chart-recede.md.
 // The chart guard measures a live page through CDP, which these tests cannot
 // reach. They cover the parts that decide the verdict once the boxes are in:
 // how flags are read, when two boxes overlap, and which exit code a set of
@@ -28,6 +29,8 @@ const row = (overrides: Record<string, unknown> = {}) => ({
   control: overCanvas,
   still: ["a1", "a1"],
   moving: ["b1", "b2"],
+  reduceSeen: true,
+  motionSeen: false,
   ...overrides,
 });
 
@@ -80,5 +83,18 @@ describe("judge", () => {
     const v = judge([row({ width: 1024, moving: ["b1", "b1"] })]);
     expect(v.code).toBe(2);
     expect(v.fatal).toMatch(/motion control.*1024px/);
+  });
+
+  it("exits 2 when the page did not see the emulated reduced motion", () => {
+    // A still canvas proves nothing if the chart never saw the preference.
+    const v = judge([row({ width: 375, reduceSeen: false })]);
+    expect(v.code).toBe(2);
+    expect(v.fatal).toMatch(/reduced motion was not emulated at 375px/);
+  });
+
+  it("exits 2 when the motion control page still prefers reduced motion", () => {
+    const v = judge([row({ width: 768, motionSeen: true })]);
+    expect(v.code).toBe(2);
+    expect(v.fatal).toMatch(/768px/);
   });
 });

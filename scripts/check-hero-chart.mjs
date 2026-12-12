@@ -113,23 +113,40 @@ export function samplesDiffer([first, second]) {
   return first !== second;
 }
 
+/** The width and height two boxes share, zero or less on an axis they do not. */
+export function overlapSize(a, b) {
+  return {
+    w: Math.min(a.right, b.right) - Math.max(a.left, b.left),
+    h: Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top),
+  };
+}
+
 /** True when two boxes share area. Boxes that only touch do not overlap. */
 export function boxesOverlap(a, b) {
-  return !(a.right <= b.left || a.left >= b.right || a.bottom <= b.top || a.top >= b.bottom);
+  const { w, h } = overlapSize(a, b);
+  return w > 0 && h > 0;
 }
 
 /**
  * Turns the per-viewport measurements into a verdict. Each row carries the
  * canvas and name boxes, the canvas box with the overlap forced, two canvas
  * samples taken under reduced motion (still) and two taken with motion allowed
- * (moving). Each real check and its control go through the same comparison, so
+ * (moving), and whether each page reported prefers-reduced-motion: reduce
+ * (reduceSeen, motionSeen). A sample proves nothing if its page did not see the
+ * emulated preference, so that also exits 2. Each real check and its control go through the same comparison, so
  * a check that stops working also stops its control from tripping, and the
  * guard exits 2 instead of passing.
  */
 export function judge(rows) {
   const silentOverlap = rows.filter((r) => !boxesOverlap(r.control, r.name)).map((r) => `${r.width}px`);
   const silentMotion = rows.filter((r) => !samplesDiffer(r.moving)).map((r) => `${r.width}px`);
+  const notEmulated = rows
+    .filter((r) => r.reduceSeen !== true || r.motionSeen !== false)
+    .map((r) => `${r.width}px`);
   const fatal = [];
+  if (notEmulated.length) {
+    fatal.push(`reduced motion was not emulated at ${notEmulated.join(", ")}, so the motion check measured the wrong mode`);
+  }
   if (silentOverlap.length) {
     fatal.push(`the overlap control did not trip at ${silentOverlap.join(", ")}, so this guard cannot see an overlap`);
   }
@@ -144,8 +161,7 @@ export function judge(rows) {
       failures.push(`${r.width}px: chart animates under reduced motion (${r.still.join(" then ")})`);
     }
     if (boxesOverlap(r.canvas, r.name)) {
-      const w = Math.min(r.canvas.right, r.name.right) - Math.max(r.canvas.left, r.name.left);
-      const h = Math.min(r.canvas.bottom, r.name.bottom) - Math.max(r.canvas.top, r.name.top);
+      const { w, h } = overlapSize(r.canvas, r.name);
       failures.push(`${r.width}px: chart overlaps the name by ${w}x${h}px`);
     }
   }
@@ -322,34 +338,24 @@ async function main() {
     if (!canvas) {
       throw new Error(`canvas never took its layout size at ${width}px`);
     }
+    // What the page itself reports, so a dormant emulation shows in the output.
+    return evaluate("matchMedia('(prefers-reduced-motion: reduce)').matches");
   };
 
   const measure = async (width) => {
-    await load(width, true);
+    const reduceSeen = await load(width, true);
     if (args.forceAnimate) await evaluate(FORCE_ANIMATE_JS);
     const still = await sampleTwice();
 
-    // Freeze entry choreography so boxes are settled, not mid-animation.
-    await send("Runtime.evaluate", {
-      expression:
+    const addStyle = (css) =>
+      evaluate(
         "(()=>{const s=document.createElement('style');" +
-        "s.textContent='*,*::before,*::after{animation:none!important;transition:none!important}';" +
-        "document.head.appendChild(s);})()",
-      returnByValue: true,
-    });
-
-    const probe = async () => {
-      const res = await send("Runtime.evaluate", { expression: MEASURE_JS, returnByValue: true });
-      return JSON.parse(res.result.value);
-    };
-    const addStyle = async (css) => {
-      await send("Runtime.evaluate", {
-        expression:
-          "(()=>{const s=document.createElement('style');s.dataset.guard='1';" +
           `s.textContent=${JSON.stringify(css)};document.head.appendChild(s);})()`,
-        returnByValue: true,
-      });
-    };
+      );
+    const probe = async () => JSON.parse(await evaluate(MEASURE_JS));
+
+    // Freeze entry choreography so boxes are settled, not mid-animation.
+    await addStyle("*,*::before,*::after{animation:none!important;transition:none!important}");
 
     if (args.forceOverlap) await addStyle(FORCE_OVERLAP_CSS);
     const real = await probe();
@@ -359,12 +365,20 @@ async function main() {
     const control = await probe();
 
     // The motion control: the same page with motion allowed must change.
-    await load(width, false);
+    const motionSeen = await load(width, false);
     const moving = await sampleTwice();
 
     await send("Emulation.setEmulatedMedia", { features: [] });
     await send("Emulation.clearDeviceMetricsOverride");
-    return { ...real, control: control.canvas, controlOk: control.probe_ok, still, moving };
+    return {
+      ...real,
+      control: control.canvas,
+      controlOk: control.probe_ok,
+      still,
+      moving,
+      reduceSeen,
+      motionSeen,
+    };
   };
 
   const rows = [];
@@ -374,8 +388,9 @@ async function main() {
       (args.forceAnimate ? "  [--force-animate: canvas kept drawing under reduced motion]" : ""),
   );
   console.log(
-    "mode: prefers-reduced-motion emulated as reduce for the measurement, " +
-      "no-preference for the motion control; samples " + `${SAMPLE_GAP_MS}ms apart`,
+    "mode: prefers-reduced-motion requested as reduce for the measurement and " +
+      `no-preference for the motion control; samples ${SAMPLE_GAP_MS}ms apart; ` +
+      "each row reports what the page saw",
   );
 
   for (const width of args.widths) {
@@ -402,10 +417,20 @@ async function main() {
         `control=${boxesOverlap(m.control, m.name) ? "tripped" : "SILENT"}`,
     );
     console.log(
-      `         reduced=${m.still.join(" ")} ${samplesDiffer(m.still) ? "MOVING" : "still"}  ` +
+      `         page saw reduce=${m.reduceSeen} then ${m.motionSeen}  ` +
+        `reduced=${m.still.join(" ")} ${samplesDiffer(m.still) ? "MOVING" : "still"}  ` +
         `motion=${m.moving.join(" ")} ${samplesDiffer(m.moving) ? "moving" : "SILENT"}`,
     );
-    rows.push({ width, canvas: m.canvas, name: m.name, control: m.control, still: m.still, moving: m.moving });
+    rows.push({
+      width,
+      canvas: m.canvas,
+      name: m.name,
+      control: m.control,
+      still: m.still,
+      moving: m.moving,
+      reduceSeen: m.reduceSeen,
+      motionSeen: m.motionSeen,
+    });
   }
 
   ws.close();
