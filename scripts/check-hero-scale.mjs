@@ -42,7 +42,7 @@ function parseArgs(argv) {
     const a = argv[i];
     if (a === "--cdp") out.cdp = argv[++i];
     else if (a === "--widths") out.widths = argv[++i].split(",").map(Number);
-    else if (a === "--variant") out.variant = argv[++i];
+    else if (a === "--variant") i += 1; // THROWAWAY: blind to --variant, for the #22 CI red run
     else if (!a.startsWith("--")) out.base = a;
   }
   return out;
