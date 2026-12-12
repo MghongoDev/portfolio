@@ -95,7 +95,7 @@ export function runCycle({ guard, breakFlags, breakLabel, brokenTag, usage, argv
   const restored = runGuard(guard, args);
   console.log(`          exit=${restored.code}`);
 
-  const col = (s) => s.padEnd(24);
+  const col = (s) => s.padEnd(28);
   const mark = (ok) => (ok ? "PASS" : "FAIL");
   console.log("\n================ verdict ================");
   console.log(`${col("baseline (unbroken)")}exit=${baseline.code}  ${mark(baseline.code === 0)}`);

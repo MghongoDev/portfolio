@@ -41,7 +41,7 @@ jobs:
         run: node scripts/hero-harness.mjs scripts/verify-hero-guard.mjs
       - name: Run hero grain guard and its break-restore cycle
         run: node scripts/hero-harness.mjs scripts/verify-hero-grain.mjs
-      - name: Run hero chart guard
-        run: node scripts/hero-harness.mjs scripts/check-hero-chart.mjs
+      - name: Run hero chart guard and its break-restore cycle
+        run: node scripts/hero-harness.mjs scripts/verify-hero-chart.mjs
       - name: Run Stack tile guard
         run: node scripts/hero-harness.mjs scripts/check-stack-tile.mjs
