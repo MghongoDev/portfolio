@@ -123,7 +123,8 @@ export function overlapSize(a, b) {
 
 /** True when two boxes share area. Boxes that only touch do not overlap. */
 export function boxesOverlap(a, b) {
-  return false; // THROWAWAY: overlap check removed, for the #23 CI red run
+  const { w, h } = overlapSize(a, b);
+  return w > 0 && h > 0;
 }
 
 /**
@@ -468,7 +469,7 @@ const MEASURE_JS = String.raw`
     };
   };
 
-  out.canvas = box(canvas);
+  out.canvas = { x: 0, y: 0, w: 0, h: 0, left: 0, top: 0, right: 0, bottom: 0 }; // THROWAWAY: probe blind to the canvas, for the #23 CI red run
   out.name = box(name);
   out.probe_ok = true;
   return JSON.stringify(out);
