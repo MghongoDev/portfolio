@@ -26,6 +26,8 @@ const row = (overrides: Record<string, unknown> = {}) => ({
   canvas: clearCanvas,
   name,
   control: overCanvas,
+  still: ["a1", "a1"],
+  moving: ["b1", "b2"],
   ...overrides,
 });
 
@@ -33,6 +35,11 @@ describe("chart guard flags", () => {
   it("reads --force-overlap", () => {
     expect(parseArgs(["http://x/", "--force-overlap"]).forceOverlap).toBe(true);
     expect(parseArgs(["http://x/"]).forceOverlap).toBe(false);
+  });
+
+  it("reads --force-animate", () => {
+    expect(parseArgs(["http://x/", "--force-animate"]).forceAnimate).toBe(true);
+    expect(parseArgs(["http://x/"]).forceAnimate).toBe(false);
   });
 });
 
@@ -61,5 +68,17 @@ describe("judge", () => {
     const v = judge([row(), row({ width: 768, control: clearCanvas })]);
     expect(v.code).toBe(2);
     expect(v.fatal).toMatch(/768px/);
+  });
+
+  it("fails with 1 when the canvas changes under reduced motion", () => {
+    const v = judge([row({ width: 1440, still: ["a1", "a2"] })]);
+    expect(v.code).toBe(1);
+    expect(v.failures[0]).toMatch(/1440px: chart animates under reduced motion/);
+  });
+
+  it("exits 2 when the motion control sees no movement with motion allowed", () => {
+    const v = judge([row({ width: 1024, moving: ["b1", "b1"] })]);
+    expect(v.code).toBe(2);
+    expect(v.fatal).toMatch(/motion control.*1024px/);
   });
 });
