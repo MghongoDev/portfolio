@@ -1,4 +1,5 @@
 import Link from "next/link";
+import CopyrightYear from "@/components/copyright-year";
 import Reveal from "@/components/reveal";
 import { site } from "@/lib/site";
 
@@ -51,7 +52,7 @@ const socials = [
 export default function Footer() {
   return (
     <footer className="border-t border-line">
-      <Reveal className="mx-auto max-w-6xl px-6 py-12">
+      <Reveal className="mx-auto max-w-6xl px-6 pt-12">
         <div className="flex flex-col gap-10 lg:flex-row lg:items-start lg:justify-between">
           <div>
             <p className="font-mono text-base font-semibold text-paper">
@@ -81,11 +82,13 @@ export default function Footer() {
             ))}
           </div>
         </div>
-
-        <div className="mt-10 flex flex-col gap-2 border-t border-line pt-6 text-xs text-faint sm:flex-row sm:items-center sm:justify-between">
-          <p>© 2026 {site.name}</p>
-        </div>
       </Reveal>
+
+      <div className="mx-auto max-w-6xl px-6 pb-12">
+        <div className="mt-10 flex flex-col gap-2 border-t border-line pt-6 text-xs text-faint sm:flex-row sm:items-center sm:justify-between">
+          <p>© <CopyrightYear /> {site.name}</p>
+        </div>
+      </div>
     </footer>
   );
 }
